@@ -1,0 +1,6844 @@
+{
+  "cases": [
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 89.45686900958466,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 89.45686900958466,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 89.45686900958466,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 79.06683723024435,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 79.06683723024435,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 79.06683723024435,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 49.53009941602996,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 49.53009941602996,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 49.53009941602996,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 125.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 125.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 125.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 110.48178595118965,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 110.48178595118965,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 110.48178595118965,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 69.20946927329187,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 69.20946927329187,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 69.20946927329187,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 225.0,
+        "applicable_percentage": 0.03,
+        "expected_contribution": 1056.375,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 225.0,
+        "applicable_percentage": 0.03,
+        "expected_contribution": 1056.375,
+        "benchmark_premium": 9000.0,
+        "subsidy": 7943.625,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 225.0,
+        "applicable_percentage": 0.03,
+        "expected_contribution": 1056.375,
+        "benchmark_premium": 20000.0,
+        "subsidy": 18943.625,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 198.86721471214136,
+        "applicable_percentage": 0.019546885884856546,
+        "expected_contribution": 688.2947192205111,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 198.86721471214136,
+        "applicable_percentage": 0.019546885884856546,
+        "expected_contribution": 688.2947192205111,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8311.70528077949,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 198.86721471214136,
+        "applicable_percentage": 0.019546885884856546,
+        "expected_contribution": 688.2947192205111,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19311.70528077949,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 124.57704469192537,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 124.57704469192537,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 124.57704469192537,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 300.31948881789134,
+        "applicable_percentage": 0.060079872204472834,
+        "expected_contribution": 2823.753993610223,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 300.31948881789134,
+        "applicable_percentage": 0.060079872204472834,
+        "expected_contribution": 2823.753993610223,
+        "benchmark_premium": 9000.0,
+        "subsidy": 6176.246006389777,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 300.31948881789134,
+        "applicable_percentage": 0.060079872204472834,
+        "expected_contribution": 2823.753993610223,
+        "benchmark_premium": 20000.0,
+        "subsidy": 17176.246006389778,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 265.4386678443918,
+        "applicable_percentage": 0.04617546713775671,
+        "expected_contribution": 2170.2469554745653,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 265.4386678443918,
+        "applicable_percentage": 0.04617546713775671,
+        "expected_contribution": 2170.2469554745653,
+        "benchmark_premium": 9000.0,
+        "subsidy": 6829.753044525434,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 265.4386678443918,
+        "applicable_percentage": 0.04617546713775671,
+        "expected_contribution": 2170.2469554745653,
+        "benchmark_premium": 20000.0,
+        "subsidy": 17829.753044525434,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 166.2796194681006,
+        "applicable_percentage": 0.006511847787240243,
+        "expected_contribution": 306.05684600029144,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 166.2796194681006,
+        "applicable_percentage": 0.006511847787240243,
+        "expected_contribution": 306.05684600029144,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8693.94315399971,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 166.2796194681006,
+        "applicable_percentage": 0.006511847787240243,
+        "expected_contribution": 306.05684600029144,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19693.94315399971,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 383.38658146964855,
+        "applicable_percentage": 0.08084664536741214,
+        "expected_contribution": 4850.7987220447285,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 383.38658146964855,
+        "applicable_percentage": 0.08084664536741214,
+        "expected_contribution": 4850.7987220447285,
+        "benchmark_premium": 9000.0,
+        "subsidy": 4149.2012779552715,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 383.38658146964855,
+        "applicable_percentage": 0.08084664536741214,
+        "expected_contribution": 4850.7987220447285,
+        "benchmark_premium": 20000.0,
+        "subsidy": 15149.201277955272,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 338.8578738439044,
+        "applicable_percentage": 0.06971446846097609,
+        "expected_contribution": 4182.868107658565,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 338.8578738439044,
+        "applicable_percentage": 0.06971446846097609,
+        "expected_contribution": 4182.868107658565,
+        "benchmark_premium": 9000.0,
+        "subsidy": 4817.131892341435,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 338.8578738439044,
+        "applicable_percentage": 0.06971446846097609,
+        "expected_contribution": 4182.868107658565,
+        "benchmark_premium": 20000.0,
+        "subsidy": 15817.131892341435,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 212.27185464012842,
+        "applicable_percentage": 0.02490874185605137,
+        "expected_contribution": 1494.5245113630822,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 212.27185464012842,
+        "applicable_percentage": 0.02490874185605137,
+        "expected_contribution": 1494.5245113630822,
+        "benchmark_premium": 9000.0,
+        "subsidy": 7505.475488636917,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 212.27185464012842,
+        "applicable_percentage": 0.02490874185605137,
+        "expected_contribution": 1494.5245113630822,
+        "benchmark_premium": 20000.0,
+        "subsidy": 18505.47548863692,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 575.0798722044728,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 575.0798722044728,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 9000.0,
+        "subsidy": 1349.999999999999,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 575.0798722044728,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 20000.0,
+        "subsidy": 12350.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 508.2868107658565,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 508.2868107658565,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 9000.0,
+        "subsidy": 1349.999999999999,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 508.2868107658565,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 20000.0,
+        "subsidy": 12350.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 318.4077819601926,
+        "applicable_percentage": 0.06460194549004815,
+        "expected_contribution": 5814.175094104334,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 318.4077819601926,
+        "applicable_percentage": 0.06460194549004815,
+        "expected_contribution": 5814.175094104334,
+        "benchmark_premium": 9000.0,
+        "subsidy": 3185.8249058956662,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 318.4077819601926,
+        "applicable_percentage": 0.06460194549004815,
+        "expected_contribution": 5814.175094104334,
+        "benchmark_premium": 20000.0,
+        "subsidy": 14185.824905895666,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 958.4664536741213,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 958.4664536741213,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 15650.0,
+        "fpl_percent": 958.4664536741213,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 20000.0,
+        "subsidy": 7249.999999999998,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 847.1446846097608,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 847.1446846097608,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 17706.538531738275,
+        "fpl_percent": 847.1446846097608,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 20000.0,
+        "subsidy": 7249.999999999998,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 530.679636600321,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 530.679636600321,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 1,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 28265.64082257632,
+        "fpl_percent": 530.679636600321,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 20000.0,
+        "subsidy": 7249.999999999998,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 66.19385342789597,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 66.19385342789597,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 66.19385342789597,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 58.5057211656418,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 58.5057211656418,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 58.5057211656418,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 36.64993171919002,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 36.64993171919002,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 36.64993171919002,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 92.49408983451536,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 92.49408983451536,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 92.49408983451536,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 81.75129787877626,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 81.75129787877626,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 81.75129787877626,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 51.21173494690392,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 51.21173494690392,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 51.21173494690392,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 166.48936170212767,
+        "applicable_percentage": 0.006595744680851067,
+        "expected_contribution": 232.2526595744682,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 166.48936170212767,
+        "applicable_percentage": 0.006595744680851067,
+        "expected_contribution": 232.2526595744682,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8767.747340425532,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 166.48936170212767,
+        "applicable_percentage": 0.006595744680851067,
+        "expected_contribution": 232.2526595744682,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19767.747340425532,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 147.15233618179727,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 147.15233618179727,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 147.15233618179727,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 92.18112290442704,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 92.18112290442704,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 92.18112290442704,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 222.22222222222223,
+        "applicable_percentage": 0.028888888888888895,
+        "expected_contribution": 1357.777777777778,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 222.22222222222223,
+        "applicable_percentage": 0.028888888888888895,
+        "expected_contribution": 1357.777777777778,
+        "benchmark_premium": 9000.0,
+        "subsidy": 7642.222222222222,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 222.22222222222223,
+        "applicable_percentage": 0.028888888888888895,
+        "expected_contribution": 1357.777777777778,
+        "benchmark_premium": 20000.0,
+        "subsidy": 18642.222222222223,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 196.41206391322604,
+        "applicable_percentage": 0.018564825565290415,
+        "expected_contribution": 872.5468015686495,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 196.41206391322604,
+        "applicable_percentage": 0.018564825565290415,
+        "expected_contribution": 872.5468015686495,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8127.453198431351,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 196.41206391322604,
+        "applicable_percentage": 0.018564825565290415,
+        "expected_contribution": 872.5468015686495,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19127.45319843135,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 123.03905648585223,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 123.03905648585223,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 123.03905648585223,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 283.68794326241135,
+        "applicable_percentage": 0.05347517730496454,
+        "expected_contribution": 3208.5106382978724,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 283.68794326241135,
+        "applicable_percentage": 0.05347517730496454,
+        "expected_contribution": 3208.5106382978724,
+        "benchmark_premium": 9000.0,
+        "subsidy": 5791.489361702128,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 283.68794326241135,
+        "applicable_percentage": 0.05347517730496454,
+        "expected_contribution": 3208.5106382978724,
+        "benchmark_premium": 20000.0,
+        "subsidy": 16791.489361702126,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 250.73880499560767,
+        "applicable_percentage": 0.040295521998243065,
+        "expected_contribution": 2417.731319894584,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 250.73880499560767,
+        "applicable_percentage": 0.040295521998243065,
+        "expected_contribution": 2417.731319894584,
+        "benchmark_premium": 9000.0,
+        "subsidy": 6582.268680105416,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 250.73880499560767,
+        "applicable_percentage": 0.040295521998243065,
+        "expected_contribution": 2417.731319894584,
+        "benchmark_premium": 20000.0,
+        "subsidy": 17582.268680105415,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 157.07113593938578,
+        "applicable_percentage": 0.0028284543757543137,
+        "expected_contribution": 169.70726254525883,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 157.07113593938578,
+        "applicable_percentage": 0.0028284543757543137,
+        "expected_contribution": 169.70726254525883,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8830.292737454742,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 157.07113593938578,
+        "applicable_percentage": 0.0028284543757543137,
+        "expected_contribution": 169.70726254525883,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19830.29273745474,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 425.531914893617,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 425.531914893617,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 9000.0,
+        "subsidy": 1349.999999999999,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 425.531914893617,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 7650.000000000001,
+        "benchmark_premium": 20000.0,
+        "subsidy": 12350.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 376.10820749341156,
+        "applicable_percentage": 0.07902705187335289,
+        "expected_contribution": 7112.43466860176,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 376.10820749341156,
+        "applicable_percentage": 0.07902705187335289,
+        "expected_contribution": 7112.43466860176,
+        "benchmark_premium": 9000.0,
+        "subsidy": 1887.5653313982402,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 376.10820749341156,
+        "applicable_percentage": 0.07902705187335289,
+        "expected_contribution": 7112.43466860176,
+        "benchmark_premium": 20000.0,
+        "subsidy": 12887.56533139824,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 235.6067039090787,
+        "applicable_percentage": 0.034242681563631486,
+        "expected_contribution": 3081.8413407268336,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 235.6067039090787,
+        "applicable_percentage": 0.034242681563631486,
+        "expected_contribution": 3081.8413407268336,
+        "benchmark_premium": 9000.0,
+        "subsidy": 5918.158659273166,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 235.6067039090787,
+        "applicable_percentage": 0.034242681563631486,
+        "expected_contribution": 3081.8413407268336,
+        "benchmark_premium": 20000.0,
+        "subsidy": 16918.158659273166,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 709.2198581560283,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 709.2198581560283,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 21150.0,
+        "fpl_percent": 709.2198581560283,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 20000.0,
+        "subsidy": 7249.999999999998,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 626.8470124890192,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 626.8470124890192,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 23929.283702636712,
+        "fpl_percent": 626.8470124890192,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 20000.0,
+        "subsidy": 7249.999999999998,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 392.67783984846454,
+        "applicable_percentage": 0.08316945996211614,
+        "expected_contribution": 12475.41899431742,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 392.67783984846454,
+        "applicable_percentage": 0.08316945996211614,
+        "expected_contribution": 12475.41899431742,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 2,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 38199.25261325809,
+        "fpl_percent": 392.67783984846454,
+        "applicable_percentage": 0.08316945996211614,
+        "expected_contribution": 12475.41899431742,
+        "benchmark_premium": 20000.0,
+        "subsidy": 7524.581005682579,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 52.5328330206379,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 52.5328330206379,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 52.5328330206379,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 46.431369705565636,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 46.431369705565636,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 46.431369705565636,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 29.08615594224649,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 29.08615594224649,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 29.08615594224649,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 73.40525328330206,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 73.40525328330206,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 73.40525328330206,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 64.87954784750912,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 64.87954784750912,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 64.87954784750912,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 40.64270897287121,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 40.64270897287121,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 40.64270897287121,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 132.12945590994372,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 132.12945590994372,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 132.12945590994372,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 116.78318612551641,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 116.78318612551641,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 116.78318612551641,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 73.15687615116818,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 73.15687615116818,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 73.15687615116818,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 176.36022514071294,
+        "applicable_percentage": 0.010544090056285175,
+        "expected_contribution": 495.57223264540323,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 176.36022514071294,
+        "applicable_percentage": 0.010544090056285175,
+        "expected_contribution": 495.57223264540323,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8504.427767354597,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 176.36022514071294,
+        "applicable_percentage": 0.010544090056285175,
+        "expected_contribution": 495.57223264540323,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19504.4277673546,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 155.8767411543989,
+        "applicable_percentage": 0.00235069646175956,
+        "expected_contribution": 110.48273370269932,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 155.8767411543989,
+        "applicable_percentage": 0.00235069646175956,
+        "expected_contribution": 110.48273370269932,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8889.5172662973,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 155.8767411543989,
+        "applicable_percentage": 0.00235069646175956,
+        "expected_contribution": 110.48273370269932,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19889.517266297302,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 97.64638066325607,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 97.64638066325607,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 97.64638066325607,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 225.140712945591,
+        "applicable_percentage": 0.0300562851782364,
+        "expected_contribution": 1803.377110694184,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 225.140712945591,
+        "applicable_percentage": 0.0300562851782364,
+        "expected_contribution": 1803.377110694184,
+        "benchmark_premium": 9000.0,
+        "subsidy": 7196.622889305816,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 225.140712945591,
+        "applicable_percentage": 0.0300562851782364,
+        "expected_contribution": 1803.377110694184,
+        "benchmark_premium": 20000.0,
+        "subsidy": 18196.622889305814,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 198.99158445242412,
+        "applicable_percentage": 0.01959663378096965,
+        "expected_contribution": 1175.798026858179,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 198.99158445242412,
+        "applicable_percentage": 0.01959663378096965,
+        "expected_contribution": 1175.798026858179,
+        "benchmark_premium": 9000.0,
+        "subsidy": 7824.201973141821,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 198.99158445242412,
+        "applicable_percentage": 0.01959663378096965,
+        "expected_contribution": 1175.798026858179,
+        "benchmark_premium": 20000.0,
+        "subsidy": 18824.201973141822,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 124.65495403819924,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 124.65495403819924,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 124.65495403819924,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 337.7110694183865,
+        "applicable_percentage": 0.06942776735459663,
+        "expected_contribution": 6248.499061913697,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 337.7110694183865,
+        "applicable_percentage": 0.06942776735459663,
+        "expected_contribution": 6248.499061913697,
+        "benchmark_premium": 9000.0,
+        "subsidy": 2751.500938086303,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 337.7110694183865,
+        "applicable_percentage": 0.06942776735459663,
+        "expected_contribution": 6248.499061913697,
+        "benchmark_premium": 20000.0,
+        "subsidy": 13751.500938086303,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 298.48737667863617,
+        "applicable_percentage": 0.05939495067145446,
+        "expected_contribution": 5345.545560430902,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 298.48737667863617,
+        "applicable_percentage": 0.05939495067145446,
+        "expected_contribution": 5345.545560430902,
+        "benchmark_premium": 9000.0,
+        "subsidy": 3654.454439569098,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 298.48737667863617,
+        "applicable_percentage": 0.05939495067145446,
+        "expected_contribution": 5345.545560430902,
+        "benchmark_premium": 20000.0,
+        "subsidy": 14654.454439569097,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 186.98243105729887,
+        "applicable_percentage": 0.014792972422919548,
+        "expected_contribution": 1331.3675180627592,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 186.98243105729887,
+        "applicable_percentage": 0.014792972422919548,
+        "expected_contribution": 1331.3675180627592,
+        "benchmark_premium": 9000.0,
+        "subsidy": 7668.63248193724,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 186.98243105729887,
+        "applicable_percentage": 0.014792972422919548,
+        "expected_contribution": 1331.3675180627592,
+        "benchmark_premium": 20000.0,
+        "subsidy": 18668.632481937242,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 562.8517823639775,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 562.8517823639775,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 26650.0,
+        "fpl_percent": 562.8517823639775,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 20000.0,
+        "subsidy": 7249.999999999998,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 497.4789611310603,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 497.4789611310603,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 30152.028873535146,
+        "fpl_percent": 497.4789611310603,
+        "applicable_percentage": 0.085,
+        "expected_contribution": 12750.000000000002,
+        "benchmark_premium": 20000.0,
+        "subsidy": 7249.999999999998,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 311.6373850954981,
+        "applicable_percentage": 0.06290934627387451,
+        "expected_contribution": 9436.401941081176,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 311.6373850954981,
+        "applicable_percentage": 0.06290934627387451,
+        "expected_contribution": 9436.401941081176,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 3,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 48132.864403939864,
+        "fpl_percent": 311.6373850954981,
+        "applicable_percentage": 0.06290934627387451,
+        "expected_contribution": 9436.401941081176,
+        "benchmark_premium": 20000.0,
+        "subsidy": 10563.598058918824,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 25.85410895660203,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 25.85410895660203,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 25.85410895660203,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 22.851265053616324,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 22.851265053616324,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 22.851265053616324,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 14.314793275362309,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 14.314793275362309,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 14.314793275362309,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 36.126500461680514,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 36.126500461680514,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 36.126500461680514,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 31.930562329383527,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 31.930562329383527,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 31.930562329383527,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 20.00236738923394,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 20.00236738923394,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 20.00236738923394,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 65.02770083102493,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 65.02770083102493,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 65.02770083102493,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 57.47501219289034,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 57.47501219289034,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 57.47501219289034,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 36.00426130062109,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 36.00426130062109,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 36.00426130062109,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 86.79593721144968,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 86.79593721144968,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 86.79593721144968,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 76.71496125142623,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 76.71496125142623,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 76.71496125142623,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 48.05680599585918,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 48.05680599585918,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 48.05680599585918,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 110.803324099723,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 110.803324099723,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 110.803324099723,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 97.9339930869271,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 97.9339930869271,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 97.9339930869271,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 61.34911403726703,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 61.34911403726703,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 61.34911403726703,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 166.20498614958447,
+        "applicable_percentage": 0.006481994459833789,
+        "expected_contribution": 583.379501385041,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 166.20498614958447,
+        "applicable_percentage": 0.006481994459833789,
+        "expected_contribution": 583.379501385041,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8416.620498614959,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 166.20498614958447,
+        "applicable_percentage": 0.006481994459833789,
+        "expected_contribution": 583.379501385041,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19416.62049861496,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 146.90098963039065,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 146.90098963039065,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 146.90098963039065,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 92.02367105590055,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 92.02367105590055,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 92.02367105590055,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 277.0083102493075,
+        "applicable_percentage": 0.050803324099723,
+        "expected_contribution": 7620.498614958449,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 277.0083102493075,
+        "applicable_percentage": 0.050803324099723,
+        "expected_contribution": 7620.498614958449,
+        "benchmark_premium": 9000.0,
+        "subsidy": 1379.5013850415507,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 277.0083102493075,
+        "applicable_percentage": 0.050803324099723,
+        "expected_contribution": 7620.498614958449,
+        "benchmark_premium": 20000.0,
+        "subsidy": 12379.50138504155,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 244.83498271731779,
+        "applicable_percentage": 0.03793399308692712,
+        "expected_contribution": 5690.098963039068,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 244.83498271731779,
+        "applicable_percentage": 0.03793399308692712,
+        "expected_contribution": 5690.098963039068,
+        "benchmark_premium": 9000.0,
+        "subsidy": 3309.9010369609323,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 244.83498271731779,
+        "applicable_percentage": 0.03793399308692712,
+        "expected_contribution": 5690.098963039068,
+        "benchmark_premium": 20000.0,
+        "subsidy": 14309.901036960931,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 153.37278509316758,
+        "applicable_percentage": 0.0013491140372670315,
+        "expected_contribution": 202.36710559005473,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 153.37278509316758,
+        "applicable_percentage": 0.0013491140372670315,
+        "expected_contribution": 202.36710559005473,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8797.632894409946,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 8,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 153.37278509316758,
+        "applicable_percentage": 0.0013491140372670315,
+        "expected_contribution": 202.36710559005473,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19797.632894409944,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 0.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 0.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 0.0,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 25.85410895660203,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 25.85410895660203,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 25.85410895660203,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 22.851265053616324,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 22.851265053616324,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 22.851265053616324,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 14.314793275362309,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 14.314793275362309,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 14000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 14000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 14.314793275362309,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 36.126500461680514,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 36.126500461680514,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 36.126500461680514,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 31.930562329383527,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 31.930562329383527,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 31.930562329383527,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 20.00236738923394,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 20.00236738923394,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 19562.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 19562.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 20.00236738923394,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 65.02770083102493,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 65.02770083102493,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 65.02770083102493,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 57.47501219289034,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 57.47501219289034,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 57.47501219289034,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 36.00426130062109,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 36.00426130062109,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 35212.5,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 35212.5,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 36.00426130062109,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 86.79593721144968,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 86.79593721144968,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 86.79593721144968,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 76.71496125142623,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 76.71496125142623,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 76.71496125142623,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 48.05680599585918,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 48.05680599585918,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 47000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 47000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 48.05680599585918,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 110.803324099723,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 110.803324099723,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 110.803324099723,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 97.9339930869271,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 97.9339930869271,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 97.9339930869271,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 61.34911403726703,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 61.34911403726703,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 60000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 60000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 61.34911403726703,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 166.20498614958447,
+        "applicable_percentage": 0.006481994459833789,
+        "expected_contribution": 583.379501385041,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 166.20498614958447,
+        "applicable_percentage": 0.006481994459833789,
+        "expected_contribution": 583.379501385041,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8416.620498614959,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 166.20498614958447,
+        "applicable_percentage": 0.006481994459833789,
+        "expected_contribution": 583.379501385041,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19416.62049861496,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 146.90098963039065,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 146.90098963039065,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 9000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 146.90098963039065,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 20000.0,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 92.02367105590055,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 92.02367105590055,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 9000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 90000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 90000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 92.02367105590055,
+        "applicable_percentage": 0.0,
+        "expected_contribution": 0.0,
+        "benchmark_premium": 20000.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 277.0083102493075,
+        "applicable_percentage": 0.050803324099723,
+        "expected_contribution": 7620.498614958449,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 277.0083102493075,
+        "applicable_percentage": 0.050803324099723,
+        "expected_contribution": 7620.498614958449,
+        "benchmark_premium": 9000.0,
+        "subsidy": 1379.5013850415507,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 54150.0,
+        "fpl_percent": 277.0083102493075,
+        "applicable_percentage": 0.050803324099723,
+        "expected_contribution": 7620.498614958449,
+        "benchmark_premium": 20000.0,
+        "subsidy": 12379.50138504155,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 244.83498271731779,
+        "applicable_percentage": 0.03793399308692712,
+        "expected_contribution": 5690.098963039068,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 244.83498271731779,
+        "applicable_percentage": 0.03793399308692712,
+        "expected_contribution": 5690.098963039068,
+        "benchmark_premium": 9000.0,
+        "subsidy": 3309.9010369609323,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2030,
+        "inflation_rate": 2.5,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 61265.75472802733,
+        "fpl_percent": 244.83498271731779,
+        "applicable_percentage": 0.03793399308692712,
+        "expected_contribution": 5690.098963039068,
+        "benchmark_premium": 20000.0,
+        "subsidy": 14309.901036960931,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 0.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 153.37278509316758,
+        "applicable_percentage": 0.0013491140372670315,
+        "expected_contribution": 202.36710559005473,
+        "benchmark_premium": 0.0,
+        "subsidy": 0.0,
+        "eligible": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 9000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 153.37278509316758,
+        "applicable_percentage": 0.0013491140372670315,
+        "expected_contribution": 202.36710559005473,
+        "benchmark_premium": 9000.0,
+        "subsidy": 8797.632894409946,
+        "eligible": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "magi": 150000.0,
+        "household_size": 12,
+        "benchmark_annual_premium": 20000.0
+      },
+      "expected": {
+        "magi": 150000.0,
+        "federal_poverty_line": 97800.92335734873,
+        "fpl_percent": 153.37278509316758,
+        "applicable_percentage": 0.0013491140372670315,
+        "expected_contribution": 202.36710559005473,
+        "benchmark_premium": 20000.0,
+        "subsidy": 19797.632894409944,
+        "eligible": true
+      }
+    }
+  ]
+}

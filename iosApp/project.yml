@@ -1,0 +1,58 @@
+# The iOS app: a SwiftUI shell around the Compose Multiplatform UI in ../composeApp.
+# Generate the Xcode project with `xcodegen` in this folder (iosApp).
+name: IncomePlanner
+options:
+  bundleIdPrefix: com.wcherry
+  deploymentTarget:
+    iOS: "17.2"
+settings:
+  base:
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  IncomePlanner:
+    type: application
+    platform: iOS
+    sources: [iosApp]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.wcherry.lifetimeincomeplanner.mobile
+        PRODUCT_NAME: Income Planner
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        FRAMEWORK_SEARCH_PATHS: $(SRCROOT)/../composeApp/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)
+        OTHER_LDFLAGS: [-framework, ComposeApp]
+    preBuildScripts:
+      - name: Build the Kotlin framework
+        basedOnDependencyAnalysis: false
+        script: |
+          # The Gradle wrapper needs JDK 17 (newer JDKs are too new for it).
+          export JAVA_HOME=$(/usr/libexec/java_home -v 17)
+          cd "$SRCROOT/.."
+          ./gradlew :composeApp:embedAndSignAppleFrameworkForXcode
+    info:
+      path: iosApp/Info.plist
+      properties:
+        CFBundleDisplayName: Income Planner
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UILaunchScreen: {}
+        CADisableMinimumFrameDurationOnPhone: true
+        ITSAppUsesNonExemptEncryption: false
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        # Plans are edited where they live (iCloud Drive, Dropbox, ...), not copied in.
+        LSSupportsOpeningDocumentsInPlace: true
+        # The plan file type the Mac app exports.
+        UTImportedTypeDeclarations:
+          - UTTypeIdentifier: com.wcherry.lifetimeincomeplanner.plan
+            UTTypeDescription: Lifetime Income Planner Plan
+            UTTypeConformsTo: [public.data]
+            UTTypeTagSpecification:
+              public.filename-extension: [lipplan]
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Lifetime Income Planner Plan
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [com.wcherry.lifetimeincomeplanner.plan]

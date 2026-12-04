@@ -1,0 +1,1527 @@
+{
+  "cases": [
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": null,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 90000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 106000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 74.0,
+        "part_d_surcharge_monthly": 13.7,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 150000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 185.0,
+        "part_d_surcharge_monthly": 35.3,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 212000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 395000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 500000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 2000000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": null,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 90000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 106000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 150000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 74.0,
+        "part_d_surcharge_monthly": 13.7,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 212000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 295.9,
+        "part_d_surcharge_monthly": 57.0,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 395000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 500000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 2000000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": null,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 90000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 106000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 150000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 212000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 74.0,
+        "part_d_surcharge_monthly": 13.7,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 395000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 500000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 2000000.0,
+        "filing_group": "single"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": null,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 90000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 106000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 150000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 212000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 74.0,
+        "part_d_surcharge_monthly": 13.7,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 395000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 295.9,
+        "part_d_surcharge_monthly": 57.0,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 500000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 2000000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": null,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 90000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 106000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 150000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 212000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 395000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 185.0,
+        "part_d_surcharge_monthly": 35.3,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 500000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 2000000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": null,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 90000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 106000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 150000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 212000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 395000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 74.0,
+        "part_d_surcharge_monthly": 13.7,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 500000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 185.0,
+        "part_d_surcharge_monthly": 35.3,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 2000000.0,
+        "filing_group": "married_filing_jointly"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": null,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 90000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 106000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 150000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 212000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 395000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 500000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2025,
+        "inflation_rate": 0.0,
+        "lookback_magi": 2000000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": null,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 90000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 106000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 150000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 212000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 395000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 500000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2033,
+        "inflation_rate": 2.5,
+        "lookback_magi": 2000000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": null,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 0.0,
+        "has_lookback_data": false,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 90000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 90000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 106000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 106000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 150000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 150000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 0.0,
+        "part_d_surcharge_monthly": 0.0,
+        "applies": false
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 212000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 212000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 395000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 395000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 500000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 500000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 406.9,
+        "part_d_surcharge_monthly": 78.6,
+        "applies": true
+      }
+    },
+    {
+      "input": {
+        "year": 2045,
+        "inflation_rate": 3.0,
+        "lookback_magi": 2000000.0,
+        "filing_group": "married_filing_separately"
+      },
+      "expected": {
+        "lookback_magi": 2000000.0,
+        "has_lookback_data": true,
+        "part_b_surcharge_monthly": 443.9,
+        "part_d_surcharge_monthly": 85.6,
+        "applies": true
+      }
+    }
+  ],
+  "next_thresholds": [
+    {
+      "filing_group": "single",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 90000.0,
+      "expected": 106000.0
+    },
+    {
+      "filing_group": "single",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 106000.0,
+      "expected": 133000.0
+    },
+    {
+      "filing_group": "single",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 150000.0,
+      "expected": 167000.0
+    },
+    {
+      "filing_group": "single",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 212000.0,
+      "expected": 500000.0
+    },
+    {
+      "filing_group": "single",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 395000.0,
+      "expected": 500000.0
+    },
+    {
+      "filing_group": "single",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 500000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "single",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 2000000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "single",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 90000.0,
+      "expected": 129150.70713605128
+    },
+    {
+      "filing_group": "single",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 106000.0,
+      "expected": 129150.70713605128
+    },
+    {
+      "filing_group": "single",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 150000.0,
+      "expected": 162047.58536881907
+    },
+    {
+      "filing_group": "single",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 212000.0,
+      "expected": 243680.57950198354
+    },
+    {
+      "filing_group": "single",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 395000.0,
+      "expected": 609201.4487549588
+    },
+    {
+      "filing_group": "single",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 500000.0,
+      "expected": 609201.4487549588
+    },
+    {
+      "filing_group": "single",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 2000000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "single",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 90000.0,
+      "expected": 191447.7908749578
+    },
+    {
+      "filing_group": "single",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 106000.0,
+      "expected": 191447.7908749578
+    },
+    {
+      "filing_group": "single",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 150000.0,
+      "expected": 191447.7908749578
+    },
+    {
+      "filing_group": "single",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 212000.0,
+      "expected": 240212.79421103196
+    },
+    {
+      "filing_group": "single",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 395000.0,
+      "expected": 903055.6173347066
+    },
+    {
+      "filing_group": "single",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 500000.0,
+      "expected": 903055.6173347066
+    },
+    {
+      "filing_group": "single",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 2000000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 90000.0,
+      "expected": 212000.0
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 106000.0,
+      "expected": 212000.0
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 150000.0,
+      "expected": 212000.0
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 212000.0,
+      "expected": 266000.0
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 395000.0,
+      "expected": 400000.0
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 500000.0,
+      "expected": 750000.0
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 2000000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 90000.0,
+      "expected": 258301.41427210256
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 106000.0,
+      "expected": 258301.41427210256
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 150000.0,
+      "expected": 258301.41427210256
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 212000.0,
+      "expected": 258301.41427210256
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 395000.0,
+      "expected": 406946.5677683125
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 500000.0,
+      "expected": 913802.1731324383
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 2000000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 90000.0,
+      "expected": 382895.5817499156
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 106000.0,
+      "expected": 382895.5817499156
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 150000.0,
+      "expected": 382895.5817499156
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 212000.0,
+      "expected": 382895.5817499156
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 395000.0,
+      "expected": 480425.5884220639
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 500000.0,
+      "expected": 603241.152379584
+    },
+    {
+      "filing_group": "married_filing_jointly",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 2000000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 90000.0,
+      "expected": 106000.0
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 106000.0,
+      "expected": 394000.0
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 150000.0,
+      "expected": 394000.0
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 212000.0,
+      "expected": 394000.0
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 395000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 500000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2025,
+      "inflation_rate": 0.0,
+      "magi": 2000000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 90000.0,
+      "expected": 129150.70713605128
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 106000.0,
+      "expected": 129150.70713605128
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 150000.0,
+      "expected": 480050.7416189076
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 212000.0,
+      "expected": 480050.7416189076
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 395000.0,
+      "expected": 480050.7416189076
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 500000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2033,
+      "inflation_rate": 2.5,
+      "magi": 2000000.0,
+      "expected": null
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 90000.0,
+      "expected": 191447.7908749578
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 106000.0,
+      "expected": 191447.7908749578
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 150000.0,
+      "expected": 191447.7908749578
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 212000.0,
+      "expected": 711607.8264597488
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 395000.0,
+      "expected": 711607.8264597488
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 500000.0,
+      "expected": 711607.8264597488
+    },
+    {
+      "filing_group": "married_filing_separately",
+      "year": 2045,
+      "inflation_rate": 3.0,
+      "magi": 2000000.0,
+      "expected": null
+    }
+  ]
+}

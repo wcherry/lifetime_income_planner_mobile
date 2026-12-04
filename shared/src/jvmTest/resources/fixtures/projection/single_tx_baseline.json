@@ -1,0 +1,3501 @@
+{
+  "name": "single_tx_baseline",
+  "description": "Single filer in Texas with taxable, IRA, and Roth accounts, Social Security and a pension.",
+  "inputs": {
+    "current_year": 2026,
+    "profile": {
+      "first_name": "Pat",
+      "last_name": "Planner",
+      "date_of_birth": "1961-03-15",
+      "marital_status": "single",
+      "filing_status": "single",
+      "state": "TX",
+      "retirement_date": "2026-01-01",
+      "life_expectancy": 92,
+      "spouse_first_name": null,
+      "spouse_last_name": null,
+      "spouse_date_of_birth": null,
+      "spouse_life_expectancy": null
+    },
+    "accounts": [
+      {
+        "id": "brokerage",
+        "name": "brokerage account",
+        "category": "taxable",
+        "account_type": "brokerage",
+        "owner": "self",
+        "current_balance": 350000.0,
+        "expected_roi": 6.0,
+        "dividend_yield": 1.8,
+        "cost_basis": 210000.0,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "ira",
+        "name": "ira account",
+        "category": "tax_deferred",
+        "account_type": "ira",
+        "owner": "self",
+        "current_balance": 650000.0,
+        "expected_roi": 6.0,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "roth",
+        "name": "roth account",
+        "category": "tax_free",
+        "account_type": "roth_ira",
+        "owner": "self",
+        "current_balance": 120000.0,
+        "expected_roi": 6.5,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "checking",
+        "name": "checking account",
+        "category": "taxable",
+        "account_type": "checking",
+        "owner": "self",
+        "current_balance": 25000.0,
+        "expected_roi": 0.5,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      }
+    ],
+    "income": [
+      {
+        "id": "ss",
+        "name": "ss income",
+        "income_type": "social_security",
+        "owner": "self",
+        "amount": 2650.0,
+        "frequency": "monthly",
+        "start_date": "2028-03-01",
+        "end_date": null,
+        "growth_rate": 0.0,
+        "cola": true,
+        "taxability": "taxable",
+        "notes": null
+      },
+      {
+        "id": "pension",
+        "name": "pension income",
+        "income_type": "pension",
+        "owner": "self",
+        "amount": 1400.0,
+        "frequency": "monthly",
+        "start_date": "2026-01-01",
+        "end_date": null,
+        "growth_rate": 0.0,
+        "cola": false,
+        "taxability": "taxable",
+        "notes": null
+      }
+    ],
+    "spending": [
+      {
+        "id": "living",
+        "name": "living spending",
+        "category": "essential",
+        "amount": 48000.0,
+        "frequency": "annual",
+        "inflation_adjusted": true,
+        "start_year": null,
+        "end_year": null,
+        "notes": null
+      },
+      {
+        "id": "health",
+        "name": "health spending",
+        "category": "healthcare",
+        "amount": 650.0,
+        "frequency": "monthly",
+        "inflation_adjusted": true,
+        "start_year": null,
+        "end_year": null,
+        "notes": null
+      },
+      {
+        "id": "travel",
+        "name": "travel spending",
+        "category": "travel",
+        "amount": 8000.0,
+        "frequency": "annual",
+        "inflation_adjusted": true,
+        "start_year": 2026,
+        "end_year": 2036,
+        "notes": null
+      }
+    ],
+    "life_events": [],
+    "assumptions": {
+      "inflation_rate": 2.5,
+      "investment_return_rate": 6.0,
+      "healthcare_inflation_rate": 4.5,
+      "social_security_cola_rate": 2.0,
+      "roth_conversion_ceiling": 0.0,
+      "roth_conversion_start_year": null,
+      "roth_conversion_end_year": null,
+      "withdrawal_strategy": "conventional",
+      "aca_benchmark_annual_premium": 0.0,
+      "medicare_part_b_annual_premium": 2220.0,
+      "avoid_early_withdrawal_penalty": false,
+      "medicare_enrollment_age": 65,
+      "roth_conversion_mode": "fixed_ceiling"
+    },
+    "assumptions_are_default": false,
+    "return_shocks": null
+  },
+  "expected": {
+    "current_year": 2026,
+    "start_year": 2026,
+    "end_year": 2053,
+    "assumptions": {
+      "inflation_rate": 2.5,
+      "investment_return_rate": 6.0,
+      "healthcare_inflation_rate": 4.5,
+      "social_security_cola_rate": 2.0,
+      "roth_conversion_ceiling": 0.0,
+      "roth_conversion_start_year": null,
+      "roth_conversion_end_year": null,
+      "withdrawal_strategy": "conventional",
+      "aca_benchmark_annual_premium": 0.0,
+      "medicare_part_b_annual_premium": 2220.0,
+      "avoid_early_withdrawal_penalty": false,
+      "medicare_enrollment_age": 65,
+      "roth_conversion_mode": "fixed_ceiling",
+      "is_default": false
+    },
+    "summary": {
+      "current_net_worth": 1145000.0,
+      "projected_ending_balance": 2933836.37,
+      "total_lifetime_income": 1535834.8,
+      "total_lifetime_spending": 2434286.17,
+      "total_lifetime_withdrawals": 2727699.59,
+      "total_lifetime_taxes": 334981.24,
+      "total_lifetime_federal_taxes": 334981.24,
+      "total_lifetime_state_taxes": 0.0,
+      "total_lifetime_roth_conversions": 0.0,
+      "total_lifetime_aca_subsidies": 0.0,
+      "total_lifetime_medicare_premiums": 119865.2,
+      "total_lifetime_irmaa_surcharges": 0.0,
+      "total_lifetime_rmd": 1374404.19,
+      "total_lifetime_social_security": 1065434.8,
+      "depletion_year": null
+    },
+    "annual": [
+      {
+        "year": 2026,
+        "primary_age": 65,
+        "spouse_age": null,
+        "starting_balance": 1145000.0,
+        "income": 16800.0,
+        "spending": 63800.0,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Medicare eligibility",
+            "detail": "Medicare eligibility begins for you (age 65).",
+            "age": 65,
+            "is_regulatory": false
+          },
+          {
+            "label": "Medicare enrollment window closes",
+            "detail": "The Medicare Initial Enrollment Period ends for you — enrolling after this without other creditable coverage risks a lifetime Part B late-enrollment penalty.",
+            "age": 65,
+            "is_regulatory": true
+          },
+          {
+            "label": "Planned retirement",
+            "detail": "Your planned retirement date.",
+            "age": 65,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 67925.0,
+        "withdrawals": 49220.0,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2220.0,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 0.0,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 6300.0,
+          "capital_gains": 20523.81,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 43623.81,
+          "magi": 43623.81,
+          "standard_deduction": 17425.0,
+          "taxable_income": 26198.81,
+          "federal_ordinary_tax": 0.0,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 0.0,
+          "state_taxable_income": 43623.81,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 0.0,
+          "effective_rate": 0.0,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": false,
+          "lookback_year": 2024,
+          "lookback_magi": 0.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1163705.0,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 350000.0,
+            "ending_balance": 321780.0,
+            "change": -28220.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 650000.0,
+            "ending_balance": 689000.0,
+            "change": 39000.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 120000.0,
+            "ending_balance": 127800.0,
+            "change": 7800.0
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 25000.0,
+            "ending_balance": 25125.0,
+            "change": 125.0
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 49220.0
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "primary_age": 66,
+        "spouse_age": null,
+        "starting_balance": 1163705.0,
+        "income": 16800.0,
+        "spending": 65551.0,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 69079.43,
+        "withdrawals": 51070.9,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2319.9,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 0.0,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 5792.04,
+          "capital_gains": 22113.75,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 44705.79,
+          "magi": 44705.79,
+          "standard_deduction": 17860.63,
+          "taxable_income": 26845.17,
+          "federal_ordinary_tax": 0.0,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 0.0,
+          "state_taxable_income": 44705.79,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 0.0,
+          "effective_rate": 0.0,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": false,
+          "lookback_year": 2025,
+          "lookback_magi": 0.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1181713.52,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 321780.0,
+            "ending_balance": 290015.9,
+            "change": -31764.1
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 689000.0,
+            "ending_balance": 730340.0,
+            "change": 41340.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 127800.0,
+            "ending_balance": 136107.0,
+            "change": 8307.0
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 25125.0,
+            "ending_balance": 25250.63,
+            "change": 125.63
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 51070.9
+          }
+        ]
+      },
+      {
+        "year": 2028,
+        "primary_age": 67,
+        "spouse_age": null,
+        "starting_balance": 1181713.52,
+        "income": 43300.0,
+        "spending": 67352.79,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Full retirement age",
+            "detail": "Full Social Security retirement age for you (67).",
+            "age": 67,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 70194.56,
+        "withdrawals": 27988.1,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2424.3,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1511.14,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 5220.29,
+          "capital_gains": 12541.86,
+          "social_security_benefits": 26500.0,
+          "taxable_social_security": 16240.33,
+          "adjusted_gross_income": 50802.48,
+          "magi": 61062.15,
+          "standard_deduction": 18307.14,
+          "taxable_income": 32495.34,
+          "federal_ordinary_tax": 1511.14,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1511.14,
+          "state_taxable_income": 34562.15,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 1511.14,
+          "effective_rate": 0.0247476387525291,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2026,
+          "lookback_magi": 43623.81,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1223919.99,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 290015.9,
+            "ending_balance": 279428.76,
+            "change": -10587.14
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 730340.0,
+            "ending_balance": 774160.4,
+            "change": 43820.4
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 136107.0,
+            "ending_balance": 144953.95,
+            "change": 8846.95
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 25250.63,
+            "ending_balance": 25376.88,
+            "change": 126.25
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 27988.096828692513
+          }
+        ]
+      },
+      {
+        "year": 2029,
+        "primary_age": 68,
+        "spouse_age": null,
+        "starting_balance": 1223919.99,
+        "income": 49236.0,
+        "spending": 69206.97,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 72764.24,
+        "withdrawals": 24094.37,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2533.39,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1590.17,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 5029.72,
+          "capital_gains": 11140.56,
+          "social_security_benefits": 32436.0,
+          "taxable_social_security": 17410.03,
+          "adjusted_gross_income": 50380.31,
+          "magi": 65406.28,
+          "standard_deduction": 18764.82,
+          "taxable_income": 31615.49,
+          "federal_ordinary_tax": 1590.17,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1590.17,
+          "state_taxable_income": 32970.28,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 1590.17,
+          "effective_rate": 0.02431213905208756,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2027,
+          "lookback_magi": 44705.79,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1272589.86,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 279428.76,
+            "ending_balance": 272100.12,
+            "change": -7328.64
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 774160.4,
+            "ending_balance": 820610.02,
+            "change": 46449.62
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 144953.95,
+            "ending_balance": 154375.96,
+            "change": 9422.01
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 25376.88,
+            "ending_balance": 25503.76,
+            "change": 126.88
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 24094.367106333248
+          }
+        ]
+      },
+      {
+        "year": 2030,
+        "primary_age": 69,
+        "spouse_age": null,
+        "starting_balance": 1272589.86,
+        "income": 49884.72,
+        "spending": 71115.17,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 75724.56,
+        "withdrawals": 25527.18,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2647.39,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1649.52,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 4897.8,
+          "capital_gains": 12146.41,
+          "social_security_benefits": 33084.72,
+          "taxable_social_security": 18428.58,
+          "adjusted_gross_income": 52272.79,
+          "magi": 66928.93,
+          "standard_deduction": 19233.94,
+          "taxable_income": 33038.85,
+          "federal_ordinary_tax": 1649.52,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1649.52,
+          "state_taxable_income": 33844.21,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 1649.52,
+          "effective_rate": 0.024645789797075667,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2028,
+          "lookback_magi": 61062.15,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1322787.25,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 272100.12,
+            "ending_balance": 262898.95,
+            "change": -9201.17
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 820610.02,
+            "ending_balance": 869846.63,
+            "change": 49236.6
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 154375.96,
+            "ending_balance": 164410.4,
+            "change": 10034.44
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 25503.76,
+            "ending_balance": 25631.28,
+            "change": 127.52
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 25527.17510682216
+          }
+        ]
+      },
+      {
+        "year": 2031,
+        "primary_age": 70,
+        "spouse_age": null,
+        "starting_balance": 1322787.25,
+        "income": 50546.41,
+        "spending": 73079.08,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Maximum Social Security",
+            "detail": "Delayed retirement credits stop growing for you (age 70).",
+            "age": 70,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 78779.57,
+        "withdrawals": 27007.72,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2766.52,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1708.73,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 4732.18,
+          "capital_gains": 13193.59,
+          "social_security_benefits": 33746.41,
+          "taxable_social_security": 19459.13,
+          "adjusted_gross_income": 54184.91,
+          "magi": 68472.19,
+          "standard_deduction": 19714.79,
+          "taxable_income": 34470.12,
+          "federal_ordinary_tax": 1708.73,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1708.73,
+          "state_taxable_income": 34725.77,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 1708.73,
+          "effective_rate": 0.02495516204057249,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2029,
+          "lookback_magi": 65406.28,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1374559.1,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 262898.95,
+            "ending_balance": 251665.16,
+            "change": -11233.79
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 869846.63,
+            "ending_balance": 922037.42,
+            "change": 52190.8
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 164410.4,
+            "ending_balance": 175097.08,
+            "change": 10686.68
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 25631.28,
+            "ending_balance": 25759.44,
+            "change": 128.16
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 27007.7222051354
+          }
+        ]
+      },
+      {
+        "year": 2032,
+        "primary_age": 71,
+        "spouse_age": null,
+        "starting_balance": 1374559.1,
+        "income": 51221.34,
+        "spending": 75100.46,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 81932.26,
+        "withdrawals": 28537.45,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2891.02,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1767.54,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 4529.97,
+          "capital_gains": 14282.51,
+          "social_security_benefits": 34421.34,
+          "taxable_social_security": 20499.68,
+          "adjusted_gross_income": 56112.16,
+          "magi": 70033.82,
+          "standard_deduction": 20207.66,
+          "taxable_income": 35904.5,
+          "federal_ordinary_tax": 1767.54,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1767.54,
+          "state_taxable_income": 35612.48,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 1767.54,
+          "effective_rate": 0.025238389288506535,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2030,
+          "lookback_magi": 66928.93,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1427953.91,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 251665.16,
+            "ending_balance": 238227.62,
+            "change": -13437.54
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 922037.42,
+            "ending_balance": 977359.67,
+            "change": 55322.25
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 175097.08,
+            "ending_balance": 186478.39,
+            "change": 11381.31
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 25759.44,
+            "ending_balance": 25888.23,
+            "change": 128.8
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 28537.452897729396
+          }
+        ]
+      },
+      {
+        "year": 2033,
+        "primary_age": 72,
+        "spouse_age": null,
+        "starting_balance": 1427953.91,
+        "income": 51909.77,
+        "spending": 77181.12,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 85185.77,
+        "withdrawals": 30117.86,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3021.11,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1825.64,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 4288.1,
+          "capital_gains": 15413.61,
+          "social_security_benefits": 35109.77,
+          "taxable_social_security": 21548.1,
+          "adjusted_gross_income": 58049.81,
+          "magi": 71611.47,
+          "standard_deduction": 20712.85,
+          "taxable_income": 37336.96,
+          "federal_ordinary_tax": 1825.64,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1825.64,
+          "state_taxable_income": 36501.71,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 1825.64,
+          "effective_rate": 0.02549369634575991,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2031,
+          "lookback_magi": 68472.19,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1483021.82,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 238227.62,
+            "ending_balance": 222403.41,
+            "change": -15824.21
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 977359.67,
+            "ending_balance": 1036001.25,
+            "change": 58641.58
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 186478.39,
+            "ending_balance": 198599.48,
+            "change": 12121.1
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 25888.23,
+            "ending_balance": 26017.68,
+            "change": 129.44
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 30117.863266109023
+          }
+        ]
+      },
+      {
+        "year": 2034,
+        "primary_age": 73,
+        "spouse_age": null,
+        "starting_balance": 1483021.82,
+        "income": 52611.96,
+        "spending": 79322.95,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 88543.33,
+        "withdrawals": 31750.5,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3157.06,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1882.73,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 4003.26,
+          "capital_gains": 16587.43,
+          "social_security_benefits": 35811.96,
+          "taxable_social_security": 22602.17,
+          "adjusted_gross_income": 59992.86,
+          "magi": 73202.66,
+          "standard_deduction": 21230.67,
+          "taxable_income": 38762.19,
+          "federal_ordinary_tax": 1882.73,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1882.73,
+          "state_taxable_income": 37390.69,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 1882.73,
+          "effective_rate": 0.025719372960867067,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2032,
+          "lookback_magi": 70033.82,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1539814.65,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 222403.41,
+            "ending_balance": 203997.12,
+            "change": -18406.3
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1036001.25,
+            "ending_balance": 1098161.32,
+            "change": 62160.07
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 198599.48,
+            "ending_balance": 211508.45,
+            "change": 12908.97
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 26017.68,
+            "ending_balance": 26147.76,
+            "change": 130.09
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 31750.502167422463
+          }
+        ]
+      },
+      {
+        "year": 2035,
+        "primary_age": 74,
+        "spouse_age": null,
+        "starting_balance": 1539814.65,
+        "income": 53328.2,
+        "spending": 81527.87,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 92008.29,
+        "withdrawals": 33436.97,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3299.13,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1938.47,
+        "tax": {
+          "ordinary_income": 16800.0,
+          "qualified_dividends": 3671.95,
+          "capital_gains": 17804.57,
+          "social_security_benefits": 36528.2,
+          "taxable_social_security": 23659.53,
+          "adjusted_gross_income": 61936.05,
+          "magi": 74804.72,
+          "standard_deduction": 21761.44,
+          "taxable_income": 40174.61,
+          "federal_ordinary_tax": 1938.47,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1938.47,
+          "state_taxable_income": 38276.52,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 1938.47,
+          "effective_rate": 0.025913748206726345,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2033,
+          "lookback_magi": 71611.47,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1598385.97,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 203997.12,
+            "ending_balance": 182799.97,
+            "change": -21197.15
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1098161.32,
+            "ending_balance": 1164051.0,
+            "change": 65889.68
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 211508.45,
+            "ending_balance": 225256.5,
+            "change": 13748.05
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 26147.76,
+            "ending_balance": 26278.5,
+            "change": 130.74
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 33436.972455783456
+          }
+        ]
+      },
+      {
+        "year": 2036,
+        "primary_age": 75,
+        "spouse_age": null,
+        "starting_balance": 1598385.97,
+        "income": 54058.77,
+        "spending": 83797.9,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "RMDs begin",
+            "detail": "Required minimum distributions must begin for you (age 75).",
+            "age": 75,
+            "is_regulatory": true
+          }
+        ],
+        "growth": 95584.12,
+        "withdrawals": 94312.84,
+        "rmd_amount": 47319.15,
+        "medicare_premiums": 3447.59,
+        "irmaa_surcharge": 0.0,
+        "contributions": 47319.1,
+        "roth_conversion": 0.0,
+        "taxes": 13807.02,
+        "tax": {
+          "ordinary_income": 64119.15,
+          "qualified_dividends": 3290.4,
+          "capital_gains": 25468.88,
+          "social_security_benefits": 37258.77,
+          "taxable_social_security": 31669.95,
+          "adjusted_gross_income": 124548.38,
+          "magi": 130137.19,
+          "standard_deduction": 22305.47,
+          "taxable_income": 102242.9,
+          "federal_ordinary_tax": 9493.13,
+          "federal_capital_gains_tax": 4313.89,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 13807.02,
+          "state_taxable_income": 92878.42,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 13807.02,
+          "effective_rate": 0.10609585454183942,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2034,
+          "lookback_magi": 73202.66,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1646976.36,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 182799.97,
+            "ending_balance": 194093.38,
+            "change": 11293.41
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1164051.0,
+            "ending_balance": 1186574.92,
+            "change": 22523.91
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 225256.5,
+            "ending_balance": 239898.17,
+            "change": 14641.67
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 26278.5,
+            "ending_balance": 26409.9,
+            "change": 131.39
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 46993.691211175246
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 47319.14645336808
+          }
+        ]
+      },
+      {
+        "year": 2037,
+        "primary_age": 76,
+        "spouse_age": null,
+        "starting_balance": 1646976.36,
+        "income": 54803.94,
+        "spending": 75638.41,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 98565.53,
+        "withdrawals": 87359.34,
+        "rmd_amount": 50066.45,
+        "medicare_premiums": 3602.73,
+        "irmaa_surcharge": 0.0,
+        "contributions": 50066.25,
+        "roth_conversion": 0.0,
+        "taxes": 12855.89,
+        "tax": {
+          "ordinary_income": 66866.45,
+          "qualified_dividends": 3493.68,
+          "capital_gains": 15896.46,
+          "social_security_benefits": 38003.94,
+          "taxable_social_security": 32303.35,
+          "adjusted_gross_income": 118559.95,
+          "magi": 124260.54,
+          "standard_deduction": 22863.11,
+          "taxable_income": 95696.84,
+          "federal_ordinary_tax": 9947.37,
+          "federal_capital_gains_tax": 2908.52,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 12855.89,
+          "state_taxable_income": 86256.59,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 12855.89,
+          "effective_rate": 0.10345914871664288,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2035,
+          "lookback_magi": 74804.72,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1708248.79,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 194093.38,
+            "ending_balance": 218512.34,
+            "change": 24418.96
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1186574.92,
+            "ending_balance": 1207702.96,
+            "change": 21128.04
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 239898.17,
+            "ending_balance": 255491.55,
+            "change": 15593.38
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 26409.9,
+            "ending_balance": 26541.95,
+            "change": 132.05
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 37292.8917089876
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 50066.452171504556
+          }
+        ]
+      },
+      {
+        "year": 2038,
+        "primary_age": 77,
+        "spouse_age": null,
+        "starting_balance": 1708248.79,
+        "income": 55564.02,
+        "spending": 77782.54,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 102312.58,
+        "withdrawals": 91737.11,
+        "rmd_amount": 52738.12,
+        "medicare_premiums": 3764.86,
+        "irmaa_surcharge": 0.0,
+        "contributions": 52738.03,
+        "roth_conversion": 0.0,
+        "taxes": 13015.71,
+        "tax": {
+          "ordinary_income": 69538.12,
+          "qualified_dividends": 3933.22,
+          "capital_gains": 13634.7,
+          "social_security_benefits": 38764.02,
+          "taxable_social_security": 32949.42,
+          "adjusted_gross_income": 120055.46,
+          "magi": 125870.07,
+          "standard_deduction": 23434.69,
+          "taxable_income": 96620.77,
+          "federal_ordinary_tax": 10380.52,
+          "federal_capital_gains_tax": 2635.19,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 13015.71,
+          "state_taxable_income": 87106.04,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 13015.71,
+          "effective_rate": 0.10340590973315823,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2036,
+          "lookback_magi": 130137.19,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1771562.29,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 218512.34,
+            "ending_balance": 245362.12,
+            "change": 26849.78
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1207702.96,
+            "ending_balance": 1227427.02,
+            "change": 19724.06
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 255491.55,
+            "ending_balance": 272098.5,
+            "change": 16606.95
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 26541.95,
+            "ending_balance": 26674.66,
+            "change": 132.71
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 38998.988353620334
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 52738.12049262153
+          }
+        ]
+      },
+      {
+        "year": 2039,
+        "primary_age": 78,
+        "spouse_age": null,
+        "starting_balance": 1771562.29,
+        "income": 56339.3,
+        "spending": 79991.66,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 106187.12,
+        "withdrawals": 96769.52,
+        "rmd_amount": 55792.14,
+        "medicare_premiums": 3934.28,
+        "irmaa_surcharge": 0.0,
+        "contributions": 55792.09,
+        "roth_conversion": 0.0,
+        "taxes": 13390.8,
+        "tax": {
+          "ordinary_income": 72592.14,
+          "qualified_dividends": 4416.52,
+          "capital_gains": 12234.08,
+          "social_security_benefits": 39539.3,
+          "taxable_social_security": 33608.41,
+          "adjusted_gross_income": 122851.14,
+          "magi": 128782.04,
+          "standard_deduction": 24020.55,
+          "taxable_income": 98830.59,
+          "federal_ordinary_tax": 10893.21,
+          "federal_capital_gains_tax": 2497.59,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 13390.8,
+          "state_taxable_income": 89242.74,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 13390.8,
+          "effective_rate": 0.10398035926039692,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2037,
+          "lookback_magi": 124260.54,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1836771.98,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 245362.12,
+            "ending_balance": 274898.55,
+            "change": 29536.43
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1227427.02,
+            "ending_balance": 1245280.5,
+            "change": 17853.48
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 272098.5,
+            "ending_balance": 289784.9,
+            "change": 17686.4
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 26674.66,
+            "ending_balance": 26808.03,
+            "change": 133.37
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 40977.38319701774
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 55792.13710660333
+          }
+        ]
+      },
+      {
+        "year": 2040,
+        "primary_age": 79,
+        "spouse_age": null,
+        "starting_balance": 1836771.98,
+        "income": 57130.09,
+        "spending": 82267.91,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 110180.8,
+        "withdrawals": 102157.46,
+        "rmd_amount": 59018.03,
+        "medicare_premiums": 4111.32,
+        "irmaa_surcharge": 0.0,
+        "contributions": 59018.0,
+        "roth_conversion": 0.0,
+        "taxes": 13890.31,
+        "tax": {
+          "ordinary_income": 75818.03,
+          "qualified_dividends": 4948.17,
+          "capital_gains": 11393.82,
+          "social_security_benefits": 40330.09,
+          "taxable_social_security": 34280.58,
+          "adjusted_gross_income": 126440.61,
+          "magi": 132490.12,
+          "standard_deduction": 24621.07,
+          "taxable_income": 101819.54,
+          "federal_ordinary_tax": 11439.01,
+          "federal_capital_gains_tax": 2451.3,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 13890.31,
+          "state_taxable_income": 92160.03,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 13890.31,
+          "effective_rate": 0.10484037557346841,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2038,
+          "lookback_magi": 125870.07,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1903813.33,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 274898.55,
+            "ending_balance": 307271.04,
+            "change": 32372.49
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1245280.5,
+            "ending_balance": 1260979.3,
+            "change": 15698.8
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 289784.9,
+            "ending_balance": 308620.92,
+            "change": 18836.02
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 26808.03,
+            "ending_balance": 26942.07,
+            "change": 134.04
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 43139.423392027085
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 59018.0331857529
+          }
+        ]
+      },
+      {
+        "year": 2041,
+        "primary_age": 80,
+        "spouse_age": null,
+        "starting_balance": 1903813.33,
+        "income": 57936.69,
+        "spending": 84613.52,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 114290.09,
+        "withdrawals": 107890.34,
+        "rmd_amount": 62424.72,
+        "medicare_premiums": 4296.33,
+        "irmaa_surcharge": 0.0,
+        "contributions": 62424.69,
+        "roth_conversion": 0.0,
+        "taxes": 14492.5,
+        "tax": {
+          "ordinary_income": 79224.72,
+          "qualified_dividends": 5530.88,
+          "capital_gains": 10954.09,
+          "social_security_benefits": 41136.69,
+          "taxable_social_security": 34966.19,
+          "adjusted_gross_income": 130675.87,
+          "magi": 136846.37,
+          "standard_deduction": 25236.6,
+          "taxable_income": 105439.27,
+          "federal_ordinary_tax": 12019.75,
+          "federal_capital_gains_tax": 2472.74,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 14492.5,
+          "state_taxable_income": 95709.68,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 14492.5,
+          "effective_rate": 0.10590340727985569,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2039,
+          "lookback_magi": 128782.04,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1972637.77,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 307271.04,
+            "ending_balance": 342666.37,
+            "change": 35395.33
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1260979.3,
+            "ending_balance": 1274213.34,
+            "change": 13234.04
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 308620.92,
+            "ending_balance": 328681.28,
+            "change": 20060.36
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 26942.07,
+            "ending_balance": 27076.78,
+            "change": 134.71
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 45465.624650780206
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 62424.717675584
+          }
+        ]
+      },
+      {
+        "year": 2042,
+        "primary_age": 81,
+        "spouse_age": null,
+        "starting_balance": 1972637.77,
+        "income": 58759.42,
+        "spending": 87030.76,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 118512.45,
+        "withdrawals": 113548.92,
+        "rmd_amount": 65681.1,
+        "medicare_premiums": 4489.66,
+        "irmaa_surcharge": 0.0,
+        "contributions": 65681.08,
+        "roth_conversion": 0.0,
+        "taxes": 15106.85,
+        "tax": {
+          "ordinary_income": 82481.1,
+          "qualified_dividends": 6167.99,
+          "capital_gains": 10794.64,
+          "social_security_benefits": 41959.42,
+          "taxable_social_security": 35665.51,
+          "adjusted_gross_income": 135109.25,
+          "magi": 141403.16,
+          "standard_deduction": 25867.51,
+          "taxable_income": 109241.74,
+          "federal_ordinary_tax": 12562.45,
+          "federal_capital_gains_tax": 2544.4,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 15106.85,
+          "state_taxable_income": 99443.74,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 15106.85,
+          "effective_rate": 0.10683528566824861,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2040,
+          "lookback_magi": 132490.12,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2043282.38,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 342666.37,
+            "ending_balance": 381039.61,
+            "change": 38373.24
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1274213.34,
+            "ending_balance": 1284985.04,
+            "change": 10771.7
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 328681.28,
+            "ending_balance": 350045.56,
+            "change": 21364.28
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 27076.78,
+            "ending_balance": 27212.16,
+            "change": 135.38
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 47867.82210055821
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 65681.0998553619
+          }
+        ]
+      },
+      {
+        "year": 2043,
+        "primary_age": 82,
+        "spouse_age": null,
+        "starting_balance": 2043282.38,
+        "income": 59598.61,
+        "spending": 89522.02,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 122850.5,
+        "withdrawals": 119950.88,
+        "rmd_amount": 69458.65,
+        "medicare_premiums": 4691.7,
+        "irmaa_surcharge": 0.0,
+        "contributions": 69458.63,
+        "roth_conversion": 0.0,
+        "taxes": 15877.15,
+        "tax": {
+          "ordinary_income": 86258.65,
+          "qualified_dividends": 6858.71,
+          "capital_gains": 10890.96,
+          "social_security_benefits": 42798.61,
+          "taxable_social_security": 36378.82,
+          "adjusted_gross_income": 140387.15,
+          "magi": 146806.94,
+          "standard_deduction": 26514.2,
+          "taxable_income": 113872.95,
+          "federal_ordinary_tax": 13214.7,
+          "federal_capital_gains_tax": 2662.45,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 15877.15,
+          "state_taxable_income": 104008.33,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 15877.15,
+          "effective_rate": 0.10814984194286732,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2041,
+          "lookback_magi": 136846.37,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2115640.63,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 381039.61,
+            "ending_balance": 422868.39,
+            "change": 41828.78
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1284985.04,
+            "ending_balance": 1292625.49,
+            "change": 7640.45
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 350045.56,
+            "ending_balance": 372798.53,
+            "change": 22752.96
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 27212.16,
+            "ending_balance": 27348.22,
+            "change": 136.06
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 50492.229444940254
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 69458.65067947567
+          }
+        ]
+      },
+      {
+        "year": 2044,
+        "primary_age": 83,
+        "spouse_age": null,
+        "starting_balance": 2115640.63,
+        "income": 60454.59,
+        "spending": 92089.75,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 127298.28,
+        "withdrawals": 126197.95,
+        "rmd_amount": 73029.69,
+        "medicare_premiums": 4902.82,
+        "irmaa_surcharge": 0.0,
+        "contributions": 73029.67,
+        "roth_conversion": 0.0,
+        "taxes": 16630.29,
+        "tax": {
+          "ordinary_income": 89829.69,
+          "qualified_dividends": 7611.63,
+          "capital_gains": 11148.61,
+          "social_security_benefits": 43654.59,
+          "taxable_social_security": 37106.4,
+          "adjusted_gross_income": 145696.32,
+          "magi": 152244.51,
+          "standard_deduction": 27177.05,
+          "taxable_income": 118519.27,
+          "federal_ordinary_tax": 13816.25,
+          "federal_capital_gains_tax": 2814.04,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 16630.29,
+          "state_taxable_income": 108589.93,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 16630.29,
+          "effective_rate": 0.1092340730003932,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2042,
+          "lookback_magi": 141403.16,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2189770.63,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 422868.39,
+            "ending_balance": 468101.91,
+            "change": 45233.51
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1292625.49,
+            "ending_balance": 1297153.33,
+            "change": 4527.84
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 372798.53,
+            "ending_balance": 397030.43,
+            "change": 24231.9
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 27348.22,
+            "ending_balance": 27484.96,
+            "change": 136.74
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 53168.262667768744
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 73029.68865226227
+          }
+        ]
+      },
+      {
+        "year": 2045,
+        "primary_age": 84,
+        "spouse_age": null,
+        "starting_balance": 2189770.63,
+        "income": 61327.68,
+        "spending": 94736.52,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 131859.72,
+        "withdrawals": 133292.19,
+        "rmd_amount": 77211.51,
+        "medicare_premiums": 5123.45,
+        "irmaa_surcharge": 0.0,
+        "contributions": 77211.49,
+        "roth_conversion": 0.0,
+        "taxes": 17548.4,
+        "tax": {
+          "ordinary_income": 94011.51,
+          "qualified_dividends": 8425.83,
+          "capital_gains": 11584.99,
+          "social_security_benefits": 44527.68,
+          "taxable_social_security": 37848.53,
+          "adjusted_gross_income": 151870.86,
+          "magi": 158550.01,
+          "standard_deduction": 27856.48,
+          "taxable_income": 124014.38,
+          "federal_ordinary_tax": 14546.78,
+          "federal_capital_gains_tax": 3001.62,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 17548.4,
+          "state_taxable_income": 114022.33,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 17548.4,
+          "effective_rate": 0.11068055072102624,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2043,
+          "lookback_magi": 146806.94,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2265549.65,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 468101.91,
+            "ending_balance": 517318.83,
+            "change": 49216.93
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1297153.33,
+            "ending_balance": 1297771.02,
+            "change": 617.69
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 397030.43,
+            "ending_balance": 422837.41,
+            "change": 25806.98
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 27484.96,
+            "ending_balance": 27622.39,
+            "change": 137.42
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 56080.67892889587
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 77211.50772865965
+          }
+        ]
+      },
+      {
+        "year": 2046,
+        "primary_age": 85,
+        "spouse_age": null,
+        "starting_balance": 2265549.65,
+        "income": 62218.23,
+        "spending": 97464.96,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 136527.93,
+        "withdrawals": 140136.5,
+        "rmd_amount": 81110.69,
+        "medicare_premiums": 5354.01,
+        "irmaa_surcharge": 0.0,
+        "contributions": 81110.67,
+        "roth_conversion": 0.0,
+        "taxes": 18425.09,
+        "tax": {
+          "ordinary_income": 97910.69,
+          "qualified_dividends": 9311.74,
+          "capital_gains": 12125.07,
+          "social_security_benefits": 45418.23,
+          "taxable_social_security": 38605.5,
+          "adjusted_gross_income": 157952.99,
+          "magi": 164765.72,
+          "standard_deduction": 28552.89,
+          "taxable_income": 129400.1,
+          "federal_ordinary_tax": 15209.57,
+          "federal_capital_gains_tax": 3215.52,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 18425.09,
+          "state_taxable_income": 119347.49,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 18425.09,
+          "effective_rate": 0.11182600067792825,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2044,
+          "lookback_magi": 152244.51,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2343051.76,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 517318.83,
+            "ending_balance": 570442.83,
+            "change": 53123.99
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1297771.02,
+            "ending_balance": 1294526.59,
+            "change": -3244.43
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 422837.41,
+            "ending_balance": 450321.84,
+            "change": 27484.43
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 27622.39,
+            "ending_balance": 27760.5,
+            "change": 138.11
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 59025.80893709138
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 81110.68886895698
+          }
+        ]
+      },
+      {
+        "year": 2047,
+        "primary_age": 86,
+        "spouse_age": null,
+        "starting_balance": 2343051.76,
+        "income": 63126.6,
+        "spending": 100277.81,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 141307.89,
+        "withdrawals": 147271.35,
+        "rmd_amount": 85166.22,
+        "medicare_premiums": 5594.94,
+        "irmaa_surcharge": 0.0,
+        "contributions": 85166.21,
+        "roth_conversion": 0.0,
+        "taxes": 19358.99,
+        "tax": {
+          "ordinary_income": 101966.22,
+          "qualified_dividends": 10267.97,
+          "capital_gains": 12784.94,
+          "social_security_benefits": 46326.6,
+          "taxable_social_security": 39377.61,
+          "adjusted_gross_income": 164396.74,
+          "magi": 171345.73,
+          "standard_deduction": 29266.71,
+          "taxable_income": 135130.03,
+          "federal_ordinary_tax": 15901.05,
+          "federal_capital_gains_tax": 3457.94,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 19358.99,
+          "state_taxable_income": 125019.14,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 19358.99,
+          "effective_rate": 0.11298204011217201,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2045,
+          "lookback_magi": 158550.01,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2422254.51,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 570442.83,
+            "ending_balance": 627730.48,
+            "change": 57287.65
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1294526.59,
+            "ending_balance": 1287031.97,
+            "change": -7494.63
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 450321.84,
+            "ending_balance": 479592.76,
+            "change": 29270.92
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 27760.5,
+            "ending_balance": 27899.3,
+            "change": 138.8
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 62105.123460760384
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 85166.22331240482
+          }
+        ]
+      },
+      {
+        "year": 2048,
+        "primary_age": 87,
+        "spouse_age": null,
+        "starting_balance": 2422254.51,
+        "income": 64053.13,
+        "spending": 103177.91,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 146198.77,
+        "withdrawals": 154697.34,
+        "rmd_amount": 89377.22,
+        "medicare_premiums": 5846.71,
+        "irmaa_surcharge": 0.0,
+        "contributions": 89377.2,
+        "roth_conversion": 0.0,
+        "taxes": 20348.65,
+        "tax": {
+          "ordinary_income": 106177.22,
+          "qualified_dividends": 11299.15,
+          "capital_gains": 13552.7,
+          "social_security_benefits": 47253.13,
+          "taxable_social_security": 40165.16,
+          "adjusted_gross_income": 171194.22,
+          "magi": 178282.19,
+          "standard_deduction": 29998.38,
+          "taxable_income": 141195.84,
+          "federal_ordinary_tax": 16620.87,
+          "federal_capital_gains_tax": 3727.78,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 20348.65,
+          "state_taxable_income": 131029.07,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 20348.65,
+          "effective_rate": 0.11413728899643176,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2046,
+          "lookback_magi": 164765.72,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2503133.14,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 627730.48,
+            "ending_balance": 689451.39,
+            "change": 61720.91
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1287031.97,
+            "ending_balance": 1274876.66,
+            "change": -12155.3
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 479592.76,
+            "ending_balance": 510766.29,
+            "change": 31173.53
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 27899.3,
+            "ending_balance": 28038.8,
+            "change": 139.5
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 65320.12076275714
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 89377.21990951819
+          }
+        ]
+      },
+      {
+        "year": 2049,
+        "primary_age": 88,
+        "spouse_age": null,
+        "starting_balance": 2503133.14,
+        "income": 64998.19,
+        "spending": 106168.21,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 151199.69,
+        "withdrawals": 161573.88,
+        "rmd_amount": 93056.69,
+        "medicare_premiums": 6109.81,
+        "irmaa_surcharge": 0.0,
+        "contributions": 93056.67,
+        "roth_conversion": 0.0,
+        "taxes": 21237.38,
+        "tax": {
+          "ordinary_income": 109856.69,
+          "qualified_dividends": 12410.13,
+          "capital_gains": 14387.6,
+          "social_security_benefits": 48198.19,
+          "taxable_social_security": 40968.46,
+          "adjusted_gross_income": 177622.87,
+          "magi": 184852.6,
+          "standard_deduction": 30748.34,
+          "taxable_income": 146874.53,
+          "federal_ordinary_tax": 17217.72,
+          "federal_capital_gains_tax": 4019.66,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 21237.38,
+          "state_taxable_income": 136654.41,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 21237.38,
+          "effective_rate": 0.11488816613855003,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2047,
+          "lookback_magi": 171345.73,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2585815.62,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 689451.39,
+            "ending_balance": 755357.96,
+            "change": 65906.57
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1274876.66,
+            "ending_balance": 1258312.57,
+            "change": -16564.09
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 510766.29,
+            "ending_balance": 543966.1,
+            "change": 33199.81
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 28038.8,
+            "ending_balance": 28178.99,
+            "change": 140.19
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 68517.1860406949
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 93056.69086053775
+          }
+        ]
+      },
+      {
+        "year": 2050,
+        "primary_age": 89,
+        "spouse_age": null,
+        "starting_balance": 2585815.62,
+        "income": 65962.15,
+        "spending": 109251.75,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 156318.92,
+        "withdrawals": 169547.35,
+        "rmd_amount": 97543.61,
+        "medicare_premiums": 6384.75,
+        "irmaa_surcharge": 0.0,
+        "contributions": 97543.59,
+        "roth_conversion": 0.0,
+        "taxes": 22329.42,
+        "tax": {
+          "ordinary_income": 114343.61,
+          "qualified_dividends": 13596.44,
+          "capital_gains": 15359.62,
+          "social_security_benefits": 49162.15,
+          "taxable_social_security": 41787.83,
+          "adjusted_gross_income": 185087.51,
+          "magi": 192461.83,
+          "standard_deduction": 31517.05,
+          "taxable_income": 153570.46,
+          "federal_ordinary_tax": 17986.01,
+          "federal_capital_gains_tax": 4343.41,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 22329.42,
+          "state_taxable_income": 143299.67,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 22329.42,
+          "effective_rate": 0.11601997252842312,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2048,
+          "lookback_magi": 178282.19,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2670130.78,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 755357.96,
+            "ending_balance": 826219.28,
+            "change": 70861.32
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1258312.57,
+            "ending_balance": 1236267.72,
+            "change": -22044.86
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 543966.1,
+            "ending_balance": 579323.89,
+            "change": 35357.8
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 28178.99,
+            "ending_balance": 28319.89,
+            "change": 140.89
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 72003.74401345394
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 97543.61037334817
+          }
+        ]
+      },
+      {
+        "year": 2051,
+        "primary_age": 90,
+        "spouse_age": null,
+        "starting_balance": 2670130.78,
+        "income": 66945.4,
+        "spending": 112431.71,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 161546.87,
+        "withdrawals": 176773.91,
+        "rmd_amount": 101333.42,
+        "medicare_premiums": 6672.06,
+        "irmaa_surcharge": 0.0,
+        "contributions": 101333.39,
+        "roth_conversion": 0.0,
+        "taxes": 23282.14,
+        "tax": {
+          "ordinary_income": 118133.42,
+          "qualified_dividends": 14871.95,
+          "capital_gains": 16378.61,
+          "social_security_benefits": 50145.4,
+          "taxable_social_security": 42623.59,
+          "adjusted_gross_income": 192007.56,
+          "magi": 199529.37,
+          "standard_deduction": 32304.98,
+          "taxable_income": 159702.59,
+          "federal_ordinary_tax": 18594.56,
+          "federal_capital_gains_tax": 4687.58,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 23282.14,
+          "state_taxable_income": 149383.98,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 23282.14,
+          "effective_rate": 0.11668528427622209,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2049,
+          "lookback_magi": 184852.6,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2756237.14,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 826219.28,
+            "ending_balance": 901685.34,
+            "change": 75466.06
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1236267.72,
+            "ending_balance": 1209110.36,
+            "change": -27157.36
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 579323.89,
+            "ending_balance": 616979.95,
+            "change": 37656.05
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 28319.89,
+            "ending_balance": 28461.49,
+            "change": 141.6
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 75440.48964174915
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 101333.41949768974
+          }
+        ]
+      },
+      {
+        "year": 2052,
+        "primary_age": 91,
+        "spouse_age": null,
+        "starting_balance": 2756237.14,
+        "income": 67948.3,
+        "spending": 115711.35,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 166893.75,
+        "withdrawals": 184133.8,
+        "rmd_amount": 105140.03,
+        "medicare_premiums": 6972.31,
+        "irmaa_surcharge": 0.0,
+        "contributions": 105140.0,
+        "roth_conversion": 0.0,
+        "taxes": 24258.45,
+        "tax": {
+          "ordinary_income": 121940.03,
+          "qualified_dividends": 16230.34,
+          "capital_gains": 17490.97,
+          "social_security_benefits": 51148.3,
+          "taxable_social_security": 43476.06,
+          "adjusted_gross_income": 199137.4,
+          "magi": 206809.64,
+          "standard_deduction": 33112.6,
+          "taxable_income": 166024.8,
+          "federal_ordinary_tax": 19200.26,
+          "federal_capital_gains_tax": 5058.2,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 24258.45,
+          "state_taxable_income": 155661.34,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 24258.45,
+          "effective_rate": 0.11729846138271582,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2050,
+          "lookback_magi": 192461.83,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2844137.08,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 901685.34,
+            "ending_balance": 981932.69,
+            "change": 80247.35
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1209110.36,
+            "ending_balance": 1176516.95,
+            "change": -32593.41
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 616979.95,
+            "ending_balance": 657083.64,
+            "change": 40103.7
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 28461.49,
+            "ending_balance": 28603.8,
+            "change": 142.31
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 78993.77301931061
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 105140.03143012468
+          }
+        ]
+      },
+      {
+        "year": 2053,
+        "primary_age": 92,
+        "spouse_age": null,
+        "starting_balance": 2844137.08,
+        "income": 68971.27,
+        "spending": 119094.08,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 172360.43,
+        "withdrawals": 191597.86,
+        "rmd_amount": 108936.75,
+        "medicare_premiums": 7286.06,
+        "irmaa_surcharge": 0.0,
+        "contributions": 108936.72,
+        "roth_conversion": 0.0,
+        "taxes": 25252.27,
+        "tax": {
+          "ordinary_income": 125736.75,
+          "qualified_dividends": 17674.79,
+          "capital_gains": 18693.38,
+          "social_security_benefits": 52171.27,
+          "taxable_social_security": 44345.58,
+          "adjusted_gross_income": 206450.5,
+          "magi": 214276.19,
+          "standard_deduction": 33940.42,
+          "taxable_income": 172510.09,
+          "federal_ordinary_tax": 19797.05,
+          "federal_capital_gains_tax": 5455.22,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 25252.27,
+          "state_taxable_income": 162104.92,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 25252.27,
+          "effective_rate": 0.11784918030435343,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2051,
+          "lookback_magi": 199529.37,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2933836.37,
+        "account_balances": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "starting_balance": 981932.69,
+            "ending_balance": 1067124.27,
+            "change": 85191.58
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1176516.95,
+            "ending_balance": 1138171.21,
+            "change": -38345.74
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 657083.64,
+            "ending_balance": 699794.08,
+            "change": 42710.44
+          },
+          {
+            "account_id": "checking",
+            "account_name": "checking account",
+            "category": "taxable",
+            "starting_balance": 28603.8,
+            "ending_balance": 28746.82,
+            "change": 143.02
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 82661.10725608241
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 108936.75478732362
+          }
+        ]
+      }
+    ],
+    "quarterly": [
+      {
+        "label": "2026 Q1",
+        "year": 2026,
+        "quarter": 1,
+        "income": 4200.0,
+        "spending": 15950.0,
+        "estimated_tax": 0.0,
+        "total_withdrawal": 12305.0,
+        "withdrawals": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 12305.0
+          }
+        ]
+      },
+      {
+        "label": "2026 Q2",
+        "year": 2026,
+        "quarter": 2,
+        "income": 4200.0,
+        "spending": 15950.0,
+        "estimated_tax": 0.0,
+        "total_withdrawal": 12305.0,
+        "withdrawals": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 12305.0
+          }
+        ]
+      },
+      {
+        "label": "2026 Q3",
+        "year": 2026,
+        "quarter": 3,
+        "income": 4200.0,
+        "spending": 15950.0,
+        "estimated_tax": 0.0,
+        "total_withdrawal": 12305.0,
+        "withdrawals": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 12305.0
+          }
+        ]
+      },
+      {
+        "label": "2026 Q4",
+        "year": 2026,
+        "quarter": 4,
+        "income": 4200.0,
+        "spending": 15950.0,
+        "estimated_tax": 0.0,
+        "total_withdrawal": 12305.0,
+        "withdrawals": [
+          {
+            "account_id": "brokerage",
+            "account_name": "brokerage account",
+            "category": "taxable",
+            "amount": 12305.0
+          }
+        ]
+      }
+    ],
+    "estimated_taxes": {
+      "tax_year": 2026,
+      "total": 0.0,
+      "note": "Four equal installments of your projected 2026 tax, due on the IRS estimated-tax dates.",
+      "payments": [
+        {
+          "label": "2026 Q1",
+          "period": "Jan – Mar",
+          "due_date": "2026-04-15",
+          "amount": 0.0
+        },
+        {
+          "label": "2026 Q2",
+          "period": "Apr – May",
+          "due_date": "2026-06-15",
+          "amount": 0.0
+        },
+        {
+          "label": "2026 Q3",
+          "period": "Jun – Aug",
+          "due_date": "2026-09-15",
+          "amount": 0.0
+        },
+        {
+          "label": "2026 Q4",
+          "period": "Sep – Dec",
+          "due_date": "2027-01-15",
+          "amount": 0.0
+        }
+      ]
+    }
+  },
+  "expected_tasks": [
+    {
+      "key": "withdrawal:2026-Q1:brokerage",
+      "category": "withdrawal",
+      "title": "Take a $12305 withdrawal from brokerage account",
+      "detail": "Planned for 2026 Q1.",
+      "period": "2026 Q1",
+      "completed": false
+    },
+    {
+      "key": "milestone:2026:Medicare-enrollment-window-closes",
+      "category": "regulatory",
+      "title": "Medicare enrollment window closes",
+      "detail": "The Medicare Initial Enrollment Period ends for you — enrolling after this without other creditable coverage risks a lifetime Part B late-enrollment penalty.",
+      "period": "2026",
+      "completed": false
+    }
+  ],
+  "expected_insights": [
+    {
+      "category": "negative_cash_flow",
+      "severity": "high",
+      "title": "Negative cash flow last quarter",
+      "message": "2026 Q1 had a net cash flow of -150.25 — spending and taxes exceeded income and withdrawals."
+    },
+    {
+      "category": "sequence_of_return_risk",
+      "severity": "high",
+      "title": "Elevated sequence-of-return risk",
+      "message": "Plan success probability is 62% within the first 5 years of retirement, when early downturns do the most lasting damage."
+    },
+    {
+      "category": "regulatory_milestone",
+      "severity": "medium",
+      "title": "Medicare enrollment window closes",
+      "message": "The Medicare Initial Enrollment Period ends for you — enrolling after this without other creditable coverage risks a lifetime Part B late-enrollment penalty. This applies this year."
+    },
+    {
+      "category": "unexpected_spending",
+      "severity": "medium",
+      "title": "Spending deviated from plan",
+      "message": "2026 Q1 actual spending differed from the plan by 19% (-2345.67)."
+    },
+    {
+      "category": "quarterly_review_due",
+      "severity": "low",
+      "title": "Quarterly review due",
+      "message": "This quarter hasn't been reviewed yet — enter actuals to keep the plan current."
+    }
+  ]
+}

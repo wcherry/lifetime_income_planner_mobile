@@ -1,0 +1,3802 @@
+{
+  "name": "tax_optimized_mixed_basis",
+  "description": "Tax-optimized sequencing with low- and high-gain taxable accounts and a pension near the 12%/15% boundary.",
+  "inputs": {
+    "current_year": 2026,
+    "profile": {
+      "first_name": "Pat",
+      "last_name": "Planner",
+      "date_of_birth": "1965-01-01",
+      "marital_status": "single",
+      "filing_status": "single",
+      "state": "TX",
+      "retirement_date": "2026-01-01",
+      "life_expectancy": 92,
+      "spouse_first_name": null,
+      "spouse_last_name": null,
+      "spouse_date_of_birth": null,
+      "spouse_life_expectancy": null
+    },
+    "accounts": [
+      {
+        "id": "cheap",
+        "name": "cheap account",
+        "category": "taxable",
+        "account_type": "brokerage",
+        "owner": "self",
+        "current_balance": 150000.0,
+        "expected_roi": 6.0,
+        "dividend_yield": 1.0,
+        "cost_basis": 135000.0,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "pricey",
+        "name": "pricey account",
+        "category": "taxable",
+        "account_type": "brokerage",
+        "owner": "self",
+        "current_balance": 400000.0,
+        "expected_roi": 6.0,
+        "dividend_yield": 1.0,
+        "cost_basis": 40000.0,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "ira",
+        "name": "ira account",
+        "category": "tax_deferred",
+        "account_type": "ira",
+        "owner": "self",
+        "current_balance": 500000.0,
+        "expected_roi": 6.0,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "roth",
+        "name": "roth account",
+        "category": "tax_free",
+        "account_type": "roth_ira",
+        "owner": "self",
+        "current_balance": 80000.0,
+        "expected_roi": 6.0,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      }
+    ],
+    "income": [
+      {
+        "id": "pension",
+        "name": "pension income",
+        "income_type": "pension",
+        "owner": "self",
+        "amount": 63400.0,
+        "frequency": "annual",
+        "start_date": "2020-01-01",
+        "end_date": null,
+        "growth_rate": 0.0,
+        "cola": false,
+        "taxability": "taxable",
+        "notes": null
+      }
+    ],
+    "spending": [
+      {
+        "id": "living",
+        "name": "living spending",
+        "category": "essential",
+        "amount": 100000.0,
+        "frequency": "annual",
+        "inflation_adjusted": true,
+        "start_year": null,
+        "end_year": null,
+        "notes": null
+      }
+    ],
+    "life_events": [],
+    "assumptions": {
+      "inflation_rate": 2.5,
+      "investment_return_rate": 6.0,
+      "healthcare_inflation_rate": 4.5,
+      "social_security_cola_rate": 2.0,
+      "roth_conversion_ceiling": 0.0,
+      "roth_conversion_start_year": null,
+      "roth_conversion_end_year": null,
+      "withdrawal_strategy": "tax_optimized",
+      "aca_benchmark_annual_premium": 0.0,
+      "medicare_part_b_annual_premium": 2220.0,
+      "avoid_early_withdrawal_penalty": false,
+      "medicare_enrollment_age": 65,
+      "roth_conversion_mode": "fixed_ceiling"
+    },
+    "assumptions_are_default": false,
+    "return_shocks": null
+  },
+  "expected": {
+    "current_year": 2026,
+    "start_year": 2026,
+    "end_year": 2057,
+    "assumptions": {
+      "inflation_rate": 2.5,
+      "investment_return_rate": 6.0,
+      "healthcare_inflation_rate": 4.5,
+      "social_security_cola_rate": 2.0,
+      "roth_conversion_ceiling": 0.0,
+      "roth_conversion_start_year": null,
+      "roth_conversion_end_year": null,
+      "withdrawal_strategy": "tax_optimized",
+      "aca_benchmark_annual_premium": 0.0,
+      "medicare_part_b_annual_premium": 2220.0,
+      "avoid_early_withdrawal_penalty": false,
+      "medicare_enrollment_age": 65,
+      "roth_conversion_mode": "fixed_ceiling",
+      "is_default": false
+    },
+    "summary": {
+      "current_net_worth": 1130000.0,
+      "projected_ending_balance": 0.0,
+      "total_lifetime_income": 2028800.0,
+      "total_lifetime_spending": 4815027.75,
+      "total_lifetime_withdrawals": 2778850.3,
+      "total_lifetime_taxes": 496325.04,
+      "total_lifetime_federal_taxes": 496325.04,
+      "total_lifetime_state_taxes": 0.0,
+      "total_lifetime_roth_conversions": 0.0,
+      "total_lifetime_aca_subsidies": 0.0,
+      "total_lifetime_medicare_premiums": 142941.48,
+      "total_lifetime_irmaa_surcharges": 12628.8,
+      "total_lifetime_rmd": 335779.9,
+      "total_lifetime_social_security": 0.0,
+      "depletion_year": 2053
+    },
+    "annual": [
+      {
+        "year": 2026,
+        "primary_age": 61,
+        "spouse_age": null,
+        "starting_balance": 1130000.0,
+        "income": 63400.0,
+        "spending": 100000.0,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Planned retirement",
+            "detail": "Your planned retirement date.",
+            "age": 61,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 67800.0,
+        "withdrawals": 43639.72,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 0.0,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 7039.79,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 5500.0,
+          "capital_gains": 6175.43,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 75075.43,
+          "magi": 75075.43,
+          "standard_deduction": 15375.0,
+          "taxable_income": 59700.43,
+          "federal_ordinary_tax": 5518.54,
+          "federal_capital_gains_tax": 1521.25,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 7039.79,
+          "state_taxable_income": 75075.43,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 7039.79,
+          "effective_rate": 0.0937695548133276,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": false,
+          "lookback_year": 2024,
+          "lookback_magi": 0.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 0,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1154160.28,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 150000.0,
+            "ending_balance": 115360.28,
+            "change": -34639.72
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 400000.0,
+            "ending_balance": 424000.0,
+            "change": 24000.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 500000.0,
+            "ending_balance": 530000.0,
+            "change": 30000.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 80000.0,
+            "ending_balance": 84800.0,
+            "change": 4800.0
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "amount": 43639.72399822662
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "primary_age": 62,
+        "spouse_age": null,
+        "starting_balance": 1154160.28,
+        "income": 63400.0,
+        "spending": 102500.0,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Social Security eligibility",
+            "detail": "Earliest Social Security for you (age 62, reduced benefit).",
+            "age": 62,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 69249.62,
+        "withdrawals": 46152.39,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 0.0,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 7052.53,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 5393.6,
+          "capital_gains": 8338.32,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 77131.92,
+          "magi": 77131.92,
+          "standard_deduction": 15759.37,
+          "taxable_income": 61372.55,
+          "federal_ordinary_tax": 5466.3,
+          "federal_capital_gains_tax": 1586.22,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 7052.53,
+          "state_taxable_income": 77131.92,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 7052.53,
+          "effective_rate": 0.09143458323659008,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": false,
+          "lookback_year": 2025,
+          "lookback_magi": 0.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 0,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1177257.5,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 115360.28,
+            "ending_balance": 76129.5,
+            "change": -39230.77
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 424000.0,
+            "ending_balance": 449440.0,
+            "change": 25440.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 530000.0,
+            "ending_balance": 561800.0,
+            "change": 31800.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 84800.0,
+            "ending_balance": 89888.0,
+            "change": 5088.0
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "amount": 46152.38852620515
+          }
+        ]
+      },
+      {
+        "year": 2028,
+        "primary_age": 63,
+        "spouse_age": null,
+        "starting_balance": 1177257.5,
+        "income": 63400.0,
+        "spending": 105062.5,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 70635.45,
+        "withdrawals": 48730.89,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 0.0,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 7068.63,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 5255.7,
+          "capital_gains": 10604.45,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 79260.15,
+          "magi": 79260.15,
+          "standard_deduction": 16153.36,
+          "taxable_income": 63106.79,
+          "federal_ordinary_tax": 5412.76,
+          "federal_capital_gains_tax": 1655.87,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 7068.63,
+          "state_taxable_income": 79260.15,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 7068.63,
+          "effective_rate": 0.08918261716666763,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2026,
+          "lookback_magi": 75075.43,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 0,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1199162.06,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 76129.5,
+            "ending_balance": 31966.38,
+            "change": -44163.12
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 449440.0,
+            "ending_balance": 476406.4,
+            "change": 26966.4
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 561800.0,
+            "ending_balance": 595508.0,
+            "change": 33708.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 89888.0,
+            "ending_balance": 95281.28,
+            "change": 5393.28
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "amount": 48730.88952592455
+          }
+        ]
+      },
+      {
+        "year": 2029,
+        "primary_age": 64,
+        "spouse_age": null,
+        "starting_balance": 1199162.06,
+        "income": 63400.0,
+        "spending": 107689.06,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Medicare enrollment window opens",
+            "detail": "The Medicare Initial Enrollment Period begins for you — 3 months before turning 65.",
+            "age": 64,
+            "is_regulatory": true
+          }
+        ],
+        "growth": 71949.72,
+        "withdrawals": 53293.23,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 0.0,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 9004.49,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 5083.73,
+          "capital_gains": 25753.56,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 94237.29,
+          "magi": 94237.29,
+          "standard_deduction": 16557.19,
+          "taxable_income": 77680.1,
+          "federal_ordinary_tax": 5357.88,
+          "federal_capital_gains_tax": 3646.61,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 9004.49,
+          "state_taxable_income": 94237.29,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 9004.49,
+          "effective_rate": 0.09555123054577414,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2027,
+          "lookback_magi": 77131.92,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 0,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1217818.56,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 31966.38,
+            "ending_balance": 0.0,
+            "change": -31966.38
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 476406.4,
+            "ending_balance": 485581.92,
+            "change": 9175.52
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 595508.0,
+            "ending_balance": 631238.48,
+            "change": 35730.48
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 95281.28,
+            "ending_balance": 100998.16,
+            "change": 5716.88
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "amount": 33884.367837004
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 19408.859893050423
+          }
+        ]
+      },
+      {
+        "year": 2030,
+        "primary_age": 65,
+        "spouse_age": null,
+        "starting_balance": 1217818.56,
+        "income": 63400.0,
+        "spending": 110381.29,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Medicare eligibility",
+            "detail": "Medicare eligibility begins for you (age 65).",
+            "age": 65,
+            "is_regulatory": false
+          },
+          {
+            "label": "Medicare enrollment window closes",
+            "detail": "The Medicare Initial Enrollment Period ends for you — enrolling after this without other creditable coverage risks a lifetime Part B late-enrollment penalty.",
+            "age": 65,
+            "is_regulatory": true
+          }
+        ],
+        "growth": 73069.11,
+        "withdrawals": 62022.33,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2647.39,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 12394.09,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 4855.82,
+          "capital_gains": 54775.05,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 123030.87,
+          "magi": 123030.87,
+          "standard_deduction": 19233.94,
+          "taxable_income": 103796.93,
+          "federal_ordinary_tax": 5030.09,
+          "federal_capital_gains_tax": 7364.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 12394.09,
+          "state_taxable_income": 123030.87,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 12394.09,
+          "effective_rate": 0.10073966048511801,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2028,
+          "lookback_magi": 79260.15,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1228865.34,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 485581.92,
+            "ending_balance": 452694.51,
+            "change": -32887.41
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 631238.48,
+            "ending_balance": 669112.79,
+            "change": 37874.31
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 100998.16,
+            "ending_balance": 107058.05,
+            "change": 6059.89
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 62022.33016127029
+          }
+        ]
+      },
+      {
+        "year": 2031,
+        "primary_age": 66,
+        "spouse_age": null,
+        "starting_balance": 1228865.34,
+        "income": 63400.0,
+        "spending": 113140.82,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 73731.92,
+        "withdrawals": 64858.2,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2766.52,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 12351.29,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 4526.95,
+          "capital_gains": 57096.66,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 125023.61,
+          "magi": 125023.61,
+          "standard_deduction": 19714.79,
+          "taxable_income": 105308.82,
+          "federal_ordinary_tax": 4965.64,
+          "federal_capital_gains_tax": 7385.65,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 12351.29,
+          "state_taxable_income": 125023.61,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 12351.29,
+          "effective_rate": 0.09879162273050324,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2029,
+          "lookback_magi": 94237.29,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1237739.06,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 452694.51,
+            "ending_balance": 414997.98,
+            "change": -37696.53
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 669112.79,
+            "ending_balance": 709259.56,
+            "change": 40146.77
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 107058.05,
+            "ending_balance": 113481.53,
+            "change": 6423.48
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 64858.200073869535
+          }
+        ]
+      },
+      {
+        "year": 2032,
+        "primary_age": 67,
+        "spouse_age": null,
+        "starting_balance": 1237739.06,
+        "income": 63400.0,
+        "spending": 115969.34,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Full retirement age",
+            "detail": "Full Social Security retirement age for you (67).",
+            "age": 67,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 74264.34,
+        "withdrawals": 67760.65,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2891.02,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 12300.71,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 4149.98,
+          "capital_gains": 59471.52,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 127021.5,
+          "magi": 127021.5,
+          "standard_deduction": 20207.66,
+          "taxable_income": 106813.84,
+          "federal_ordinary_tax": 4899.58,
+          "federal_capital_gains_tax": 7401.13,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 12300.71,
+          "state_taxable_income": 127021.5,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 12300.71,
+          "effective_rate": 0.0968396096016823,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2030,
+          "lookback_magi": 123030.87,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1244242.76,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 414997.98,
+            "ending_balance": 372137.21,
+            "change": -42860.77
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 709259.56,
+            "ending_balance": 751815.13,
+            "change": 42555.57
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 113481.53,
+            "ending_balance": 120290.42,
+            "change": 6808.89
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 67760.64946432639
+          }
+        ]
+      },
+      {
+        "year": 2033,
+        "primary_age": 68,
+        "spouse_age": null,
+        "starting_balance": 1244242.76,
+        "income": 63400.0,
+        "spending": 118868.58,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 74654.57,
+        "withdrawals": 70731.12,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3021.11,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 12241.85,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 3721.37,
+          "capital_gains": 61901.11,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 129022.48,
+          "magi": 129022.48,
+          "standard_deduction": 20712.85,
+          "taxable_income": 108309.63,
+          "federal_ordinary_tax": 4831.87,
+          "federal_capital_gains_tax": 7409.98,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 12241.85,
+          "state_taxable_income": 129022.48,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 12241.85,
+          "effective_rate": 0.09488150022779365,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2031,
+          "lookback_magi": 125023.61,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1248166.2,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 372137.21,
+            "ending_balance": 323734.32,
+            "change": -48402.89
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 751815.13,
+            "ending_balance": 796924.04,
+            "change": 45108.91
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 120290.42,
+            "ending_balance": 127507.85,
+            "change": 7217.43
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 70731.12027442407
+          }
+        ]
+      },
+      {
+        "year": 2034,
+        "primary_age": 69,
+        "spouse_age": null,
+        "starting_balance": 1248166.2,
+        "income": 63400.0,
+        "spending": 121840.29,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 74889.97,
+        "withdrawals": 73771.07,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3157.06,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 12174.12,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 3237.34,
+          "capital_gains": 64386.89,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 131024.23,
+          "magi": 131024.23,
+          "standard_deduction": 21230.67,
+          "taxable_income": 109793.56,
+          "federal_ordinary_tax": 4762.47,
+          "federal_capital_gains_tax": 7411.66,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 12174.12,
+          "state_taxable_income": 131024.23,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 12174.12,
+          "effective_rate": 0.0929150359645493,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2032,
+          "lookback_magi": 127021.5,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1249285.11,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 323734.32,
+            "ending_balance": 269387.31,
+            "change": -54347.01
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 796924.04,
+            "ending_balance": 844739.48,
+            "change": 47815.44
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 127507.85,
+            "ending_balance": 135158.32,
+            "change": 7650.47
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 73771.06736472285
+          }
+        ]
+      },
+      {
+        "year": 2035,
+        "primary_age": 70,
+        "spouse_age": null,
+        "starting_balance": 1249285.11,
+        "income": 63400.0,
+        "spending": 124886.3,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Maximum Social Security",
+            "detail": "Delayed retirement credits stop growing for you (age 70).",
+            "age": 70,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 74957.11,
+        "withdrawals": 76881.96,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3299.13,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 12096.93,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 2693.87,
+          "capital_gains": 66930.33,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 133024.2,
+          "magi": 133024.2,
+          "standard_deduction": 21761.44,
+          "taxable_income": 111262.77,
+          "federal_ordinary_tax": 4691.33,
+          "federal_capital_gains_tax": 7405.6,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 12096.93,
+          "state_taxable_income": 133024.2,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 12096.93,
+          "effective_rate": 0.09093780562774717,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2033,
+          "lookback_magi": 129022.48,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1247360.26,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 269387.31,
+            "ending_balance": 208668.59,
+            "change": -60718.72
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 844739.48,
+            "ending_balance": 895423.85,
+            "change": 50684.37
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 135158.32,
+            "ending_balance": 143267.82,
+            "change": 8109.5
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 76881.95804120364
+          }
+        ]
+      },
+      {
+        "year": 2036,
+        "primary_age": 71,
+        "spouse_age": null,
+        "starting_balance": 1247360.26,
+        "income": 63400.0,
+        "spending": 128008.45,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 74841.62,
+        "withdrawals": 80065.27,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3447.59,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 12009.62,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 2086.69,
+          "capital_gains": 69532.89,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 135019.57,
+          "magi": 135019.57,
+          "standard_deduction": 22305.47,
+          "taxable_income": 112714.1,
+          "federal_ordinary_tax": 4618.41,
+          "federal_capital_gains_tax": 7391.21,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 12009.62,
+          "state_taxable_income": 135019.57,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 12009.62,
+          "effective_rate": 0.08894722938047939,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2034,
+          "lookback_magi": 131024.23,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1242136.6,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 208668.59,
+            "ending_balance": 141123.44,
+            "change": -67545.16
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 895423.85,
+            "ending_balance": 949149.28,
+            "change": 53725.43
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 143267.82,
+            "ending_balance": 151863.88,
+            "change": 8596.07
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 80065.27147585277
+          }
+        ]
+      },
+      {
+        "year": 2037,
+        "primary_age": 72,
+        "spouse_age": null,
+        "starting_balance": 1242136.6,
+        "income": 63400.0,
+        "spending": 131208.67,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 74528.2,
+        "withdrawals": 83322.5,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3602.73,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 11911.48,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 1411.23,
+          "capital_gains": 72196.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 137007.23,
+          "magi": 137007.23,
+          "standard_deduction": 22863.11,
+          "taxable_income": 114144.12,
+          "federal_ordinary_tax": 4543.67,
+          "federal_capital_gains_tax": 7367.81,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 11911.48,
+          "state_taxable_income": 137007.23,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 11911.48,
+          "effective_rate": 0.08694054100185217,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2035,
+          "lookback_magi": 133024.2,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1233342.3,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 141123.44,
+            "ending_balance": 66268.35,
+            "change": -74855.09
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 949149.28,
+            "ending_balance": 1006098.24,
+            "change": 56948.96
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 151863.88,
+            "ending_balance": 160975.72,
+            "change": 9111.83
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 83322.49801600358
+          }
+        ]
+      },
+      {
+        "year": 2038,
+        "primary_age": 73,
+        "spouse_age": null,
+        "starting_balance": 1233342.3,
+        "income": 63400.0,
+        "spending": 134488.88,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 74000.54,
+        "withdrawals": 89809.49,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3764.86,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 14956.06,
+        "tax": {
+          "ordinary_income": 82965.05,
+          "qualified_dividends": 662.68,
+          "capital_gains": 60732.6,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 144360.32,
+          "magi": 144360.32,
+          "standard_deduction": 23434.69,
+          "taxable_income": 120925.64,
+          "federal_ordinary_tax": 6814.87,
+          "federal_capital_gains_tax": 8141.19,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 14956.06,
+          "state_taxable_income": 144360.32,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 14956.06,
+          "effective_rate": 0.10360230395391953,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2036,
+          "lookback_magi": 135019.57,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1217533.35,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 66268.35,
+            "ending_balance": 0.0,
+            "change": -66268.35
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1006098.24,
+            "ending_balance": 1046899.08,
+            "change": 40800.85
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 160975.72,
+            "ending_balance": 170634.26,
+            "change": 9658.54
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 70244.44743472354
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 19565.045631237314
+          }
+        ]
+      },
+      {
+        "year": 2039,
+        "primary_age": 74,
+        "spouse_age": null,
+        "starting_balance": 1217533.35,
+        "income": 63400.0,
+        "spending": 137851.1,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 73052.0,
+        "withdrawals": 102387.19,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 3934.28,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 24002.27,
+        "tax": {
+          "ordinary_income": 165787.19,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 165787.19,
+          "magi": 165787.19,
+          "standard_deduction": 24020.55,
+          "taxable_income": 141766.63,
+          "federal_ordinary_tax": 24002.27,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 24002.27,
+          "state_taxable_income": 165787.19,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 24002.27,
+          "effective_rate": 0.14477761902463007,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2037,
+          "lookback_magi": 137007.23,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1188198.16,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1046899.08,
+            "ending_balance": 1007325.84,
+            "change": -39573.24
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 170634.26,
+            "ending_balance": 180872.32,
+            "change": 10238.06
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 102387.18703410642
+          }
+        ]
+      },
+      {
+        "year": 2040,
+        "primary_age": 75,
+        "spouse_age": null,
+        "starting_balance": 1188198.16,
+        "income": 63400.0,
+        "spending": 141297.38,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "RMDs begin",
+            "detail": "Required minimum distributions must begin for you (age 75).",
+            "age": 75,
+            "is_regulatory": true
+          }
+        ],
+        "growth": 71291.89,
+        "withdrawals": 106632.75,
+        "rmd_amount": 40948.2,
+        "medicare_premiums": 4111.32,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 24624.52,
+        "tax": {
+          "ordinary_income": 170032.75,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 170032.75,
+          "magi": 170032.75,
+          "standard_deduction": 24621.07,
+          "taxable_income": 145411.68,
+          "federal_ordinary_tax": 24624.52,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 24624.52,
+          "state_taxable_income": 170032.75,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 24624.52,
+          "effective_rate": 0.14482224752253123,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2038,
+          "lookback_magi": 144360.32,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 1152857.3,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 1007325.84,
+            "ending_balance": 961132.65,
+            "change": -46193.19
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 180872.32,
+            "ending_balance": 191724.66,
+            "change": 10852.34
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 106632.74501114365
+          }
+        ]
+      },
+      {
+        "year": 2041,
+        "primary_age": 76,
+        "spouse_age": null,
+        "starting_balance": 1152857.3,
+        "income": 63400.0,
+        "spending": 144829.82,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 69171.44,
+        "withdrawals": 112338.2,
+        "rmd_amount": 40554.12,
+        "medicare_premiums": 4296.33,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 25560.16,
+        "tax": {
+          "ordinary_income": 175738.2,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 175738.2,
+          "magi": 175738.2,
+          "standard_deduction": 25236.6,
+          "taxable_income": 150501.61,
+          "federal_ordinary_tax": 25560.16,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 25560.16,
+          "state_taxable_income": 175738.2,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 25560.16,
+          "effective_rate": 0.14544451776496034,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2039,
+          "lookback_magi": 165787.19,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 1109690.54,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 961132.65,
+            "ending_balance": 906462.4,
+            "change": -54670.25
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 191724.66,
+            "ending_balance": 203228.13,
+            "change": 11503.48
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 112338.20482636924
+          }
+        ]
+      },
+      {
+        "year": 2042,
+        "primary_age": 77,
+        "spouse_age": null,
+        "starting_balance": 1109690.54,
+        "income": 63400.0,
+        "spending": 148450.56,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 66581.43,
+        "withdrawals": 116808.6,
+        "rmd_amount": 39583.51,
+        "medicare_premiums": 4489.66,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 26216.09,
+        "tax": {
+          "ordinary_income": 180208.6,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 180208.6,
+          "magi": 180208.6,
+          "standard_deduction": 25867.51,
+          "taxable_income": 154341.09,
+          "federal_ordinary_tax": 26216.09,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 26216.09,
+          "state_taxable_income": 180208.6,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 26216.09,
+          "effective_rate": 0.14547634965883552,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2040,
+          "lookback_magi": 170032.75,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 1059463.37,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 906462.4,
+            "ending_balance": 844041.55,
+            "change": -62420.86
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 203228.13,
+            "ending_balance": 215421.82,
+            "change": 12193.69
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 116808.60105037942
+          }
+        ]
+      },
+      {
+        "year": 2043,
+        "primary_age": 78,
+        "spouse_age": null,
+        "starting_balance": 1059463.37,
+        "income": 63400.0,
+        "spending": 152161.83,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 63567.8,
+        "withdrawals": 121395.2,
+        "rmd_amount": 38365.52,
+        "medicare_premiums": 4691.7,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 26889.4,
+        "tax": {
+          "ordinary_income": 184795.2,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 184795.2,
+          "magi": 184795.2,
+          "standard_deduction": 26514.2,
+          "taxable_income": 158281.01,
+          "federal_ordinary_tax": 26889.4,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 26889.4,
+          "state_taxable_income": 184795.2,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 26889.4,
+          "effective_rate": 0.1455091718328116,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2041,
+          "lookback_magi": 175738.2,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 1001635.97,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 844041.55,
+            "ending_balance": 773288.83,
+            "change": -70752.71
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 215421.82,
+            "ending_balance": 228347.13,
+            "change": 12925.31
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 121395.20474093786
+          }
+        ]
+      },
+      {
+        "year": 2044,
+        "primary_age": 79,
+        "spouse_age": null,
+        "starting_balance": 1001635.97,
+        "income": 63400.0,
+        "spending": 155965.87,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 60098.16,
+        "withdrawals": 126101.65,
+        "rmd_amount": 36648.76,
+        "medicare_premiums": 4902.82,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 27580.68,
+        "tax": {
+          "ordinary_income": 189501.65,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 189501.65,
+          "magi": 189501.65,
+          "standard_deduction": 27177.05,
+          "taxable_income": 162324.6,
+          "federal_ordinary_tax": 27580.68,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 27580.68,
+          "state_taxable_income": 189501.65,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 27580.68,
+          "effective_rate": 0.14554320108335023,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2042,
+          "lookback_magi": 180208.6,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 935632.47,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 773288.83,
+            "ending_balance": 693584.51,
+            "change": -79704.32
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 228347.13,
+            "ending_balance": 242047.96,
+            "change": 13700.83
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 126101.65389643662
+          }
+        ]
+      },
+      {
+        "year": 2045,
+        "primary_age": 80,
+        "spouse_age": null,
+        "starting_balance": 935632.47,
+        "income": 63400.0,
+        "spending": 159865.02,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 56137.95,
+        "withdrawals": 130931.18,
+        "rmd_amount": 34335.87,
+        "medicare_premiums": 5123.45,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 28290.43,
+        "tax": {
+          "ordinary_income": 194331.18,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 194331.18,
+          "magi": 194331.18,
+          "standard_deduction": 27856.48,
+          "taxable_income": 166474.7,
+          "federal_ordinary_tax": 28290.43,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 28290.43,
+          "state_taxable_income": 194331.18,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 28290.43,
+          "effective_rate": 0.1455784436242139,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2043,
+          "lookback_magi": 184795.2,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 860839.24,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 693584.51,
+            "ending_balance": 604268.4,
+            "change": -89316.11
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 242047.96,
+            "ending_balance": 256570.84,
+            "change": 14522.88
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 130931.1777702696
+          }
+        ]
+      },
+      {
+        "year": 2046,
+        "primary_age": 81,
+        "spouse_age": null,
+        "starting_balance": 860839.24,
+        "income": 63400.0,
+        "spending": 163861.64,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 51650.35,
+        "withdrawals": 135887.1,
+        "rmd_amount": 31147.86,
+        "medicare_premiums": 5354.01,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 29019.17,
+        "tax": {
+          "ordinary_income": 199287.1,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 199287.1,
+          "magi": 199287.1,
+          "standard_deduction": 28552.89,
+          "taxable_income": 170734.21,
+          "federal_ordinary_tax": 29019.17,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 29019.17,
+          "state_taxable_income": 199287.1,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 29019.17,
+          "effective_rate": 0.1456149060586365,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2044,
+          "lookback_magi": 189501.65,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 776602.5,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 604268.4,
+            "ending_balance": 504637.41,
+            "change": -99630.99
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 256570.84,
+            "ending_balance": 271965.09,
+            "change": 15394.25
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 135887.09683742025
+          }
+        ]
+      },
+      {
+        "year": 2047,
+        "primary_age": 82,
+        "spouse_age": null,
+        "starting_balance": 776602.5,
+        "income": 63400.0,
+        "spending": 167958.19,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 46596.15,
+        "withdrawals": 140972.83,
+        "rmd_amount": 27277.7,
+        "medicare_premiums": 5594.94,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 29767.43,
+        "tax": {
+          "ordinary_income": 204372.83,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 204372.83,
+          "magi": 204372.83,
+          "standard_deduction": 29266.71,
+          "taxable_income": 175106.11,
+          "federal_ordinary_tax": 29767.43,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 29767.43,
+          "state_taxable_income": 204372.83,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 29767.43,
+          "effective_rate": 0.1456525953762726,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2045,
+          "lookback_magi": 194331.18,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 682225.82,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 504637.41,
+            "ending_balance": 393942.83,
+            "change": -110694.58
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 271965.09,
+            "ending_balance": 288282.99,
+            "change": 16317.91
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 140972.82554706285
+          }
+        ]
+      },
+      {
+        "year": 2048,
+        "primary_age": 83,
+        "spouse_age": null,
+        "starting_balance": 682225.82,
+        "income": 63400.0,
+        "spending": 172157.14,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 40933.55,
+        "withdrawals": 146191.88,
+        "rmd_amount": 22256.66,
+        "medicare_premiums": 5846.71,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 30535.76,
+        "tax": {
+          "ordinary_income": 209591.88,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 209591.88,
+          "magi": 209591.88,
+          "standard_deduction": 29998.38,
+          "taxable_income": 179593.49,
+          "federal_ordinary_tax": 30535.76,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 30535.76,
+          "state_taxable_income": 209591.88,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 30535.76,
+          "effective_rate": 0.14569151895014706,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2046,
+          "lookback_magi": 199287.1,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 576967.5,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 393942.83,
+            "ending_balance": 271387.52,
+            "change": -122555.31
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 288282.99,
+            "ending_balance": 305579.97,
+            "change": 17296.98
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 146191.8751652212
+          }
+        ]
+      },
+      {
+        "year": 2049,
+        "primary_age": 84,
+        "spouse_age": null,
+        "starting_balance": 576967.5,
+        "income": 63400.0,
+        "spending": 176461.07,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 34618.05,
+        "withdrawals": 151547.86,
+        "rmd_amount": 16154.02,
+        "medicare_premiums": 6109.81,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 31324.71,
+        "tax": {
+          "ordinary_income": 214947.86,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 214947.86,
+          "magi": 214947.86,
+          "standard_deduction": 30748.34,
+          "taxable_income": 184199.52,
+          "federal_ordinary_tax": 31324.71,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 31324.71,
+          "state_taxable_income": 214947.86,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 31324.71,
+          "effective_rate": 0.14573168453360175,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2047,
+          "lookback_magi": 204372.83,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 460037.69,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 271387.52,
+            "ending_balance": 136122.92,
+            "change": -135264.61
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 305579.97,
+            "ending_balance": 323914.77,
+            "change": 18334.8
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 151547.8567106931
+          }
+        ]
+      },
+      {
+        "year": 2050,
+        "primary_age": 85,
+        "spouse_age": null,
+        "starting_balance": 460037.69,
+        "income": 63400.0,
+        "spending": 180872.59,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 27602.26,
+        "withdrawals": 154238.7,
+        "rmd_amount": 8507.68,
+        "medicare_premiums": 6384.75,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 29328.95,
+        "tax": {
+          "ordinary_income": 207690.29,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 207690.29,
+          "magi": 207690.29,
+          "standard_deduction": 31517.05,
+          "taxable_income": 176173.24,
+          "federal_ordinary_tax": 29328.95,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 29328.95,
+          "state_taxable_income": 207690.29,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 29328.95,
+          "effective_rate": 0.1412148511392899,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2048,
+          "lookback_magi": 209591.88,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 333401.25,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 136122.92,
+            "ending_balance": 0.0,
+            "change": -136122.92
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 323914.77,
+            "ending_balance": 333401.25,
+            "change": 9486.48
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "amount": 144290.29250322908
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "amount": 9948.406905443931
+          }
+        ]
+      },
+      {
+        "year": 2051,
+        "primary_age": 86,
+        "spouse_age": null,
+        "starting_balance": 333401.25,
+        "income": 63400.0,
+        "spending": 185394.41,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 20004.08,
+        "withdrawals": 132997.06,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 6672.06,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 3278.18,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 63400.0,
+          "magi": 63400.0,
+          "standard_deduction": 32304.98,
+          "taxable_income": 31095.02,
+          "federal_ordinary_tax": 3278.18,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 3278.18,
+          "state_taxable_income": 63400.0,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 3278.18,
+          "effective_rate": 0.05170635774877442,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2049,
+          "lookback_magi": 214947.86,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 220408.27,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": -0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 333401.25,
+            "ending_balance": 220408.27,
+            "change": -112992.98
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 1.1568772606551648e-11
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "amount": 132997.057407
+          }
+        ]
+      },
+      {
+        "year": 2052,
+        "primary_age": 87,
+        "spouse_age": null,
+        "starting_balance": 220408.27,
+        "income": 63400.0,
+        "spending": 190029.27,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 13224.5,
+        "withdrawals": 137823.92,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 6972.31,
+        "irmaa_surcharge": 1052.4,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 3169.94,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 63400.0,
+          "magi": 63400.0,
+          "standard_deduction": 33112.6,
+          "taxable_income": 30287.4,
+          "federal_ordinary_tax": 3169.94,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 3169.94,
+          "state_taxable_income": 63400.0,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 3169.94,
+          "effective_rate": 0.049999016692493785,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2050,
+          "lookback_magi": 207690.29,
+          "part_b_surcharge_monthly": 74.0,
+          "part_d_surcharge_monthly": 13.7,
+          "enrolled_count": 1,
+          "total_surcharge": 1052.4
+        },
+        "ending_balance": 95808.85,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 220408.27,
+            "ending_balance": 95808.85,
+            "change": -124599.42
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 7.712515071034432e-12
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "amount": 137823.9151320452
+          }
+        ]
+      },
+      {
+        "year": 2053,
+        "primary_age": 88,
+        "spouse_age": null,
+        "starting_balance": 95808.85,
+        "income": 63400.0,
+        "spending": 194780.0,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 5748.53,
+        "withdrawals": 101557.38,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 7286.06,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 3058.99,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 63400.0,
+          "magi": 63400.0,
+          "standard_deduction": 33940.42,
+          "taxable_income": 29459.58,
+          "federal_ordinary_tax": 3058.99,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 3058.99,
+          "state_taxable_income": 63400.0,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 3058.99,
+          "effective_rate": 0.048248992109806134,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2051,
+          "lookback_magi": 63400.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 0.0,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": -0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 95808.85,
+            "ending_balance": 0.0,
+            "change": -95808.85
+          }
+        ],
+        "shortfall": 40167.67,
+        "withdrawal_sources": [
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "amount": 1.0604708222672343e-11
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "amount": 101557.38023031318
+          }
+        ]
+      },
+      {
+        "year": 2054,
+        "primary_age": 89,
+        "spouse_age": null,
+        "starting_balance": 0.0,
+        "income": 63400.0,
+        "spending": 199649.5,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 0.0,
+        "withdrawals": 0.0,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 7613.93,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 2945.26,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 63400.0,
+          "magi": 63400.0,
+          "standard_deduction": 34788.93,
+          "taxable_income": 28611.07,
+          "federal_ordinary_tax": 2945.26,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 2945.26,
+          "state_taxable_income": 63400.0,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 2945.26,
+          "effective_rate": 0.046455216912551285,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2052,
+          "lookback_magi": 63400.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 0.0,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          }
+        ],
+        "shortfall": 146808.7,
+        "withdrawal_sources": []
+      },
+      {
+        "year": 2055,
+        "primary_age": 90,
+        "spouse_age": null,
+        "starting_balance": 0.0,
+        "income": 63400.0,
+        "spending": 204640.74,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 0.0,
+        "withdrawals": 0.0,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 7956.56,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 2828.69,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 63400.0,
+          "magi": 63400.0,
+          "standard_deduction": 35658.65,
+          "taxable_income": 27741.35,
+          "federal_ordinary_tax": 2828.69,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 2828.69,
+          "state_taxable_income": 63400.0,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 2828.69,
+          "effective_rate": 0.04461659733536509,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2053,
+          "lookback_magi": 63400.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 0.0,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          }
+        ],
+        "shortfall": 152025.99,
+        "withdrawal_sources": []
+      },
+      {
+        "year": 2056,
+        "primary_age": 91,
+        "spouse_age": null,
+        "starting_balance": 0.0,
+        "income": 63400.0,
+        "spending": 209756.76,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 0.0,
+        "withdrawals": 0.0,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 8314.61,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 2709.21,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 63400.0,
+          "magi": 63400.0,
+          "standard_deduction": 36550.12,
+          "taxable_income": 26849.88,
+          "federal_ordinary_tax": 2709.21,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 2709.21,
+          "state_taxable_income": 63400.0,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 2709.21,
+          "effective_rate": 0.042732012268749175,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2054,
+          "lookback_magi": 63400.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 0.0,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          }
+        ],
+        "shortfall": 157380.57,
+        "withdrawal_sources": []
+      },
+      {
+        "year": 2057,
+        "primary_age": 92,
+        "spouse_age": null,
+        "starting_balance": 0.0,
+        "income": 63400.0,
+        "spending": 215000.68,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 0.0,
+        "withdrawals": 0.0,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 8688.76,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 2593.61,
+        "tax": {
+          "ordinary_income": 63400.0,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 63400.0,
+          "magi": 63400.0,
+          "standard_deduction": 37463.87,
+          "taxable_income": 25936.13,
+          "federal_ordinary_tax": 2593.61,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 2593.61,
+          "state_taxable_income": 63400.0,
+          "state_standard_deduction": 0.0,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.0,
+          "property_tax": 0.0,
+          "total_tax": 2593.61,
+          "effective_rate": 0.04090872564331599,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2055,
+          "lookback_magi": 63400.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 0.0,
+        "account_balances": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "pricey",
+            "account_name": "pricey account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "ira",
+            "account_name": "ira account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "roth",
+            "account_name": "roth account",
+            "category": "tax_free",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          }
+        ],
+        "shortfall": 162883.05,
+        "withdrawal_sources": []
+      }
+    ],
+    "quarterly": [
+      {
+        "label": "2026 Q1",
+        "year": 2026,
+        "quarter": 1,
+        "income": 15850.0,
+        "spending": 25000.0,
+        "estimated_tax": 1759.95,
+        "total_withdrawal": 10909.93,
+        "withdrawals": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "amount": 10909.93
+          }
+        ]
+      },
+      {
+        "label": "2026 Q2",
+        "year": 2026,
+        "quarter": 2,
+        "income": 15850.0,
+        "spending": 25000.0,
+        "estimated_tax": 1759.95,
+        "total_withdrawal": 10909.93,
+        "withdrawals": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "amount": 10909.93
+          }
+        ]
+      },
+      {
+        "label": "2026 Q3",
+        "year": 2026,
+        "quarter": 3,
+        "income": 15850.0,
+        "spending": 25000.0,
+        "estimated_tax": 1759.95,
+        "total_withdrawal": 10909.93,
+        "withdrawals": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "amount": 10909.93
+          }
+        ]
+      },
+      {
+        "label": "2026 Q4",
+        "year": 2026,
+        "quarter": 4,
+        "income": 15850.0,
+        "spending": 25000.0,
+        "estimated_tax": 1759.95,
+        "total_withdrawal": 10909.93,
+        "withdrawals": [
+          {
+            "account_id": "cheap",
+            "account_name": "cheap account",
+            "category": "taxable",
+            "amount": 10909.93
+          }
+        ]
+      }
+    ],
+    "estimated_taxes": {
+      "tax_year": 2026,
+      "total": 7039.79,
+      "note": "Four equal installments of your projected 2026 tax, due on the IRS estimated-tax dates.",
+      "payments": [
+        {
+          "label": "2026 Q1",
+          "period": "Jan – Mar",
+          "due_date": "2026-04-15",
+          "amount": 1759.95
+        },
+        {
+          "label": "2026 Q2",
+          "period": "Apr – May",
+          "due_date": "2026-06-15",
+          "amount": 1759.95
+        },
+        {
+          "label": "2026 Q3",
+          "period": "Jun – Aug",
+          "due_date": "2026-09-15",
+          "amount": 1759.95
+        },
+        {
+          "label": "2026 Q4",
+          "period": "Sep – Dec",
+          "due_date": "2027-01-15",
+          "amount": 1759.94
+        }
+      ]
+    }
+  },
+  "expected_tasks": [
+    {
+      "key": "withdrawal:2026-Q1:cheap",
+      "category": "withdrawal",
+      "title": "Take a $10910 withdrawal from cheap account",
+      "detail": "Planned for 2026 Q1.",
+      "period": "2026 Q1",
+      "completed": false
+    },
+    {
+      "key": "estimated_tax:2026-Q1",
+      "category": "estimated_tax",
+      "title": "Pay 2026 Q1 estimated taxes: $1760",
+      "detail": "Based on this quarter's projected tax liability.",
+      "period": "2026 Q1",
+      "completed": false
+    }
+  ],
+  "expected_insights": [
+    {
+      "category": "negative_cash_flow",
+      "severity": "high",
+      "title": "Negative cash flow last quarter",
+      "message": "2026 Q1 had a net cash flow of -150.25 — spending and taxes exceeded income and withdrawals."
+    },
+    {
+      "category": "sequence_of_return_risk",
+      "severity": "high",
+      "title": "Elevated sequence-of-return risk",
+      "message": "Plan success probability is 62% within the first 5 years of retirement, when early downturns do the most lasting damage."
+    },
+    {
+      "category": "unexpected_spending",
+      "severity": "medium",
+      "title": "Spending deviated from plan",
+      "message": "2026 Q1 actual spending differed from the plan by 19% (-2345.67)."
+    },
+    {
+      "category": "quarterly_review_due",
+      "severity": "low",
+      "title": "Quarterly review due",
+      "message": "This quarter hasn't been reviewed yet — enter actuals to keep the plan current."
+    }
+  ]
+}

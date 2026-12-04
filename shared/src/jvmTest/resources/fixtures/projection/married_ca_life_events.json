@@ -1,0 +1,4563 @@
+{
+  "name": "married_ca_life_events",
+  "description": "Married filing jointly in California with spouse-owned accounts, a home sale and an RV purchase.",
+  "inputs": {
+    "current_year": 2026,
+    "profile": {
+      "first_name": "Pat",
+      "last_name": "Planner",
+      "date_of_birth": "1963-07-04",
+      "marital_status": "married",
+      "filing_status": "married_filing_jointly",
+      "state": "CA",
+      "retirement_date": "2026-01-01",
+      "life_expectancy": 90,
+      "spouse_first_name": "Sam",
+      "spouse_last_name": "Planner",
+      "spouse_date_of_birth": "1966-11-20",
+      "spouse_life_expectancy": 94
+    },
+    "accounts": [
+      {
+        "id": "joint_brokerage",
+        "name": "joint_brokerage account",
+        "category": "taxable",
+        "account_type": "brokerage",
+        "owner": "joint",
+        "current_balance": 500000.0,
+        "expected_roi": 5.5,
+        "dividend_yield": 2.0,
+        "cost_basis": 300000.0,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "p_401k",
+        "name": "p_401k account",
+        "category": "tax_deferred",
+        "account_type": "401k",
+        "owner": "self",
+        "current_balance": 900000.0,
+        "expected_roi": 6.0,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "s_403b",
+        "name": "s_403b account",
+        "category": "tax_deferred",
+        "account_type": "403b",
+        "owner": "spouse",
+        "current_balance": 400000.0,
+        "expected_roi": 6.0,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "s_roth",
+        "name": "s_roth account",
+        "category": "tax_free",
+        "account_type": "roth_ira",
+        "owner": "spouse",
+        "current_balance": 150000.0,
+        "expected_roi": 6.5,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      },
+      {
+        "id": "hsa",
+        "name": "hsa account",
+        "category": "tax_free",
+        "account_type": "hsa",
+        "owner": "self",
+        "current_balance": 40000.0,
+        "expected_roi": 5.0,
+        "dividend_yield": 0.0,
+        "cost_basis": null,
+        "allocation_stock_pct": 60,
+        "allocation_bond_pct": 35,
+        "allocation_cash_pct": 5,
+        "withdrawal_restrictions": null
+      }
+    ],
+    "income": [
+      {
+        "id": "ss_self",
+        "name": "ss_self income",
+        "income_type": "social_security",
+        "owner": "self",
+        "amount": 3100.0,
+        "frequency": "monthly",
+        "start_date": "2030-07-01",
+        "end_date": null,
+        "growth_rate": 0.0,
+        "cola": true,
+        "taxability": "taxable",
+        "notes": null
+      },
+      {
+        "id": "ss_spouse",
+        "name": "ss_spouse income",
+        "income_type": "social_security",
+        "owner": "spouse",
+        "amount": 1900.0,
+        "frequency": "monthly",
+        "start_date": "2033-11-01",
+        "end_date": null,
+        "growth_rate": 0.0,
+        "cola": true,
+        "taxability": "taxable",
+        "notes": null
+      },
+      {
+        "id": "consulting",
+        "name": "consulting income",
+        "income_type": "consulting",
+        "owner": "self",
+        "amount": 40000.0,
+        "frequency": "annual",
+        "start_date": "2026-01-01",
+        "end_date": "2028-12-31",
+        "growth_rate": 3.0,
+        "cola": false,
+        "taxability": "taxable",
+        "notes": null
+      }
+    ],
+    "spending": [
+      {
+        "id": "living",
+        "name": "living spending",
+        "category": "essential",
+        "amount": 96000.0,
+        "frequency": "annual",
+        "inflation_adjusted": true,
+        "start_year": null,
+        "end_year": null,
+        "notes": null
+      },
+      {
+        "id": "health",
+        "name": "health spending",
+        "category": "healthcare",
+        "amount": 18000.0,
+        "frequency": "annual",
+        "inflation_adjusted": true,
+        "start_year": null,
+        "end_year": null,
+        "notes": null
+      },
+      {
+        "id": "car",
+        "name": "car spending",
+        "category": "vehicle_replacement",
+        "amount": 45000.0,
+        "frequency": "one_time",
+        "inflation_adjusted": false,
+        "start_year": 2031,
+        "end_year": null,
+        "notes": null
+      },
+      {
+        "id": "roof",
+        "name": "roof spending",
+        "category": "home_maintenance",
+        "amount": 30000.0,
+        "frequency": "one_time",
+        "inflation_adjusted": true,
+        "start_year": null,
+        "end_year": null,
+        "notes": null
+      }
+    ],
+    "life_events": [
+      {
+        "id": "sell_house",
+        "name": "sell_house event",
+        "event_type": "sell_house",
+        "event_date": "2032-06-01",
+        "direction": "inflow",
+        "amount": 450000.0,
+        "taxable": true,
+        "inflation_adjusted": true,
+        "recurrence": "one_time",
+        "end_date": null,
+        "notes": null
+      },
+      {
+        "id": "rv",
+        "name": "rv event",
+        "event_type": "large_purchase",
+        "event_date": "2033-03-01",
+        "direction": "outflow",
+        "amount": 120000.0,
+        "taxable": false,
+        "inflation_adjusted": false,
+        "recurrence": "one_time",
+        "end_date": null,
+        "notes": null
+      }
+    ],
+    "assumptions": {
+      "inflation_rate": 2.5,
+      "investment_return_rate": 6.0,
+      "healthcare_inflation_rate": 4.5,
+      "social_security_cola_rate": 2.0,
+      "roth_conversion_ceiling": 0.0,
+      "roth_conversion_start_year": null,
+      "roth_conversion_end_year": null,
+      "withdrawal_strategy": "conventional",
+      "aca_benchmark_annual_premium": 0.0,
+      "medicare_part_b_annual_premium": 2220.0,
+      "avoid_early_withdrawal_penalty": false,
+      "medicare_enrollment_age": 65,
+      "roth_conversion_mode": "fixed_ceiling"
+    },
+    "assumptions_are_default": false,
+    "return_shocks": null
+  },
+  "expected": {
+    "current_year": 2026,
+    "start_year": 2026,
+    "end_year": 2060,
+    "assumptions": {
+      "inflation_rate": 2.5,
+      "investment_return_rate": 6.0,
+      "healthcare_inflation_rate": 4.5,
+      "social_security_cola_rate": 2.0,
+      "roth_conversion_ceiling": 0.0,
+      "roth_conversion_start_year": null,
+      "roth_conversion_end_year": null,
+      "withdrawal_strategy": "conventional",
+      "aca_benchmark_annual_premium": 0.0,
+      "medicare_part_b_annual_premium": 2220.0,
+      "avoid_early_withdrawal_penalty": false,
+      "medicare_enrollment_age": 65,
+      "roth_conversion_mode": "fixed_ceiling",
+      "is_default": false
+    },
+    "summary": {
+      "current_net_worth": 1990000.0,
+      "projected_ending_balance": 2226501.43,
+      "total_lifetime_income": 2507318.79,
+      "total_lifetime_spending": 6815047.04,
+      "total_lifetime_withdrawals": 5380215.14,
+      "total_lifetime_taxes": 846985.1,
+      "total_lifetime_federal_taxes": 694825.6,
+      "total_lifetime_state_taxes": 152159.51,
+      "total_lifetime_roth_conversions": 0.0,
+      "total_lifetime_aca_subsidies": 0.0,
+      "total_lifetime_medicare_premiums": 345160.11,
+      "total_lifetime_irmaa_surcharges": 11652.0,
+      "total_lifetime_rmd": 2438491.95,
+      "total_lifetime_social_security": 2383682.79,
+      "depletion_year": null
+    },
+    "annual": [
+      {
+        "year": 2026,
+        "primary_age": 63,
+        "spouse_age": 60,
+        "starting_balance": 1990000.0,
+        "income": 40000.0,
+        "spending": 144000.0,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Penalty-free withdrawals",
+            "detail": "Penalty-free IRA and 401(k) withdrawals for your spouse (age 59½).",
+            "age": 59,
+            "is_regulatory": false
+          },
+          {
+            "label": "Planned retirement",
+            "detail": "Your planned retirement date.",
+            "age": 63,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 117250.0,
+        "withdrawals": 106974.01,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 0.0,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 2974.04,
+        "tax": {
+          "ordinary_income": 40000.0,
+          "qualified_dividends": 10000.0,
+          "capital_gains": 44107.77,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 94107.77,
+          "magi": 94107.77,
+          "standard_deduction": 30750.0,
+          "taxable_income": 63357.77,
+          "federal_ordinary_tax": 925.0,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 925.0,
+          "state_taxable_income": 82750.77,
+          "state_standard_deduction": 11357.0,
+          "state_tax": 2049.04,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 2974.04,
+          "effective_rate": 0.03160253548323473,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": false,
+          "lookback_year": 2024,
+          "lookback_magi": 0.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 0,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2000275.99,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 500000.0,
+            "ending_balance": 420525.99,
+            "change": -79474.01
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 900000.0,
+            "ending_balance": 954000.0,
+            "change": 54000.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 400000.0,
+            "ending_balance": 424000.0,
+            "change": 24000.0
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 150000.0,
+            "ending_balance": 159750.0,
+            "change": 9750.0
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 40000.0,
+            "ending_balance": 42000.0,
+            "change": 2000.0
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 106974.01182973322
+          }
+        ]
+      },
+      {
+        "year": 2027,
+        "primary_age": 64,
+        "spouse_age": 61,
+        "starting_balance": 2000275.99,
+        "income": 41200.0,
+        "spending": 117210.0,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 118292.68,
+        "withdrawals": 78531.19,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 0.0,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 2521.2,
+        "tax": {
+          "ordinary_income": 41200.0,
+          "qualified_dividends": 8410.52,
+          "capital_gains": 33297.39,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 82907.91,
+          "magi": 82907.91,
+          "standard_deduction": 31518.75,
+          "taxable_income": 51389.16,
+          "federal_ordinary_tax": 968.13,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 968.13,
+          "state_taxable_income": 71266.99,
+          "state_standard_deduction": 11640.93,
+          "state_tax": 1553.07,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 2521.2,
+          "effective_rate": 0.03040962551992853,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": false,
+          "lookback_year": 2025,
+          "lookback_magi": 0.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 0,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2040037.48,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 420525.99,
+            "ending_balance": 365123.73,
+            "change": -55402.26
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 954000.0,
+            "ending_balance": 1011240.0,
+            "change": 57240.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 424000.0,
+            "ending_balance": 449440.0,
+            "change": 25440.0
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 159750.0,
+            "ending_balance": 170133.75,
+            "change": 10383.75
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 42000.0,
+            "ending_balance": 44100.0,
+            "change": 2100.0
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 78531.18647049792
+          }
+        ]
+      },
+      {
+        "year": 2028,
+        "primary_age": 65,
+        "spouse_age": 62,
+        "starting_balance": 2040037.48,
+        "income": 42436.0,
+        "spending": 120516.45,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Medicare enrollment window opens",
+            "detail": "The Medicare Initial Enrollment Period begins for you — 3 months before turning 65.",
+            "age": 64,
+            "is_regulatory": true
+          },
+          {
+            "label": "Medicare eligibility",
+            "detail": "Medicare eligibility begins for you (age 65).",
+            "age": 65,
+            "is_regulatory": false
+          },
+          {
+            "label": "Medicare enrollment window closes",
+            "detail": "The Medicare Initial Enrollment Period ends for you — enrolling after this without other creditable coverage risks a lifetime Part B late-enrollment penalty.",
+            "age": 65,
+            "is_regulatory": true
+          },
+          {
+            "label": "Social Security eligibility",
+            "detail": "Earliest Social Security for your spouse (age 62, reduced benefit).",
+            "age": 62,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 120986.3,
+        "withdrawals": 82971.52,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2424.3,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 2466.79,
+        "tax": {
+          "ordinary_income": 42436.0,
+          "qualified_dividends": 7302.47,
+          "capital_gains": 36098.68,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 85837.15,
+          "magi": 85837.15,
+          "standard_deduction": 34029.74,
+          "taxable_income": 51807.41,
+          "federal_ordinary_tax": 840.63,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 840.63,
+          "state_taxable_income": 73905.21,
+          "state_standard_deduction": 11931.95,
+          "state_tax": 1626.16,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 2466.79,
+          "effective_rate": 0.028737995993512518,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2026,
+          "lookback_magi": 94107.77,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2078052.26,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 365123.73,
+            "ending_balance": 302234.02,
+            "change": -62889.72
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1011240.0,
+            "ending_balance": 1071914.4,
+            "change": 60674.4
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 449440.0,
+            "ending_balance": 476406.4,
+            "change": 26966.4
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 170133.75,
+            "ending_balance": 181192.44,
+            "change": 11058.69
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 44100.0,
+            "ending_balance": 46305.0,
+            "change": 2205.0
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 82971.52051458327
+          }
+        ]
+      },
+      {
+        "year": 2029,
+        "primary_age": 66,
+        "spouse_age": 63,
+        "starting_balance": 2078052.26,
+        "income": 0.0,
+        "spending": 123922.49,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 123614.88,
+        "withdrawals": 127228.43,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2533.39,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 772.61,
+        "tax": {
+          "ordinary_income": 0.0,
+          "qualified_dividends": 6044.68,
+          "capital_gains": 56688.78,
+          "social_security_benefits": 0.0,
+          "taxable_social_security": 0.0,
+          "adjusted_gross_income": 62733.46,
+          "magi": 62733.46,
+          "standard_deduction": 34880.49,
+          "taxable_income": 27852.98,
+          "federal_ordinary_tax": 0.0,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 0.0,
+          "state_taxable_income": 50503.22,
+          "state_standard_deduction": 12230.25,
+          "state_tax": 772.61,
+          "state_marginal_rate": 0.02,
+          "property_tax": 0.0,
+          "total_tax": 772.61,
+          "effective_rate": 0.012315789158720877,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2027,
+          "lookback_magi": 82907.91,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2074438.71,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 302234.02,
+            "ending_balance": 191628.46,
+            "change": -110605.56
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1071914.4,
+            "ending_balance": 1136229.26,
+            "change": 64314.86
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 476406.4,
+            "ending_balance": 504990.78,
+            "change": 28584.38
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 181192.44,
+            "ending_balance": 192969.95,
+            "change": 11777.51
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 46305.0,
+            "ending_balance": 48620.25,
+            "change": 2315.25
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 127228.4303576502
+          }
+        ]
+      },
+      {
+        "year": 2030,
+        "primary_age": 67,
+        "spouse_age": 64,
+        "starting_balance": 2074438.71,
+        "income": 18600.0,
+        "spending": 127431.37,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Full retirement age",
+            "detail": "Full Social Security retirement age for you (67).",
+            "age": 67,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 123986.83,
+        "withdrawals": 112082.36,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 2647.39,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 603.64,
+        "tax": {
+          "ordinary_income": 0.0,
+          "qualified_dividends": 3832.57,
+          "capital_gains": 51055.05,
+          "social_security_benefits": 18600.0,
+          "taxable_social_security": 15810.0,
+          "adjusted_gross_income": 70697.62,
+          "magi": 73487.62,
+          "standard_deduction": 35752.5,
+          "taxable_income": 34945.12,
+          "federal_ordinary_tax": 0.0,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 0.0,
+          "state_taxable_income": 42351.62,
+          "state_standard_deduction": 12536.0,
+          "state_tax": 603.64,
+          "state_marginal_rate": 0.02,
+          "property_tax": 0.0,
+          "total_tax": 603.64,
+          "effective_rate": 0.008214224196910282,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2028,
+          "lookback_magi": 85837.15,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 1,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2086343.18,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 191628.46,
+            "ending_balance": 90085.66,
+            "change": -101542.79
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1136229.26,
+            "ending_balance": 1204403.02,
+            "change": 68173.76
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 504990.78,
+            "ending_balance": 535290.23,
+            "change": 30299.45
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 192969.95,
+            "ending_balance": 205513.0,
+            "change": 12543.05
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 48620.25,
+            "ending_balance": 51051.26,
+            "change": 2431.01
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 112082.35773356564
+          }
+        ]
+      },
+      {
+        "year": 2031,
+        "primary_age": 68,
+        "spouse_age": 65,
+        "starting_balance": 2086343.18,
+        "income": 37944.0,
+        "spending": 176046.46,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Medicare enrollment window opens",
+            "detail": "The Medicare Initial Enrollment Period begins for your spouse — 3 months before turning 65.",
+            "age": 64,
+            "is_regulatory": true
+          },
+          {
+            "label": "Medicare eligibility",
+            "detail": "Medicare eligibility begins for your spouse (age 65).",
+            "age": 65,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 125247.21,
+        "withdrawals": 151213.27,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 5533.05,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 7577.87,
+        "tax": {
+          "ordinary_income": 56172.9,
+          "qualified_dividends": 1801.71,
+          "capital_gains": 44188.25,
+          "social_security_benefits": 37944.0,
+          "taxable_social_security": 32252.4,
+          "adjusted_gross_income": 134415.26,
+          "magi": 140106.86,
+          "standard_deduction": 38501.82,
+          "taxable_income": 95913.44,
+          "federal_ordinary_tax": 5437.64,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 5437.64,
+          "state_taxable_income": 89313.46,
+          "state_standard_deduction": 12849.4,
+          "state_tax": 2140.22,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 7577.87,
+          "effective_rate": 0.05408634071322044,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2029,
+          "lookback_magi": 62733.46,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2060377.12,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 90085.66,
+            "ending_balance": 0.0,
+            "change": -90085.66
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1204403.02,
+            "ending_balance": 1220494.3,
+            "change": 16091.28
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 535290.23,
+            "ending_balance": 567407.64,
+            "change": 32117.41
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 205513.0,
+            "ending_balance": 218871.34,
+            "change": 13358.34
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 51051.26,
+            "ending_balance": 53603.83,
+            "change": 2552.56
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 95040.37510921892
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 56172.89668792109
+          }
+        ]
+      },
+      {
+        "year": 2032,
+        "primary_age": 69,
+        "spouse_age": 66,
+        "starting_balance": 2060377.12,
+        "income": 38702.88,
+        "spending": 134771.25,
+        "life_events_net": 521862.04,
+        "life_events": [
+          {
+            "name": "sell_house event",
+            "amount": 521862.04
+          }
+        ],
+        "milestones": [
+          {
+            "label": "Medicare enrollment window closes",
+            "detail": "The Medicare Initial Enrollment Period ends for your spouse — enrolling after this without other creditable coverage risks a lifetime Part B late-enrollment penalty.",
+            "age": 65,
+            "is_regulatory": true
+          }
+        ],
+        "growth": 124180.95,
+        "withdrawals": 0.0,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 5782.03,
+        "irmaa_surcharge": 0.0,
+        "contributions": 270558.75,
+        "roth_conversion": 0.0,
+        "taxes": 149452.88,
+        "tax": {
+          "ordinary_income": 521862.04,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 38702.88,
+          "taxable_social_security": 32897.45,
+          "adjusted_gross_income": 554759.49,
+          "magi": 560564.92,
+          "standard_deduction": 39464.37,
+          "taxable_income": 515295.12,
+          "federal_ordinary_tax": 110364.67,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 110364.67,
+          "state_taxable_income": 508691.4,
+          "state_standard_deduction": 13170.64,
+          "state_tax": 39088.21,
+          "state_marginal_rate": 0.093,
+          "property_tax": 0.0,
+          "total_tax": 149452.88,
+          "effective_rate": 0.2666111866101881,
+          "marginal_rate": 0.32
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2030,
+          "lookback_magi": 73487.62,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2455116.82,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 270558.75,
+            "change": 270558.75
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1220494.3,
+            "ending_balance": 1293723.96,
+            "change": 73229.66
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 567407.64,
+            "ending_balance": 601452.1,
+            "change": 34044.46
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 218871.34,
+            "ending_balance": 233097.98,
+            "change": 14226.64
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 53603.83,
+            "ending_balance": 56284.02,
+            "change": 2680.19
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": []
+      },
+      {
+        "year": 2033,
+        "primary_age": 70,
+        "spouse_age": 67,
+        "starting_balance": 2455116.82,
+        "income": 43276.94,
+        "spending": 138609.35,
+        "life_events_net": -120000.0,
+        "life_events": [
+          {
+            "name": "rv event",
+            "amount": -120000.0
+          }
+        ],
+        "milestones": [
+          {
+            "label": "Maximum Social Security",
+            "detail": "Delayed retirement credits stop growing for you (age 70).",
+            "age": 70,
+            "is_regulatory": false
+          },
+          {
+            "label": "Full retirement age",
+            "detail": "Full Social Security retirement age for your spouse (67).",
+            "age": 67,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 146556.87,
+        "withdrawals": 221374.63,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 6042.23,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 0.0,
+        "tax": {
+          "ordinary_income": 0.0,
+          "qualified_dividends": 5411.18,
+          "capital_gains": 7344.18,
+          "social_security_benefits": 43276.94,
+          "taxable_social_security": 1196.91,
+          "adjusted_gross_income": 13952.27,
+          "magi": 56032.29,
+          "standard_deduction": 40450.98,
+          "taxable_income": 0.0,
+          "federal_ordinary_tax": 0.0,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 0.0,
+          "state_taxable_income": 0.0,
+          "state_standard_deduction": 13499.9,
+          "state_tax": 0.0,
+          "state_marginal_rate": 0.01,
+          "property_tax": 0.0,
+          "total_tax": 0.0,
+          "effective_rate": 0.0,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2031,
+          "lookback_magi": 140106.86,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2380299.05,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 270558.75,
+            "ending_balance": 64064.85,
+            "change": -206493.9
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1293723.96,
+            "ending_balance": 1371347.4,
+            "change": 77623.44
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 601452.1,
+            "ending_balance": 637539.23,
+            "change": 36087.13
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 233097.98,
+            "ending_balance": 248249.35,
+            "change": 15151.37
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 56284.02,
+            "ending_balance": 59098.22,
+            "change": 2814.2
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 221374.63422779762
+          }
+        ]
+      },
+      {
+        "year": 2034,
+        "primary_age": 71,
+        "spouse_age": 68,
+        "starting_balance": 2380299.05,
+        "income": 63522.48,
+        "spending": 142564.49,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 143147.88,
+        "withdrawals": 98931.33,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 6314.13,
+        "irmaa_surcharge": 11652.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 1923.62,
+        "tax": {
+          "ordinary_income": 31342.91,
+          "qualified_dividends": 1281.3,
+          "capital_gains": 4367.64,
+          "social_security_benefits": 63522.48,
+          "taxable_social_security": 27040.12,
+          "adjusted_gross_income": 64031.97,
+          "magi": 100514.32,
+          "standard_deduction": 41462.25,
+          "taxable_income": 22569.72,
+          "federal_ordinary_tax": 1692.08,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 1692.08,
+          "state_taxable_income": 23154.45,
+          "state_standard_deduction": 13837.4,
+          "state_tax": 231.54,
+          "state_marginal_rate": 0.01,
+          "property_tax": 0.0,
+          "total_tax": 1923.62,
+          "effective_rate": 0.019137792679099222,
+          "marginal_rate": 0.1
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": true,
+          "has_lookback_data": true,
+          "lookback_year": 2032,
+          "lookback_magi": 560564.92,
+          "part_b_surcharge_monthly": 406.9,
+          "part_d_surcharge_monthly": 78.6,
+          "enrolled_count": 2,
+          "total_surcharge": 11652.0
+        },
+        "ending_balance": 2424515.61,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 64064.85,
+            "ending_balance": 0.0,
+            "change": -64064.85
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1371347.4,
+            "ending_balance": 1422285.34,
+            "change": 50937.94
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 637539.23,
+            "ending_balance": 675791.58,
+            "change": 38252.35
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 248249.35,
+            "ending_balance": 264385.56,
+            "change": 16136.21
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 59098.22,
+            "ending_balance": 62053.13,
+            "change": 2954.91
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 67588.41898829593
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 31342.906231757574
+          }
+        ]
+      },
+      {
+        "year": 2035,
+        "primary_age": 72,
+        "spouse_age": 69,
+        "starting_balance": 2424515.61,
+        "income": 64792.93,
+        "spending": 146640.56,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 146172.33,
+        "withdrawals": 103804.47,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 6598.26,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 15358.8,
+        "tax": {
+          "ordinary_income": 103804.47,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 64792.93,
+          "taxable_social_security": 55073.99,
+          "adjusted_gross_income": 158878.46,
+          "magi": 168597.4,
+          "standard_deduction": 42498.81,
+          "taxable_income": 116379.65,
+          "federal_ordinary_tax": 13354.96,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 13354.96,
+          "state_taxable_income": 89621.14,
+          "state_standard_deduction": 14183.34,
+          "state_tax": 2003.84,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 15358.8,
+          "effective_rate": 0.09109747183193007,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2033,
+          "lookback_magi": 56032.29,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2466883.47,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1422285.34,
+            "ending_balance": 1403817.98,
+            "change": -18467.35
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 675791.58,
+            "ending_balance": 716339.08,
+            "change": 40547.5
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 264385.56,
+            "ending_balance": 281570.62,
+            "change": 17185.06
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 62053.13,
+            "ending_balance": 65155.79,
+            "change": 3102.66
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 103804.4746857401
+          }
+        ]
+      },
+      {
+        "year": 2036,
+        "primary_age": 73,
+        "spouse_age": 70,
+        "starting_balance": 2466883.47,
+        "income": 66088.78,
+        "spending": 150841.57,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "Maximum Social Security",
+            "detail": "Delayed retirement credits stop growing for your spouse (age 70).",
+            "age": 70,
+            "is_regulatory": false
+          }
+        ],
+        "growth": 148769.3,
+        "withdrawals": 107539.92,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 6895.18,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 15892.18,
+        "tax": {
+          "ordinary_income": 107539.92,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 66088.78,
+          "taxable_social_security": 56175.47,
+          "adjusted_gross_income": 163715.38,
+          "magi": 173628.7,
+          "standard_deduction": 43561.28,
+          "taxable_income": 120154.11,
+          "federal_ordinary_tax": 13792.63,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 13792.63,
+          "state_taxable_income": 93002.0,
+          "state_standard_deduction": 14537.92,
+          "state_tax": 2099.55,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 15892.18,
+          "effective_rate": 0.09152965626421923,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2034,
+          "lookback_magi": 100514.32,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2508112.85,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1403817.98,
+            "ending_balance": 1380507.15,
+            "change": -23310.84
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 716339.08,
+            "ending_balance": 759319.42,
+            "change": 42980.34
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 281570.62,
+            "ending_balance": 299872.71,
+            "change": 18302.09
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 65155.79,
+            "ending_balance": 68413.57,
+            "change": 3257.79
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 107539.91706552173
+          }
+        ]
+      },
+      {
+        "year": 2037,
+        "primary_age": 74,
+        "spouse_age": 71,
+        "starting_balance": 2508112.85,
+        "income": 67410.56,
+        "spending": 155171.67,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 151302.0,
+        "withdrawals": 111411.4,
+        "rmd_amount": 0.0,
+        "medicare_premiums": 7205.47,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 16445.05,
+        "tax": {
+          "ordinary_income": 111411.4,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 67410.56,
+          "taxable_social_security": 57298.98,
+          "adjusted_gross_income": 168710.38,
+          "magi": 178821.96,
+          "standard_deduction": 44650.31,
+          "taxable_income": 124060.07,
+          "federal_ordinary_tax": 14245.7,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 14245.7,
+          "state_taxable_income": 96510.03,
+          "state_standard_deduction": 14901.37,
+          "state_tax": 2199.36,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 16445.05,
+          "effective_rate": 0.09196327005470259,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2035,
+          "lookback_magi": 168597.4,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2548003.45,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1380507.15,
+            "ending_balance": 1351926.17,
+            "change": -28580.97
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 759319.42,
+            "ending_balance": 804878.59,
+            "change": 45559.17
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 299872.71,
+            "ending_balance": 319364.44,
+            "change": 19491.73
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 68413.57,
+            "ending_balance": 71834.25,
+            "change": 3420.68
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 111411.40204685608
+          }
+        ]
+      },
+      {
+        "year": 2038,
+        "primary_age": 75,
+        "spouse_age": 72,
+        "starting_balance": 2548003.45,
+        "income": 68758.77,
+        "spending": 159635.19,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "RMDs begin",
+            "detail": "Required minimum distributions must begin for you (age 75).",
+            "age": 75,
+            "is_regulatory": true
+          }
+        ],
+        "growth": 153758.69,
+        "withdrawals": 115424.08,
+        "rmd_amount": 54956.35,
+        "medicare_premiums": 7529.71,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 17018.18,
+        "tax": {
+          "ordinary_income": 115424.08,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 68758.77,
+          "taxable_social_security": 58444.96,
+          "adjusted_gross_income": 173869.03,
+          "magi": 184182.85,
+          "standard_deduction": 45766.57,
+          "taxable_income": 128102.47,
+          "federal_ordinary_tax": 14714.75,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 14714.75,
+          "state_taxable_income": 100150.17,
+          "state_standard_deduction": 15273.9,
+          "state_tax": 2303.44,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 17018.18,
+          "effective_rate": 0.09239829803376395,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2036,
+          "lookback_magi": 173628.7,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2586338.06,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1351926.17,
+            "ending_balance": 1317617.67,
+            "change": -34308.51
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 804878.59,
+            "ending_balance": 853171.3,
+            "change": 48292.72
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 319364.44,
+            "ending_balance": 340123.12,
+            "change": 20758.69
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 71834.25,
+            "ending_balance": 75425.97,
+            "change": 3591.71
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 115424.07707255433
+          }
+        ]
+      },
+      {
+        "year": 2039,
+        "primary_age": 76,
+        "spouse_age": 73,
+        "starting_balance": 2586338.06,
+        "income": 70133.95,
+        "spending": 164236.59,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 156126.64,
+        "withdrawals": 119583.29,
+        "rmd_amount": 55595.68,
+        "medicare_premiums": 7868.55,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 17612.35,
+        "tax": {
+          "ordinary_income": 119583.29,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 70133.95,
+          "taxable_social_security": 59613.85,
+          "adjusted_gross_income": 179197.15,
+          "magi": 189717.24,
+          "standard_deduction": 46910.73,
+          "taxable_income": 132286.42,
+          "federal_ordinary_tax": 15200.38,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 15200.38,
+          "state_taxable_income": 103927.54,
+          "state_standard_deduction": 15655.75,
+          "state_tax": 2411.97,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 17612.35,
+          "effective_rate": 0.09283472381462902,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2037,
+          "lookback_magi": 178821.96,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2622881.41,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1317617.67,
+            "ending_balance": 1277091.43,
+            "change": -40526.23
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 853171.3,
+            "ending_balance": 904361.58,
+            "change": 51190.28
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 340123.12,
+            "ending_balance": 362231.13,
+            "change": 22108.0
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 75425.97,
+            "ending_balance": 79197.26,
+            "change": 3771.3
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 119583.29339516543
+          }
+        ]
+      },
+      {
+        "year": 2040,
+        "primary_age": 77,
+        "spouse_age": 74,
+        "starting_balance": 2622881.41,
+        "income": 71536.63,
+        "spending": 168980.5,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 158392.07,
+        "withdrawals": 123894.61,
+        "rmd_amount": 55768.18,
+        "medicare_premiums": 8222.64,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 18228.37,
+        "tax": {
+          "ordinary_income": 123894.61,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 71536.63,
+          "taxable_social_security": 60806.13,
+          "adjusted_gross_income": 184700.75,
+          "magi": 195431.24,
+          "standard_deduction": 48083.5,
+          "taxable_income": 136617.25,
+          "federal_ordinary_tax": 15703.23,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 15703.23,
+          "state_taxable_income": 107847.47,
+          "state_standard_deduction": 16047.14,
+          "state_tax": 2525.13,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 18228.37,
+          "effective_rate": 0.0932725297836604,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2038,
+          "lookback_magi": 184182.85,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2657378.86,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1277091.43,
+            "ending_balance": 1229822.3,
+            "change": -47269.13
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 904361.58,
+            "ending_balance": 958623.28,
+            "change": 54261.69
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 362231.13,
+            "ending_balance": 385776.15,
+            "change": 23545.02
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 79197.26,
+            "ending_balance": 83157.13,
+            "change": 3959.86
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 123894.61448351761
+          }
+        ]
+      },
+      {
+        "year": 2041,
+        "primary_age": 78,
+        "spouse_age": 75,
+        "starting_balance": 2657378.86,
+        "income": 72967.36,
+        "spending": 173871.71,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [
+          {
+            "label": "RMDs begin",
+            "detail": "Required minimum distributions must begin for your spouse (age 75).",
+            "age": 75,
+            "is_regulatory": true
+          }
+        ],
+        "growth": 160540.04,
+        "withdrawals": 128363.82,
+        "rmd_amount": 94869.44,
+        "medicare_premiums": 8592.65,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 18867.09,
+        "tax": {
+          "ordinary_income": 128363.82,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 72967.36,
+          "taxable_social_security": 62022.25,
+          "adjusted_gross_income": 190386.08,
+          "magi": 201331.18,
+          "standard_deduction": 49285.59,
+          "taxable_income": 141100.49,
+          "federal_ordinary_tax": 16223.95,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 16223.95,
+          "state_taxable_income": 111915.5,
+          "state_standard_deduction": 16448.32,
+          "state_tax": 2643.14,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 18867.09,
+          "effective_rate": 0.09371169709162082,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2039,
+          "lookback_magi": 189717.24,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2689555.08,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1229822.3,
+            "ending_balance": 1175247.82,
+            "change": -54574.49
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 958623.28,
+            "ending_balance": 1016140.67,
+            "change": 57517.4
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 385776.15,
+            "ending_balance": 410851.6,
+            "change": 25075.45
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 83157.13,
+            "ending_balance": 87314.98,
+            "change": 4157.86
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 128363.82478704721
+          }
+        ]
+      },
+      {
+        "year": 2042,
+        "primary_age": 79,
+        "spouse_age": 76,
+        "starting_balance": 2689555.08,
+        "income": 74426.71,
+        "spending": 178915.2,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 162554.41,
+        "withdrawals": 132996.94,
+        "rmd_amount": 98574.08,
+        "medicare_premiums": 8979.32,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 19529.39,
+        "tax": {
+          "ordinary_income": 132996.94,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 74426.71,
+          "taxable_social_security": 63262.7,
+          "adjusted_gross_income": 196259.64,
+          "magi": 207423.64,
+          "standard_deduction": 50517.73,
+          "taxable_income": 145741.91,
+          "federal_ordinary_tax": 16763.22,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 16763.22,
+          "state_taxable_income": 116137.41,
+          "state_standard_deduction": 16859.53,
+          "state_tax": 2766.18,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 19529.39,
+          "effective_rate": 0.09415220564594248,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2040,
+          "lookback_magi": 195431.24,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2719112.55,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1175247.82,
+            "ending_balance": 1112765.75,
+            "change": -62482.07
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1016140.67,
+            "ending_balance": 1077109.11,
+            "change": 60968.44
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 410851.6,
+            "ending_balance": 437556.95,
+            "change": 26705.35
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 87314.98,
+            "ending_balance": 91680.73,
+            "change": 4365.75
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 132996.9388734734
+          }
+        ]
+      },
+      {
+        "year": 2043,
+        "primary_age": 80,
+        "spouse_age": 77,
+        "starting_balance": 2719112.55,
+        "income": 75915.24,
+        "spending": 184116.14,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 164417.73,
+        "withdrawals": 137800.21,
+        "rmd_amount": 102122.75,
+        "medicare_premiums": 9383.39,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 20216.21,
+        "tax": {
+          "ordinary_income": 137800.21,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 75915.24,
+          "taxable_social_security": 64527.95,
+          "adjusted_gross_income": 202328.16,
+          "magi": 213715.45,
+          "standard_deduction": 51780.67,
+          "taxable_income": 150547.5,
+          "federal_ordinary_tax": 17321.74,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 17321.74,
+          "state_taxable_income": 120519.19,
+          "state_standard_deduction": 17281.02,
+          "state_tax": 2894.46,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 20216.21,
+          "effective_rate": 0.09459403410404205,
+          "marginal_rate": 0.12
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2041,
+          "lookback_magi": 201331.18,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2745730.07,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1112765.75,
+            "ending_balance": 1041731.48,
+            "change": -71034.27
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1077109.11,
+            "ending_balance": 1141735.66,
+            "change": 64626.55
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 437556.95,
+            "ending_balance": 465998.16,
+            "change": 28441.2
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 91680.73,
+            "ending_balance": 96264.77,
+            "change": 4584.04
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 137800.21095606638
+          }
+        ]
+      },
+      {
+        "year": 2044,
+        "primary_age": 81,
+        "spouse_age": 78,
+        "starting_balance": 2745730.07,
+        "income": 77433.54,
+        "spending": 189479.85,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 166111.15,
+        "withdrawals": 142852.56,
+        "rmd_amount": 105594.57,
+        "medicare_premiums": 9805.65,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 21000.75,
+        "tax": {
+          "ordinary_income": 142852.56,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 77433.54,
+          "taxable_social_security": 65818.51,
+          "adjusted_gross_income": 208671.08,
+          "magi": 220286.11,
+          "standard_deduction": 53075.19,
+          "taxable_income": 155595.89,
+          "federal_ordinary_tax": 17969.63,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 17969.63,
+          "state_taxable_income": 125139.52,
+          "state_standard_deduction": 17713.04,
+          "state_tax": 3031.12,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 21000.75,
+          "effective_rate": 0.09533395534701271,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2042,
+          "lookback_magi": 207423.64,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2768988.65,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 1041731.48,
+            "ending_balance": 961382.81,
+            "change": -80348.67
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1141735.66,
+            "ending_balance": 1210239.8,
+            "change": 68504.14
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 465998.16,
+            "ending_balance": 496288.04,
+            "change": 30289.88
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 96264.77,
+            "ending_balance": 101078.01,
+            "change": 4813.24
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 142852.5632329501
+          }
+        ]
+      },
+      {
+        "year": 2045,
+        "primary_age": 82,
+        "spouse_age": 79,
+        "starting_balance": 2768988.65,
+        "income": 78982.22,
+        "spending": 195011.9,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 167609.98,
+        "withdrawals": 148188.6,
+        "rmd_amount": 109323.97,
+        "medicare_premiums": 10246.9,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 21912.19,
+        "tax": {
+          "ordinary_income": 148188.6,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 78982.22,
+          "taxable_social_security": 67134.88,
+          "adjusted_gross_income": 215323.48,
+          "magi": 227170.81,
+          "standard_deduction": 54402.07,
+          "taxable_income": 160921.41,
+          "federal_ordinary_tax": 18734.7,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 18734.7,
+          "state_taxable_income": 130032.73,
+          "state_standard_deduction": 18155.87,
+          "state_tax": 3177.49,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 21912.19,
+          "effective_rate": 0.09645689536273347,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2043,
+          "lookback_magi": 213715.45,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2788410.04,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 961382.81,
+            "ending_balance": 870877.18,
+            "change": -90505.63
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1210239.8,
+            "ending_balance": 1282854.19,
+            "change": 72614.39
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 496288.04,
+            "ending_balance": 528546.76,
+            "change": 32258.72
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 101078.01,
+            "ending_balance": 106131.91,
+            "change": 5053.9
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 148188.59650025386
+          }
+        ]
+      },
+      {
+        "year": 2046,
+        "primary_age": 83,
+        "spouse_age": 80,
+        "starting_balance": 2788410.04,
+        "income": 80561.86,
+        "spending": 200718.03,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 168886.02,
+        "withdrawals": 153726.81,
+        "rmd_amount": 112709.73,
+        "medicare_premiums": 10708.01,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 22862.86,
+        "tax": {
+          "ordinary_income": 153726.81,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 80561.86,
+          "taxable_social_security": 68477.58,
+          "adjusted_gross_income": 222204.39,
+          "magi": 234288.67,
+          "standard_deduction": 55762.12,
+          "taxable_income": 166442.27,
+          "federal_ordinary_tax": 19532.59,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 19532.59,
+          "state_taxable_income": 135117.04,
+          "state_standard_deduction": 18609.77,
+          "state_tax": 3330.26,
+          "state_marginal_rate": 0.04,
+          "property_tax": 0.0,
+          "total_tax": 22862.86,
+          "effective_rate": 0.09758413485341018,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2044,
+          "lookback_magi": 220286.11,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2803569.24,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 870877.18,
+            "ending_balance": 769403.0,
+            "change": -101474.18
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1282854.19,
+            "ending_balance": 1359825.44,
+            "change": 76971.25
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 528546.76,
+            "ending_balance": 562902.3,
+            "change": 34355.54
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 106131.91,
+            "ending_balance": 111438.5,
+            "change": 5306.6
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 153726.80916200863
+          }
+        ]
+      },
+      {
+        "year": 2047,
+        "primary_age": 84,
+        "spouse_age": 81,
+        "starting_balance": 2803569.24,
+        "income": 82173.1,
+        "spending": 206604.2,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 169914.28,
+        "withdrawals": 159525.81,
+        "rmd_amount": 115891.89,
+        "medicare_premiums": 11189.87,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 23905.25,
+        "tax": {
+          "ordinary_income": 159525.81,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 82173.1,
+          "taxable_social_security": 69847.13,
+          "adjusted_gross_income": 229372.95,
+          "magi": 241698.91,
+          "standard_deduction": 57156.17,
+          "taxable_income": 172216.78,
+          "federal_ordinary_tax": 20375.87,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 20375.87,
+          "state_taxable_income": 140450.8,
+          "state_standard_deduction": 19075.01,
+          "state_tax": 3529.38,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 23905.25,
+          "effective_rate": 0.098905081646451,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2045,
+          "lookback_magi": 227170.81,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2813957.71,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 769403.0,
+            "ending_balance": 656041.37,
+            "change": -113361.63
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1359825.44,
+            "ending_balance": 1441414.97,
+            "change": 81589.53
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 562902.3,
+            "ending_balance": 599490.95,
+            "change": 36588.65
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 111438.5,
+            "ending_balance": 117010.43,
+            "change": 5571.93
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 159525.81372413944
+          }
+        ]
+      },
+      {
+        "year": 2048,
+        "primary_age": 85,
+        "spouse_age": 82,
+        "starting_balance": 2813957.71,
+        "income": 83816.56,
+        "spending": 212676.59,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 170664.81,
+        "withdrawals": 165548.79,
+        "rmd_amount": 118916.91,
+        "medicare_premiums": 11693.41,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 24995.8,
+        "tax": {
+          "ordinary_income": 165548.79,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 83816.56,
+          "taxable_social_security": 71244.07,
+          "adjusted_gross_income": 236792.86,
+          "magi": 249365.35,
+          "standard_deduction": 58585.07,
+          "taxable_income": 178207.79,
+          "federal_ordinary_tax": 21256.09,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 21256.09,
+          "state_taxable_income": 145996.9,
+          "state_standard_deduction": 19551.89,
+          "state_tax": 3739.71,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 24995.8,
+          "effective_rate": 0.1002376735786363,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2046,
+          "lookback_magi": 234288.67,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2819073.73,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 656041.37,
+            "ending_balance": 529855.06,
+            "change": -126186.31
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1441414.97,
+            "ending_balance": 1527899.86,
+            "change": 86484.9
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 599490.95,
+            "ending_balance": 638457.86,
+            "change": 38966.91
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 117010.43,
+            "ending_balance": 122860.95,
+            "change": 5850.52
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 165548.78928324138
+          }
+        ]
+      },
+      {
+        "year": 2049,
+        "primary_age": 86,
+        "spouse_age": 83,
+        "starting_balance": 2819073.73,
+        "income": 85492.89,
+        "spending": 218941.62,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 171108.1,
+        "withdrawals": 171802.82,
+        "rmd_amount": 121180.91,
+        "medicare_premiums": 12219.62,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 26134.62,
+        "tax": {
+          "ordinary_income": 171802.82,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 85492.89,
+          "taxable_social_security": 72668.96,
+          "adjusted_gross_income": 244471.78,
+          "magi": 257295.71,
+          "standard_deduction": 60049.7,
+          "taxable_income": 184422.08,
+          "federal_ordinary_tax": 22174.5,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 22174.5,
+          "state_taxable_income": 151762.14,
+          "state_standard_deduction": 20040.68,
+          "state_tax": 3960.12,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 26134.62,
+          "effective_rate": 0.10157424209552231,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2047,
+          "lookback_magi": 241698.91,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2818379.01,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 529855.06,
+            "ending_balance": 389843.54,
+            "change": -140011.52
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1527899.86,
+            "ending_balance": 1619573.86,
+            "change": 91673.99
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 638457.86,
+            "ending_balance": 679957.62,
+            "change": 41499.76
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 122860.95,
+            "ending_balance": 129004.0,
+            "change": 6143.05
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 171802.82403219462
+          }
+        ]
+      },
+      {
+        "year": 2050,
+        "primary_age": 87,
+        "spouse_age": 84,
+        "starting_balance": 2818379.01,
+        "income": 87202.75,
+        "spending": 225405.94,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 171212.49,
+        "withdrawals": 178296.08,
+        "rmd_amount": 123475.67,
+        "medicare_premiums": 12769.5,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 27323.54,
+        "tax": {
+          "ordinary_income": 178296.08,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 87202.75,
+          "taxable_social_security": 74122.34,
+          "adjusted_gross_income": 252418.41,
+          "magi": 265498.83,
+          "standard_deduction": 61550.94,
+          "taxable_income": 190867.47,
+          "federal_ordinary_tax": 23132.52,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 23132.52,
+          "state_taxable_income": 157754.38,
+          "state_standard_deduction": 20541.7,
+          "state_tax": 4191.01,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 27323.54,
+          "effective_rate": 0.10291396981282584,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2048,
+          "lookback_magi": 249365.35,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2811295.42,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 389843.54,
+            "ending_balance": 234938.07,
+            "change": -154905.47
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1619573.86,
+            "ending_balance": 1716748.29,
+            "change": 97174.43
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 679957.62,
+            "ending_balance": 724154.87,
+            "change": 44197.25
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 129004.0,
+            "ending_balance": 135454.2,
+            "change": 6450.2
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 178296.07843275866
+          }
+        ]
+      },
+      {
+        "year": 2051,
+        "primary_age": 88,
+        "spouse_age": 85,
+        "starting_balance": 2811295.42,
+        "income": 88946.8,
+        "spending": 232076.45,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 170943.96,
+        "withdrawals": 185038.52,
+        "rmd_amount": 124445.53,
+        "medicare_premiums": 13344.13,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 28564.9,
+        "tax": {
+          "ordinary_income": 185038.52,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 88946.8,
+          "taxable_social_security": 75604.78,
+          "adjusted_gross_income": 260643.3,
+          "magi": 273985.32,
+          "standard_deduction": 63089.72,
+          "taxable_income": 197553.58,
+          "federal_ordinary_tax": 24132.01,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 24132.01,
+          "state_taxable_income": 163983.27,
+          "state_standard_deduction": 21055.24,
+          "state_tax": 4432.89,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 28564.9,
+          "effective_rate": 0.10425705322772964,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2049,
+          "lookback_magi": 257295.71,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2797200.87,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 234938.07,
+            "ending_balance": 63995.84,
+            "change": -170942.23
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1716748.29,
+            "ending_balance": 1819753.19,
+            "change": 103004.9
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 724154.87,
+            "ending_balance": 771224.93,
+            "change": 47070.07
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 135454.2,
+            "ending_balance": 142226.91,
+            "change": 6772.71
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 185038.51552789894
+          }
+        ]
+      },
+      {
+        "year": 2052,
+        "primary_age": 89,
+        "spouse_age": 86,
+        "starting_balance": 2797200.87,
+        "income": 90725.74,
+        "spending": 238960.32,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 170265.91,
+        "withdrawals": 192040.03,
+        "rmd_amount": 124681.52,
+        "medicare_premiums": 13944.61,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 29861.01,
+        "tax": {
+          "ordinary_income": 192040.03,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 90725.74,
+          "taxable_social_security": 77116.88,
+          "adjusted_gross_income": 269156.91,
+          "magi": 282765.77,
+          "standard_deduction": 64666.96,
+          "taxable_income": 204489.95,
+          "federal_ordinary_tax": 25174.77,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 25174.77,
+          "state_taxable_income": 170458.41,
+          "state_standard_deduction": 21581.62,
+          "state_tax": 4686.25,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 29861.01,
+          "effective_rate": 0.10560335535842136,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2050,
+          "lookback_magi": 265498.83,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2775426.74,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 63995.84,
+            "ending_balance": 0.0,
+            "change": -63995.84
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1819753.19,
+            "ending_balance": 1804733.94,
+            "change": -15019.25
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 771224.93,
+            "ending_balance": 821354.55,
+            "change": 50129.62
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 142226.91,
+            "ending_balance": 149338.25,
+            "change": 7111.35
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "amount": 67835.59197741945
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 124204.43987888723
+          }
+        ]
+      },
+      {
+        "year": 2053,
+        "primary_age": 90,
+        "spouse_age": 87,
+        "starting_balance": 2775426.74,
+        "income": 92540.25,
+        "spending": 246064.97,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 169138.99,
+        "withdrawals": 199310.93,
+        "rmd_amount": 125328.75,
+        "medicare_premiums": 14572.12,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 31214.28,
+        "tax": {
+          "ordinary_income": 199310.93,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 92540.25,
+          "taxable_social_security": 78659.22,
+          "adjusted_gross_income": 277970.15,
+          "magi": 291851.18,
+          "standard_deduction": 66283.63,
+          "taxable_income": 211686.51,
+          "federal_ordinary_tax": 26262.69,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 26262.69,
+          "state_taxable_income": 177189.77,
+          "state_standard_deduction": 22121.16,
+          "state_tax": 4951.6,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 31214.28,
+          "effective_rate": 0.10695273561980115,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2051,
+          "lookback_magi": 273985.32,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2745254.81,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1804733.94,
+            "ending_balance": 1713707.04,
+            "change": -91026.9
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 821354.55,
+            "ending_balance": 874742.6,
+            "change": 53388.05
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 149338.25,
+            "ending_balance": 156805.17,
+            "change": 7466.91
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 199310.93155707564
+          }
+        ]
+      },
+      {
+        "year": 2054,
+        "primary_age": 91,
+        "spouse_age": 88,
+        "starting_balance": 2745254.81,
+        "income": 94391.06,
+        "spending": 253398.12,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 167520.95,
+        "withdrawals": 206861.94,
+        "rmd_amount": 125088.11,
+        "medicare_premiums": 15227.87,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 32627.22,
+        "tax": {
+          "ordinary_income": 206861.94,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 94391.06,
+          "taxable_social_security": 80232.4,
+          "adjusted_gross_income": 287094.34,
+          "magi": 301253.0,
+          "standard_deduction": 67940.73,
+          "taxable_income": 219153.62,
+          "federal_ordinary_tax": 27397.74,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 27397.74,
+          "state_taxable_income": 184187.75,
+          "state_standard_deduction": 22674.19,
+          "state_tax": 5229.48,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 32627.22,
+          "effective_rate": 0.10830504988640254,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2052,
+          "lookback_magi": 282765.77,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2705913.81,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1713707.04,
+            "ending_balance": 1609667.52,
+            "change": -104039.52
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 874742.6,
+            "ending_balance": 931600.87,
+            "change": 56858.27
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 156805.17,
+            "ending_balance": 164645.42,
+            "change": 7840.26
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 206861.94367158815
+          }
+        ]
+      },
+      {
+        "year": 2055,
+        "primary_age": 92,
+        "spouse_age": 89,
+        "starting_balance": 2705913.81,
+        "income": 96278.88,
+        "spending": 260967.77,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 165366.38,
+        "withdrawals": 214704.24,
+        "rmd_amount": 124780.43,
+        "medicare_premiums": 15913.12,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 34102.46,
+        "tax": {
+          "ordinary_income": 214704.24,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 96278.88,
+          "taxable_social_security": 81837.05,
+          "adjusted_gross_income": 296541.29,
+          "magi": 310983.12,
+          "standard_deduction": 69639.24,
+          "taxable_income": 226902.04,
+          "federal_ordinary_tax": 28581.99,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 28581.99,
+          "state_taxable_income": 191463.19,
+          "state_standard_deduction": 23241.05,
+          "state_tax": 5520.46,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 34102.46,
+          "effective_rate": 0.10966015055992588,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2053,
+          "lookback_magi": 291851.18,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2656575.95,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1609667.52,
+            "ending_balance": 1491543.33,
+            "change": -118124.19
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 931600.87,
+            "ending_balance": 992154.92,
+            "change": 60554.06
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 164645.42,
+            "ending_balance": 172877.7,
+            "change": 8232.27
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 214704.24019605375
+          }
+        ]
+      },
+      {
+        "year": 2056,
+        "primary_age": 93,
+        "spouse_age": 90,
+        "starting_balance": 2656575.95,
+        "income": 98204.46,
+        "spending": 268782.21,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 162626.55,
+        "withdrawals": 222849.45,
+        "rmd_amount": 122257.65,
+        "medicare_premiums": 16629.21,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 35642.73,
+        "tax": {
+          "ordinary_income": 222849.45,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 98204.46,
+          "taxable_social_security": 83473.79,
+          "adjusted_gross_income": 306323.24,
+          "magi": 321053.91,
+          "standard_deduction": 71380.22,
+          "taxable_income": 234943.02,
+          "federal_ordinary_tax": 29817.6,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 29817.6,
+          "state_taxable_income": 199027.38,
+          "state_standard_deduction": 23822.07,
+          "state_tax": 5825.13,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 35642.73,
+          "effective_rate": 0.11101788664135866,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2054,
+          "lookback_magi": 301253.0,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2596353.05,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1491543.33,
+            "ending_balance": 1358186.48,
+            "change": -133356.86
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 992154.92,
+            "ending_balance": 1056644.99,
+            "change": 64490.07
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 172877.7,
+            "ending_balance": 181521.58,
+            "change": 8643.88
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 222849.45491773874
+          }
+        ]
+      },
+      {
+        "year": 2057,
+        "primary_age": 94,
+        "spouse_age": 91,
+        "starting_balance": 2596353.05,
+        "income": 100168.55,
+        "spending": 276850.08,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 159249.19,
+        "withdrawals": 231309.7,
+        "rmd_amount": 118103.17,
+        "medicare_premiums": 17377.53,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 37250.9,
+        "tax": {
+          "ordinary_income": 231309.7,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 100168.55,
+          "taxable_social_security": 85143.26,
+          "adjusted_gross_income": 316452.97,
+          "magi": 331478.25,
+          "standard_deduction": 73164.73,
+          "taxable_income": 243288.24,
+          "federal_ordinary_tax": 31106.8,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 31106.8,
+          "state_taxable_income": 206892.08,
+          "state_standard_deduction": 24417.63,
+          "state_tax": 6144.1,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 37250.9,
+          "effective_rate": 0.1123781038076552,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2055,
+          "lookback_magi": 310983.12,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2524292.54,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1358186.48,
+            "ending_balance": 1208367.96,
+            "change": -149818.51
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 1056644.99,
+            "ending_balance": 1125326.92,
+            "change": 68681.92
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 181521.58,
+            "ending_balance": 190597.66,
+            "change": 9076.08
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 231309.70306940185
+          }
+        ]
+      },
+      {
+        "year": 2058,
+        "primary_age": 95,
+        "spouse_age": 92,
+        "starting_balance": 2524292.54,
+        "income": 102171.92,
+        "spending": 285180.32,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 155178.21,
+        "withdrawals": 240097.6,
+        "rmd_amount": 111885.92,
+        "medicare_premiums": 18159.52,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 38929.96,
+        "tax": {
+          "ordinary_income": 240097.6,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 102171.92,
+          "taxable_social_security": 86846.13,
+          "adjusted_gross_income": 326943.73,
+          "magi": 342269.52,
+          "standard_deduction": 74993.85,
+          "taxable_income": 251949.88,
+          "federal_ordinary_tax": 32451.94,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 32451.94,
+          "state_taxable_income": 215069.53,
+          "state_standard_deduction": 25028.07,
+          "state_tax": 6478.01,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 38929.96,
+          "effective_rate": 0.11374064449292848,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2056,
+          "lookback_magi": 321053.91,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2439373.15,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1208367.96,
+            "ending_balance": 1040772.44,
+            "change": -167595.52
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 1125326.92,
+            "ending_balance": 1198473.17,
+            "change": 73146.25
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 190597.66,
+            "ending_balance": 200127.54,
+            "change": 9529.88
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 240097.60183797238
+          }
+        ]
+      },
+      {
+        "year": 2059,
+        "primary_age": 96,
+        "spouse_age": 93,
+        "starting_balance": 2439373.15,
+        "income": 104215.36,
+        "spending": 293782.23,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 150353.48,
+        "withdrawals": 249226.29,
+        "rmd_amount": 103046.78,
+        "medicare_premiums": 18976.69,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 40683.02,
+        "tax": {
+          "ordinary_income": 249226.29,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 104215.36,
+          "taxable_social_security": 88583.05,
+          "adjusted_gross_income": 337809.34,
+          "magi": 353441.65,
+          "standard_deduction": 76868.69,
+          "taxable_income": 260940.65,
+          "federal_ordinary_tax": 33855.49,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 33855.49,
+          "state_taxable_income": 223572.52,
+          "state_standard_deduction": 25653.77,
+          "state_tax": 6827.54,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 40683.02,
+          "effective_rate": 0.11510534797411039,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2057,
+          "lookback_magi": 331478.25,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2340500.34,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 1040772.44,
+            "ending_balance": 853992.49,
+            "change": -186779.95
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 1198473.17,
+            "ending_balance": 1276373.92,
+            "change": 77900.76
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 200127.54,
+            "ending_balance": 210133.92,
+            "change": 10006.38
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 249226.29176512535
+          }
+        ]
+      },
+      {
+        "year": 2060,
+        "primary_age": 97,
+        "spouse_age": 94,
+        "starting_balance": 2340500.34,
+        "income": 106299.66,
+        "spending": 302665.43,
+        "life_events_net": 0.0,
+        "life_events": [],
+        "milestones": [],
+        "growth": 144710.55,
+        "withdrawals": 258709.46,
+        "rmd_amount": 89893.95,
+        "medicare_premiums": 19830.65,
+        "irmaa_surcharge": 0.0,
+        "contributions": 0.0,
+        "roth_conversion": 0.0,
+        "taxes": 42513.36,
+        "tax": {
+          "ordinary_income": 258709.46,
+          "qualified_dividends": 0.0,
+          "capital_gains": 0.0,
+          "social_security_benefits": 106299.66,
+          "taxable_social_security": 90354.71,
+          "adjusted_gross_income": 349064.17,
+          "magi": 365009.12,
+          "standard_deduction": 78790.41,
+          "taxable_income": 270273.76,
+          "federal_ordinary_tax": 35319.98,
+          "federal_capital_gains_tax": 0.0,
+          "early_withdrawal_penalty": 0.0,
+          "federal_tax": 35319.98,
+          "state_taxable_income": 232414.35,
+          "state_standard_deduction": 26295.11,
+          "state_tax": 7193.38,
+          "state_marginal_rate": 0.06,
+          "property_tax": 0.0,
+          "total_tax": 42513.36,
+          "effective_rate": 0.11647205046101088,
+          "marginal_rate": 0.22
+        },
+        "withdrawal_order": "taxable_first",
+        "aca": {
+          "eligible": false,
+          "magi": 0.0,
+          "federal_poverty_line": 0.0,
+          "fpl_percent": 0.0,
+          "applicable_percentage": 0.0,
+          "expected_contribution": 0.0,
+          "benchmark_premium": 0.0,
+          "subsidy": 0.0
+        },
+        "irmaa": {
+          "applies": false,
+          "has_lookback_data": true,
+          "lookback_year": 2058,
+          "lookback_magi": 342269.52,
+          "part_b_surcharge_monthly": 0.0,
+          "part_d_surcharge_monthly": 0.0,
+          "enrolled_count": 2,
+          "total_surcharge": 0.0
+        },
+        "ending_balance": 2226501.43,
+        "account_balances": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "p_401k",
+            "account_name": "p_401k account",
+            "category": "tax_deferred",
+            "starting_balance": 0.0,
+            "ending_balance": 0.0,
+            "change": 0.0
+          },
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "starting_balance": 853992.49,
+            "ending_balance": 646522.58,
+            "change": -207469.91
+          },
+          {
+            "account_id": "s_roth",
+            "account_name": "s_roth account",
+            "category": "tax_free",
+            "starting_balance": 1276373.92,
+            "ending_balance": 1359338.23,
+            "change": 82964.31
+          },
+          {
+            "account_id": "hsa",
+            "account_name": "hsa account",
+            "category": "tax_free",
+            "starting_balance": 210133.92,
+            "ending_balance": 220640.61,
+            "change": 10506.7
+          }
+        ],
+        "shortfall": 0.0,
+        "withdrawal_sources": [
+          {
+            "account_id": "s_403b",
+            "account_name": "s_403b account",
+            "category": "tax_deferred",
+            "amount": 258709.45907906152
+          }
+        ]
+      }
+    ],
+    "quarterly": [
+      {
+        "label": "2026 Q1",
+        "year": 2026,
+        "quarter": 1,
+        "income": 10000.0,
+        "spending": 36000.0,
+        "estimated_tax": 743.51,
+        "total_withdrawal": 26743.5,
+        "withdrawals": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 26743.5
+          }
+        ]
+      },
+      {
+        "label": "2026 Q2",
+        "year": 2026,
+        "quarter": 2,
+        "income": 10000.0,
+        "spending": 36000.0,
+        "estimated_tax": 743.51,
+        "total_withdrawal": 26743.5,
+        "withdrawals": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 26743.5
+          }
+        ]
+      },
+      {
+        "label": "2026 Q3",
+        "year": 2026,
+        "quarter": 3,
+        "income": 10000.0,
+        "spending": 36000.0,
+        "estimated_tax": 743.51,
+        "total_withdrawal": 26743.5,
+        "withdrawals": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 26743.5
+          }
+        ]
+      },
+      {
+        "label": "2026 Q4",
+        "year": 2026,
+        "quarter": 4,
+        "income": 10000.0,
+        "spending": 36000.0,
+        "estimated_tax": 743.51,
+        "total_withdrawal": 26743.5,
+        "withdrawals": [
+          {
+            "account_id": "joint_brokerage",
+            "account_name": "joint_brokerage account",
+            "category": "taxable",
+            "amount": 26743.5
+          }
+        ]
+      }
+    ],
+    "estimated_taxes": {
+      "tax_year": 2026,
+      "total": 2974.04,
+      "note": "Four equal installments of your projected 2026 tax, due on the IRS estimated-tax dates.",
+      "payments": [
+        {
+          "label": "2026 Q1",
+          "period": "Jan – Mar",
+          "due_date": "2026-04-15",
+          "amount": 743.51
+        },
+        {
+          "label": "2026 Q2",
+          "period": "Apr – May",
+          "due_date": "2026-06-15",
+          "amount": 743.51
+        },
+        {
+          "label": "2026 Q3",
+          "period": "Jun – Aug",
+          "due_date": "2026-09-15",
+          "amount": 743.51
+        },
+        {
+          "label": "2026 Q4",
+          "period": "Sep – Dec",
+          "due_date": "2027-01-15",
+          "amount": 743.51
+        }
+      ]
+    }
+  },
+  "expected_tasks": [
+    {
+      "key": "withdrawal:2026-Q1:joint_brokerage",
+      "category": "withdrawal",
+      "title": "Take a $26744 withdrawal from joint_brokerage account",
+      "detail": "Planned for 2026 Q1.",
+      "period": "2026 Q1",
+      "completed": false
+    },
+    {
+      "key": "estimated_tax:2026-Q1",
+      "category": "estimated_tax",
+      "title": "Pay 2026 Q1 estimated taxes: $744",
+      "detail": "Based on this quarter's projected tax liability.",
+      "period": "2026 Q1",
+      "completed": false
+    }
+  ],
+  "expected_insights": [
+    {
+      "category": "negative_cash_flow",
+      "severity": "high",
+      "title": "Negative cash flow last quarter",
+      "message": "2026 Q1 had a net cash flow of -150.25 — spending and taxes exceeded income and withdrawals."
+    },
+    {
+      "category": "sequence_of_return_risk",
+      "severity": "high",
+      "title": "Elevated sequence-of-return risk",
+      "message": "Plan success probability is 62% within the first 5 years of retirement, when early downturns do the most lasting damage."
+    },
+    {
+      "category": "unexpected_spending",
+      "severity": "medium",
+      "title": "Spending deviated from plan",
+      "message": "2026 Q1 actual spending differed from the plan by 19% (-2345.67)."
+    },
+    {
+      "category": "quarterly_review_due",
+      "severity": "low",
+      "title": "Quarterly review due",
+      "message": "This quarter hasn't been reviewed yet — enter actuals to keep the plan current."
+    }
+  ]
+}
