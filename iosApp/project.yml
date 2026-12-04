@@ -19,6 +19,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.wcherry.lifetimeincomeplanner.mobile
         PRODUCT_NAME: Income Planner
         TARGETED_DEVICE_FAMILY: "1,2"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         CODE_SIGN_STYLE: Automatic
         ENABLE_USER_SCRIPT_SANDBOXING: NO
         FRAMEWORK_SEARCH_PATHS: $(SRCROOT)/../composeApp/build/xcode-frameworks/$(CONFIGURATION)/$(SDK_NAME)
@@ -27,8 +28,11 @@ targets:
       - name: Build the Kotlin framework
         basedOnDependencyAnalysis: false
         script: |
-          # The Gradle wrapper needs JDK 17 (newer JDKs are too new for it).
-          export JAVA_HOME=$(/usr/libexec/java_home -v 17)
+          # The Gradle wrapper needs JDK 17 (newer JDKs are too new for it). Keep JAVA_HOME if it is
+          # one (as on CI), else ask macOS for it.
+          if ! "${JAVA_HOME:-/nonexistent}/bin/java" -version 2>&1 | grep -q 'version "17'; then
+            export JAVA_HOME=$(/usr/libexec/java_home -v 17)
+          fi
           cd "$SRCROOT/.."
           ./gradlew :composeApp:embedAndSignAppleFrameworkForXcode
     info:
