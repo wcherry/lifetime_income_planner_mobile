@@ -1,5 +1,7 @@
 # Income Planner for iPhone, iPad and Android
 
+[![CI](https://github.com/wcherry/lifetime_income_planner_mobile/actions/workflows/ci.yml/badge.svg)](https://github.com/wcherry/lifetime_income_planner_mobile/actions/workflows/ci.yml)
+
 One Kotlin Multiplatform codebase for both phones. It opens, shows and edits the `.lipplan`
 plans the [Lifetime Income Planner Mac app](https://github.com/wcherry/lifetime_income_planner_macos)
 saves, and saves them back.
@@ -61,10 +63,27 @@ there. After the Mac app's tables or fixtures change (or its engine, once ported
     scripts/run.sh android [--avd NAME] [--plan FILE]       # emulator (booted if needed) or USB device
     scripts/run.sh ios-sim [--sim "iPhone 15 Pro"] [--plan FILE]
     scripts/run.sh ios-device --team TEAM_ID [--device ID]  # iPhone/iPad, iOS 17.2+, Developer Mode on
+    scripts/run.sh ios-build                                # build for a simulator only (as CI does)
 
 `--plan` puts a `.lipplan` on the device to try: in Downloads on Android (open it with
 "Open a plan…"); the simulator opens it straight away. A sample is in
 `shared/src/jvmTest/resources/planfiles/mac_plain.lipplan`.
+
+## CI
+
+`.github/workflows/ci.yml` runs on every push to `main` and every pull request:
+
+- **Tests and Android build** (Linux): the JVM tests, then the debug APK, kept for 14 days as
+  the run's `income-planner-debug-apk` artifact.
+- **iOS build** (macOS): `scripts/run.sh ios-build`, which also compiles the Kotlin framework.
+
+## App icon
+
+The icon is the Mac app's, drawn edge to edge for the phones by `scripts/make-icons.swift`. It
+writes the iOS icon, the Android adaptive icon's two layers, and `store/play-store-icon.png`
+(Google Play's 512 px icon). Change the artwork there and rerun it:
+
+    swift scripts/make-icons.swift
 
 ## Commands
 
