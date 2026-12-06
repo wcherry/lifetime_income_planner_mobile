@@ -28,6 +28,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.onClick
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -45,6 +50,7 @@ fun FormField(
     keyboard: KeyboardType = KeyboardType.Text,
     prefix: String? = null,
     suffix: String? = null,
+    singleLine: Boolean = true,
 ) {
     OutlinedTextField(
         value = value,
@@ -55,7 +61,8 @@ fun FormField(
         suffix = suffix?.let { { Text(it) } },
         isError = error != null,
         supportingText = (error ?: hint)?.let { { Text(it) } },
-        singleLine = true,
+        singleLine = singleLine,
+        minLines = if (singleLine) 1 else 3,
         keyboardOptions = KeyboardOptions(keyboardType = keyboard),
         modifier = modifier.fillMaxWidth().padding(vertical = 2.dp),
     )
@@ -103,7 +110,12 @@ fun DateField(label: String, draft: DateDraft, hint: String? = null) =
 @Composable
 fun <T> Picker(label: String, options: List<T>, selected: T, display: (T) -> String, onSelect: (T) -> Unit) {
     var open by remember { mutableStateOf(false) }
-    Box(Modifier.fillMaxWidth().padding(vertical = 2.dp)) {
+    // Screen readers hear one control, "Label: value", that opens the menu (the menu is its own window).
+    Box(Modifier.fillMaxWidth().padding(vertical = 2.dp).clearAndSetSemantics {
+        contentDescription = "$label: ${display(selected)}"
+        role = Role.DropdownList
+        onClick(label = "Change") { open = true; true }
+    }) {
         OutlinedTextField(
             value = display(selected), onValueChange = {}, readOnly = true, label = { Text(label) },
             trailingIcon = { Icon(Icons.Filled.ArrowDropDown, contentDescription = null) },

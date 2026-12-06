@@ -11,10 +11,10 @@ saves, and saves them back.
   the Mac once.
 - **Views.** Overview, projection chart and year table with year details, Monte Carlo, and
   this quarter's tasks (checking one off is saved with the plan).
-- **Editing.** Profile, assumptions, accounts, income, spending and the spending strategy.
-  Everything else in the plan (life events, cash management, scenarios, reviews, the spending
-  tracker, holdings, tax documents, and fields from newer versions) is kept as it was read
-  and still drives the projection.
+- **Editing.** Profile, assumptions, accounts, income, spending, the spending strategy, and life
+  events. Everything else in the plan (cash management, scenarios, reviews, the spending tracker,
+  holdings, tax documents, and fields from newer versions) is kept as it was read and still
+  drives the projection.
 
 ## Layout
 

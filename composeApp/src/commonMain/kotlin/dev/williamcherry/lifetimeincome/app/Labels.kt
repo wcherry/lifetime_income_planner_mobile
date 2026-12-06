@@ -2,9 +2,12 @@ package dev.williamcherry.lifetimeincome.app
 
 import dev.williamcherry.lifetimeincome.engine.AccountCategory
 import dev.williamcherry.lifetimeincome.engine.AccountType
+import dev.williamcherry.lifetimeincome.engine.CashFlowDirection
+import dev.williamcherry.lifetimeincome.engine.EventRecurrence
 import dev.williamcherry.lifetimeincome.engine.FilingStatus
 import dev.williamcherry.lifetimeincome.engine.IncomeFrequency
 import dev.williamcherry.lifetimeincome.engine.IncomeType
+import dev.williamcherry.lifetimeincome.engine.LifeEventType
 import dev.williamcherry.lifetimeincome.engine.MaritalStatus
 import dev.williamcherry.lifetimeincome.engine.Owner
 import dev.williamcherry.lifetimeincome.engine.RothConversionMode
@@ -114,6 +117,32 @@ val SpendingFrequency.label get() = when (this) {
     SpendingFrequency.Monthly -> "Monthly"
     SpendingFrequency.Annual -> "Annual"
     SpendingFrequency.OneTime -> "One-time"
+}
+
+val LifeEventType.label get() = when (this) {
+    LifeEventType.SellHouse -> "Sell house"
+    LifeEventType.BuyHome -> "Buy home / property"
+    LifeEventType.Inheritance -> "Inheritance"
+    LifeEventType.Downsize -> "Downsize"
+    LifeEventType.StartMedicare -> "Start Medicare"
+    LifeEventType.ClaimSocialSecurity -> "Claim Social Security"
+    LifeEventType.PayOffMortgage -> "Pay off mortgage"
+    LifeEventType.Relocate -> "Move to another state"
+    LifeEventType.LargePurchase -> "Large purchase / vacation"
+    LifeEventType.Gift -> "Gift"
+    LifeEventType.DeathOfSpouse -> "Death of spouse"
+    LifeEventType.Other -> "Other"
+}
+
+val CashFlowDirection.label get() = when (this) {
+    CashFlowDirection.Inflow -> "Money in"
+    CashFlowDirection.Outflow -> "Money out"
+}
+
+val EventRecurrence.label get() = when (this) {
+    EventRecurrence.OneTime -> "One-time"
+    EventRecurrence.Monthly -> "Monthly"
+    EventRecurrence.Annual -> "Annual"
 }
 
 val WithdrawalStrategy.label get() = when (this) {
