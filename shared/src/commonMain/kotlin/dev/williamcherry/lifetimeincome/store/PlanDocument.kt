@@ -234,6 +234,7 @@ class PlanDocument private constructor(val root: JsonObject) {
 
     fun withIncome(income: List<IncomeSource>) = withList("income", income, { it.id }, Records::income, Records::incomeFields)
     fun withSpending(spending: List<SpendingItem>) = withList("spending", spending, { it.id }, Records::spending, Records::spendingFields)
+    fun withLifeEvents(events: List<LifeEvent>) = withList("lifeEvents", events, { it.id }, Records::lifeEvent, Records::lifeEventFields)
 
     fun withCashPlan(plan: CashPlan): PlanDocument {
         val existing = obj("cash")
@@ -436,5 +437,12 @@ internal object Records {
         taxable = o.bool("taxable") ?: false, inflationAdjusted = o.bool("inflationAdjusted") ?: false,
         recurrence = enum(o.string("recurrence"), EventRecurrence.OneTime), endDate = o.string("endDate")?.let(::date),
         notes = o.string("notes"),
+    )
+
+    fun lifeEventFields(v: LifeEvent) = mapOf(
+        "uid" to s(v.id), "name" to s(v.name), "eventType" to raw(v.eventType), "eventDate" to s(v.eventDate.toString()),
+        "direction" to raw(v.direction), "amount" to d(v.amount), "taxable" to b(v.taxable),
+        "inflationAdjusted" to b(v.inflationAdjusted), "recurrence" to raw(v.recurrence),
+        "endDate" to s(v.endDate?.toString()), "notes" to s(v.notes),
     )
 }

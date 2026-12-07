@@ -1,15 +1,20 @@
 package dev.williamcherry.lifetimeincome.store
 
 import dev.williamcherry.lifetimeincome.engine.CalendarDate
+import dev.williamcherry.lifetimeincome.engine.CashFlowDirection
+import dev.williamcherry.lifetimeincome.engine.EventRecurrence
 import dev.williamcherry.lifetimeincome.engine.IncomeFrequency
 import dev.williamcherry.lifetimeincome.engine.IncomeSource
 import dev.williamcherry.lifetimeincome.engine.IncomeType
 import dev.williamcherry.lifetimeincome.engine.JsonDiff
+import dev.williamcherry.lifetimeincome.engine.LifeEvent
+import dev.williamcherry.lifetimeincome.engine.LifeEventType
 import dev.williamcherry.lifetimeincome.engine.ProjectionEngine
 import dev.williamcherry.lifetimeincome.engine.SpendingPolicy
 import dev.williamcherry.lifetimeincome.engine.SpendingStrategy
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import java.io.File
 import kotlin.test.Test
@@ -108,6 +113,39 @@ class PlanFileTest {
         assertEquals(listOf("accounts"), changed)
     }
 
+    @Test fun editsLifeEvents() {
+        val (doc, _) = open("mac_plain.lipplan")
+        assertSame(doc, doc.withLifeEvents(doc.lifeEvents))
+        val (sale, care) = doc.lifeEvents
+        assertEquals(EventRecurrence.Monthly, care.recurrence)
+        assertEquals(CalendarDate(2040, 1, 1), care.endDate)
+
+        // Make the care costs one-off, drop the sale, and add a gift.
+        val gift = LifeEvent(name = "Gift to Sam", eventType = LifeEventType.Gift, eventDate = CalendarDate(2030, 3, 1),
+                             direction = CashFlowDirection.Outflow, amount = 20_000.0)
+        val edited = doc.withLifeEvents(listOf(care.copy(recurrence = EventRecurrence.OneTime, endDate = null, notes = null), gift))
+        assertEquals(listOf("lifeEvents"), macArchive.keys.filter { macArchive[it] != edited.root[it] })
+        assertEquals(listOf(care.copy(recurrence = EventRecurrence.OneTime, endDate = null, notes = null), gift), edited.lifeEvents)
+
+        val records = edited.root.getValue("lifeEvents").jsonArray.map { it.jsonObject }
+        val careRecord = records.first { it.string("uid") == care.id }
+        val macCare = macArchive.getValue("lifeEvents").jsonArray.map { it.jsonObject }.first { it.string("uid") == care.id }
+        assertEquals("one_time", careRecord.string("recurrence"))
+        assertFalse("endDate" in careRecord)    // cleared fields leave the record, as the Mac writes them
+        assertFalse("notes" in careRecord)
+        assertEquals(macCare["createdAt"], careRecord["createdAt"])
+        assertEquals(0, careRecord.int("sortIndex"))
+        val giftRecord = records.first { it.string("uid") == gift.id }
+        assertEquals("gift", giftRecord.string("eventType"))
+        assertEquals("2030-03-01", giftRecord.string("eventDate"))
+        assertEquals(1, giftRecord.int("sortIndex"))
+        assertNotNull(giftRecord["createdAt"])
+
+        // The projection sees the gift in 2030.
+        val year = ProjectionEngine.run(assertNotNull(edited.projectionInputs(2026))).annual.first { it.year == 2030 }
+        assertTrue(year.lifeEvents.any { it.name == "Gift to Sam" && it.amount == -20_000.0 })
+    }
+
     @Test fun removingAnAccountTakesItsHoldings() {
         val (doc, _) = open("mac_plain.lipplan")
         val withHoldings = doc.accounts.first { a -> doc.root["holdings"].toString().contains(a.id) }
@@ -131,6 +169,10 @@ class PlanFileTest {
             .withAssumptions(doc.assumptions.copy(inflationRate = 3.1))
             .withTaskCompleted("rmd:2026", false)
             .withTaskCompleted("phone:task", true)
+            .withLifeEvents(doc.lifeEvents.drop(1) + LifeEvent(
+                name = "Phone gift", eventType = LifeEventType.Gift, eventDate = CalendarDate(2030, 3, 1),
+                direction = CashFlowDirection.Outflow, amount = 20_000.0, recurrence = EventRecurrence.Annual,
+                endDate = CalendarDate(2032, 12, 31), notes = "From the phone"))
         File(dir, "phone_edited.lipplan").writeBytes(PlanFile.encode(edited.encode(), null))
     }
 }

@@ -41,10 +41,14 @@ import dev.williamcherry.lifetimeincome.engine.Account
 import dev.williamcherry.lifetimeincome.engine.AccountCategory
 import dev.williamcherry.lifetimeincome.engine.AccountType
 import dev.williamcherry.lifetimeincome.engine.CalendarDate
+import dev.williamcherry.lifetimeincome.engine.CashFlowDirection
+import dev.williamcherry.lifetimeincome.engine.EventRecurrence
 import dev.williamcherry.lifetimeincome.engine.FilingStatus
 import dev.williamcherry.lifetimeincome.engine.IncomeFrequency
 import dev.williamcherry.lifetimeincome.engine.IncomeSource
 import dev.williamcherry.lifetimeincome.engine.IncomeType
+import dev.williamcherry.lifetimeincome.engine.LifeEvent
+import dev.williamcherry.lifetimeincome.engine.LifeEventType
 import dev.williamcherry.lifetimeincome.engine.MaritalStatus
 import dev.williamcherry.lifetimeincome.engine.Owner
 import dev.williamcherry.lifetimeincome.engine.PlanAssumptions
@@ -57,6 +61,7 @@ import dev.williamcherry.lifetimeincome.engine.SpendingPolicy
 import dev.williamcherry.lifetimeincome.engine.SpendingStrategy
 import dev.williamcherry.lifetimeincome.engine.Taxability
 import dev.williamcherry.lifetimeincome.engine.WithdrawalStrategy
+import dev.williamcherry.lifetimeincome.store.PlanDocument
 
 // MARK: The Plan tab
 
@@ -68,6 +73,7 @@ fun PlanTab(session: PlanSession, nav: Navigator) {
     val income = doc.income
     val spending = doc.spending
     val policy = doc.spendingPolicy
+    val events = doc.lifeEvents
     LazyColumn(Modifier.fillMaxSize(), contentPadding = screenPadding) {
         item {
             PlanRow("Profile", profile?.let { p ->
@@ -87,9 +93,13 @@ fun PlanTab(session: PlanSession, nav: Navigator) {
             PlanRow("Spending", "${spending.size} item${if (spending.size == 1) "" else "s"} · ${policy.strategy.shortLabel}") {
                 nav.push(Screen.Spending)
             }
+            PlanRow("Life events", if (events.isEmpty()) "None yet" else
+                        "${events.size} event${if (events.size == 1) "" else "s"} · next ${nextEventText(events)}") {
+                nav.push(Screen.LifeEvents)
+            }
             Spacer(Modifier.height(16.dp))
             Text(
-                "Life events, cash management, scenarios, reviews and the spending tracker are edited in the Mac app. " +
+                "Cash management, scenarios, reviews and the spending tracker are edited in the Mac app. " +
                     "They're kept in the plan file and still shape the projection here.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -457,6 +467,101 @@ fun SpendingEditor(session: PlanSession, nav: Navigator, id: String?) {
                 Box(Modifier.weight(1f)) { NumberField("Through year", endYear, decimals = false) }
             }
         }
+    }
+}
+
+// MARK: Life events
+
+/** The first event this year or later, or the last one if they're all past. */
+private fun nextEventText(events: List<LifeEvent>): String {
+    val year = PlanDocument.today().year
+    val next = events.filter { it.eventDate.year >= year }.minByOrNull { it.eventDate } ?: events.maxBy { it.eventDate }
+    return "${next.name} (${next.eventDate.year})"
+}
+
+private val EventRecurrence.period get() = when (this) {
+    EventRecurrence.OneTime -> ""
+    EventRecurrence.Monthly -> "/mo"
+    EventRecurrence.Annual -> "/yr"
+}
+
+@Composable
+fun LifeEventsList(session: PlanSession, nav: Navigator) {
+    val events = session.document?.lifeEvents ?: return
+    ListScreen("Life events", nav, events, { it.id },
+               "Plan for a home sale, an inheritance, a big purchase, or care costs.",
+               onAdd = { nav.push(Screen.LifeEventEditor(null)) }) { e ->
+        val repeats = when (e.recurrence) {
+            EventRecurrence.OneTime -> e.eventDate.entryText
+            else -> "${e.recurrence.label} from ${e.eventDate.entryText}${e.endDate?.let { " to ${it.entryText}" } ?: ""}"
+        }
+        val signed = if (e.direction == CashFlowDirection.Outflow) -e.amount else e.amount
+        ItemRow(e.name, "${e.eventType.label} · $repeats", money(signed) + e.recurrence.period) {
+            nav.push(Screen.LifeEventEditor(e.id))
+        }
+    }
+}
+
+@Composable
+fun LifeEventEditor(session: PlanSession, nav: Navigator, id: String?) {
+    val doc = session.document ?: return
+    val existing = id?.let { i -> doc.lifeEvents.firstOrNull { it.id == i } }
+    var name by remember { mutableStateOf(existing?.name ?: "") }
+    var type by remember { mutableStateOf(existing?.eventType ?: LifeEventType.Other) }
+    // New events start a year out, as on the Mac.
+    val date = remember { DateDraft(existing?.eventDate ?: PlanDocument.today().addingMonths(12)) }
+    var direction by remember { mutableStateOf(existing?.direction ?: CashFlowDirection.Outflow) }
+    val amount = remember { NumberDraft(existing?.amount, range = 0.0..1e10) }
+    var taxable by remember { mutableStateOf(existing?.taxable ?: false) }
+    var inflation by remember { mutableStateOf(existing?.inflationAdjusted ?: false) }
+    var recurrence by remember { mutableStateOf(existing?.recurrence ?: EventRecurrence.OneTime) }
+    val end = remember { DateDraft(existing?.endDate, required = false) }
+    var notes by remember { mutableStateOf(existing?.notes ?: "") }
+
+    val repeats = recurrence != EventRecurrence.OneTime
+    val nameError = when {
+        name.isBlank() -> "Required"
+        name.length > 120 -> "At most 120 characters"
+        else -> null
+    }
+    val endBeforeStart = repeats && date.value != null && end.value != null && end.value!! < date.value!!
+    val notesError = if (notes.length > 500) "At most 500 characters" else null
+    val valid = nameError == null && date.error == null && amount.error == null && notesError == null &&
+        (!repeats || end.error == null) && !endBeforeStart
+
+    EditorScreen(if (existing == null) "New life event" else "Life event", nav, valid, onSave = {
+        val value = (existing ?: LifeEvent(name = "", eventType = type, eventDate = date.value!!, direction = direction,
+                                           amount = 0.0)).copy(
+            name = name.trim(), eventType = type, eventDate = date.value!!, direction = direction, amount = amount.value!!,
+            // Only money coming in can be taxable income, and a one-time event has no end.
+            taxable = direction == CashFlowDirection.Inflow && taxable, inflationAdjusted = inflation,
+            recurrence = recurrence, endDate = if (repeats) end.value else null,
+            notes = notes.trim().ifEmpty { null },
+        )
+        session.edit { d ->
+            d.withLifeEvents(if (existing == null) d.lifeEvents + value else d.lifeEvents.map { if (it.id == value.id) value else it })
+        }
+    }, onDelete = existing?.let { e -> { session.edit { d -> d.withLifeEvents(d.lifeEvents.filter { it.id != e.id }) } } }) {
+        FormField("Name", name, { name = it }, error = nameError, placeholder = "e.g. Sell the lake house")
+        Picker("Event type", LifeEventType.entries, type, { it.label }) { type = it }
+        DateField(if (repeats) "Starts" else "Date", date)
+        SectionTitle("Money")
+        Picker("Direction", CashFlowDirection.entries, direction, { it.label }) { direction = it }
+        NumberField("Amount", amount, prefix = "$", hint = when (recurrence) {
+            EventRecurrence.OneTime -> null
+            EventRecurrence.Monthly -> "Each month"
+            EventRecurrence.Annual -> "Each year"
+        })
+        if (direction == CashFlowDirection.Inflow) {
+            SwitchRow("Taxable income", taxable, { taxable = it }, "Counted as ordinary income in the year it arrives.")
+        }
+        SwitchRow("Adjust for inflation", inflation, { inflation = it }, "Grows with general inflation from today.")
+        SectionTitle("Repeat")
+        Picker("Repeat", EventRecurrence.entries, recurrence, { it.label }) { recurrence = it }
+        if (repeats) {
+            DateField("Until", end, hint = if (endBeforeStart) "Ends before it starts" else "Leave empty to repeat for life.")
+        }
+        FormField("Notes", notes, { notes = it }, error = notesError, singleLine = false)
     }
 }
 
