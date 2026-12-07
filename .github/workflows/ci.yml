@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  # The engine and plan-file tests (JVM), and the Android app.
+  android:
+    name: Tests and Android build
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Tests
+        run: ./gradlew --stacktrace :shared:jvmTest
+      - name: Android build
+        run: ./gradlew --stacktrace :composeApp:assembleDebug
+      - name: Test reports
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: shared/build/reports/tests/
+      - name: Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: income-planner-debug-apk
+          path: composeApp/build/outputs/apk/debug/*.apk
+          retention-days: 14
+
+  # The iOS app, built for a simulator (Xcode's build phase compiles the Kotlin framework).
+  ios:
+    name: iOS build
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Kotlin/Native toolchain cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.konan
+          key: konan-${{ runner.os }}-${{ runner.arch }}-${{ hashFiles('gradle/libs.versions.toml') }}
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: iOS build
+        run: scripts/run.sh ios-build
