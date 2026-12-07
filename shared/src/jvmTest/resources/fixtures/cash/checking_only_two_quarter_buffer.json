@@ -1,4 +1,337 @@
 {
+  "analysis" : {
+    "alerts" : [
+      {
+        "kind" : "goal_behind",
+        "message" : "The target date has passed with $16000 still to fund.",
+        "severity" : "high",
+        "subject" : "car",
+        "title" : "Car is overdue"
+      },
+      {
+        "kind" : "goal_behind",
+        "message" : "Saving $1000 a month is needed to reach $9000 by 01/01/2027.",
+        "severity" : "medium",
+        "subject" : "roof",
+        "title" : "Roof is behind"
+      },
+      {
+        "kind" : "funding_due",
+        "message" : "Sell about $6494 this quarter to refill cash. The sales and transfers are on the Tasks page.",
+        "severity" : "low",
+        "title" : "Funding due this quarter"
+      }
+    ],
+    "certificates" : [
+
+    ],
+    "goals" : [
+      {
+        "fraction" : 0.2222222222222222,
+        "goal" : {
+          "id" : "roof",
+          "monthly_contribution" : 200,
+          "name" : "Roof",
+          "saved_amount" : 2000,
+          "target_amount" : 9000,
+          "target_date" : "2027-01-01"
+        },
+        "months_remaining" : 7,
+        "projected_funded_date" : "2029-04-15",
+        "required_monthly" : 1000,
+        "status" : "behind"
+      },
+      {
+        "fraction" : 1,
+        "goal" : {
+          "id" : "trip",
+          "monthly_contribution" : 0,
+          "name" : "Trip",
+          "saved_amount" : 5000,
+          "target_amount" : 5000,
+          "target_date" : "2026-09-01"
+        },
+        "months_remaining" : 3,
+        "required_monthly" : 0,
+        "status" : "funded"
+      },
+      {
+        "fraction" : 0.2,
+        "goal" : {
+          "id" : "car",
+          "monthly_contribution" : 0,
+          "name" : "Car",
+          "saved_amount" : 4000,
+          "target_amount" : 20000,
+          "target_date" : "2026-03-01"
+        },
+        "months_remaining" : 0,
+        "required_monthly" : 16000,
+        "status" : "overdue"
+      }
+    ],
+    "summary" : {
+      "available_cash" : 9000,
+      "certificate_haircut" : 0,
+      "current_cash" : 20000,
+      "earmarked" : 11000,
+      "funded_fraction" : 1,
+      "funding_enabled" : true,
+      "held_in_investments" : 0,
+      "not_yet_accessible" : 0,
+      "operating_cash" : 20000,
+      "operating_target" : 13128.24,
+      "reserve_cash" : 0,
+      "reserve_held" : 20000,
+      "reserve_target" : 15000,
+      "runway_months" : 4.44,
+      "sales_this_quarter" : 6493.8
+    },
+    "years" : [
+      {
+        "ending_cash" : 28503.6,
+        "interest" : 281.28,
+        "months_of_coverage" : 6.33,
+        "primary_age" : 69,
+        "reserve_target" : 15000,
+        "spending" : 54000,
+        "starting_cash" : 20000,
+        "surplus" : 13503.6,
+        "year" : 2026
+      },
+      {
+        "ending_cash" : 28939.8,
+        "interest" : 285.54,
+        "months_of_coverage" : 6.27,
+        "primary_age" : 70,
+        "reserve_target" : 15000,
+        "spending" : 55350,
+        "starting_cash" : 28503.6,
+        "surplus" : 13939.8,
+        "year" : 2027
+      },
+      {
+        "ending_cash" : 29389.43,
+        "interest" : 289.92,
+        "months_of_coverage" : 6.22,
+        "primary_age" : 71,
+        "reserve_target" : 15000,
+        "spending" : 56733.75,
+        "starting_cash" : 28939.8,
+        "surplus" : 14389.43,
+        "year" : 2028
+      },
+      {
+        "ending_cash" : 29852.9,
+        "interest" : 294.44,
+        "months_of_coverage" : 6.16,
+        "primary_age" : 72,
+        "reserve_target" : 15000,
+        "spending" : 58152.09,
+        "starting_cash" : 29389.43,
+        "surplus" : 14852.9,
+        "year" : 2029
+      },
+      {
+        "ending_cash" : 30968,
+        "interest" : 305.47,
+        "months_of_coverage" : 6.23,
+        "primary_age" : 73,
+        "reserve_target" : 15000,
+        "spending" : 59605.9,
+        "starting_cash" : 29852.9,
+        "surplus" : 15968,
+        "year" : 2030
+      },
+      {
+        "ending_cash" : 31563.29,
+        "interest" : 311.3,
+        "months_of_coverage" : 6.2,
+        "primary_age" : 74,
+        "reserve_target" : 15000,
+        "spending" : 61096.04,
+        "starting_cash" : 30968,
+        "surplus" : 16563.29,
+        "year" : 2031
+      },
+      {
+        "ending_cash" : 32190.46,
+        "interest" : 317.45,
+        "months_of_coverage" : 6.17,
+        "primary_age" : 75,
+        "reserve_target" : 15000,
+        "spending" : 62623.44,
+        "starting_cash" : 31563.29,
+        "surplus" : 17190.46,
+        "year" : 2032
+      },
+      {
+        "ending_cash" : 32837.54,
+        "interest" : 323.79,
+        "months_of_coverage" : 6.14,
+        "primary_age" : 76,
+        "reserve_target" : 15000,
+        "spending" : 64189.03,
+        "starting_cash" : 32190.46,
+        "surplus" : 17837.54,
+        "year" : 2033
+      },
+      {
+        "ending_cash" : 33496.27,
+        "interest" : 330.25,
+        "months_of_coverage" : 6.11,
+        "primary_age" : 77,
+        "reserve_target" : 15000,
+        "spending" : 65793.76,
+        "starting_cash" : 32837.54,
+        "surplus" : 18496.27,
+        "year" : 2034
+      },
+      {
+        "ending_cash" : 34185.67,
+        "interest" : 337.01,
+        "months_of_coverage" : 6.08,
+        "primary_age" : 78,
+        "reserve_target" : 15000,
+        "spending" : 67438.6,
+        "starting_cash" : 33496.27,
+        "surplus" : 19185.67,
+        "year" : 2035
+      },
+      {
+        "ending_cash" : 34897.55,
+        "interest" : 343.99,
+        "months_of_coverage" : 6.06,
+        "primary_age" : 79,
+        "reserve_target" : 15000,
+        "spending" : 69124.57,
+        "starting_cash" : 34185.67,
+        "surplus" : 19897.55,
+        "year" : 2036
+      },
+      {
+        "ending_cash" : 35632.4,
+        "interest" : 351.19,
+        "months_of_coverage" : 6.03,
+        "primary_age" : 80,
+        "reserve_target" : 15000,
+        "spending" : 70852.68,
+        "starting_cash" : 34897.55,
+        "surplus" : 20632.4,
+        "year" : 2037
+      },
+      {
+        "ending_cash" : 36377.67,
+        "interest" : 358.5,
+        "months_of_coverage" : 6.01,
+        "primary_age" : 81,
+        "reserve_target" : 15000,
+        "spending" : 72624,
+        "starting_cash" : 35632.4,
+        "surplus" : 21377.67,
+        "year" : 2038
+      },
+      {
+        "ending_cash" : 37153.27,
+        "interest" : 366.1,
+        "months_of_coverage" : 5.99,
+        "primary_age" : 82,
+        "reserve_target" : 15000,
+        "spending" : 74439.6,
+        "starting_cash" : 36377.67,
+        "surplus" : 22153.27,
+        "year" : 2039
+      },
+      {
+        "ending_cash" : 37872.69,
+        "interest" : 373.14,
+        "months_of_coverage" : 5.96,
+        "primary_age" : 83,
+        "reserve_target" : 15000,
+        "spending" : 76300.59,
+        "starting_cash" : 37153.27,
+        "surplus" : 22872.69,
+        "year" : 2040
+      },
+      {
+        "ending_cash" : 38624.26,
+        "interest" : 380.5,
+        "months_of_coverage" : 5.93,
+        "primary_age" : 84,
+        "reserve_target" : 15000,
+        "spending" : 78208.1,
+        "starting_cash" : 37872.69,
+        "surplus" : 23624.26,
+        "year" : 2041
+      },
+      {
+        "ending_cash" : 39390.37,
+        "interest" : 388,
+        "months_of_coverage" : 5.9,
+        "primary_age" : 85,
+        "reserve_target" : 15000,
+        "spending" : 80163.3,
+        "starting_cash" : 38624.26,
+        "surplus" : 24390.37,
+        "year" : 2042
+      },
+      {
+        "ending_cash" : 40180.61,
+        "interest" : 395.73,
+        "months_of_coverage" : 5.87,
+        "primary_age" : 86,
+        "reserve_target" : 15000,
+        "spending" : 82167.39,
+        "starting_cash" : 39390.37,
+        "surplus" : 25180.61,
+        "year" : 2043
+      },
+      {
+        "ending_cash" : 40995.63,
+        "interest" : 403.71,
+        "months_of_coverage" : 5.84,
+        "primary_age" : 87,
+        "reserve_target" : 15000,
+        "spending" : 84221.57,
+        "starting_cash" : 40180.61,
+        "surplus" : 25995.63,
+        "year" : 2044
+      },
+      {
+        "ending_cash" : 41822.08,
+        "interest" : 411.8,
+        "months_of_coverage" : 5.81,
+        "primary_age" : 88,
+        "reserve_target" : 15000,
+        "spending" : 86327.11,
+        "starting_cash" : 40995.63,
+        "surplus" : 26822.08,
+        "year" : 2045
+      },
+      {
+        "ending_cash" : 42687.95,
+        "interest" : 420.27,
+        "months_of_coverage" : 5.79,
+        "primary_age" : 89,
+        "reserve_target" : 15000,
+        "spending" : 88485.29,
+        "starting_cash" : 41822.08,
+        "surplus" : 27687.95,
+        "year" : 2046
+      },
+      {
+        "ending_cash" : 43563.28,
+        "interest" : 428.84,
+        "months_of_coverage" : 5.76,
+        "primary_age" : 90,
+        "reserve_target" : 15000,
+        "spending" : 90697.42,
+        "starting_cash" : 42687.95,
+        "surplus" : 28563.28,
+        "year" : 2047
+      }
+    ]
+  },
   "projection" : {
     "annual" : [
       {

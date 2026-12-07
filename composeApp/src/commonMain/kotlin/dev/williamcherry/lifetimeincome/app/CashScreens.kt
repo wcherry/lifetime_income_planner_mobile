@@ -7,12 +7,17 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.Delete
+import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.Warning
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
@@ -32,7 +37,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import dev.williamcherry.lifetimeincome.engine.AccountType
 import dev.williamcherry.lifetimeincome.engine.CalendarDate
+import dev.williamcherry.lifetimeincome.engine.CashAlert
 import dev.williamcherry.lifetimeincome.engine.CashDesignation
+import dev.williamcherry.lifetimeincome.engine.CashFundingRow
+import dev.williamcherry.lifetimeincome.engine.CashFundingSchedule
+import dev.williamcherry.lifetimeincome.engine.CertificateNote
+import dev.williamcherry.lifetimeincome.engine.InsightSeverity
 import dev.williamcherry.lifetimeincome.engine.CashFundingTiming
 import dev.williamcherry.lifetimeincome.engine.CashGoal
 import dev.williamcherry.lifetimeincome.engine.CashPlan
@@ -309,3 +319,183 @@ private fun Hint(text: String) {
     Text(text, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
          modifier = Modifier.padding(bottom = 4.dp))
 }
+
+// MARK: Status (the read-out at the top of the Mac's Cash page)
+
+/** Cash on hand, alerts, the quarterly funding schedule, CDs and goals, for the saved cash plan. */
+@Composable
+fun CashStatus(session: PlanSession, nav: Navigator) {
+    val doc = session.document ?: return
+    val results = session.results
+    SubScreen("Cash", onBack = nav::pop, actions = {
+        TextButton(onClick = { nav.push(Screen.Cash) }) { Text("Edit") }
+    }) { padding ->
+        if (results == null) {
+            Column(Modifier.padding(padding).padding(screenPadding)) {
+                EmptyState("Add your profile to see your cash: birth dates, filing status, state and planning age.",
+                           "Enter profile") { nav.push(Screen.Profile) }
+            }
+            return@SubScreen
+        }
+        val analysis = results.cash
+        val s = analysis.summary
+        val plan = doc.cashPlan
+        Column(Modifier.padding(padding).verticalScroll(rememberScrollState()).padding(screenPadding)) {
+            SectionTitle("Cash on hand")
+            Card(Modifier.fillMaxWidth()) {
+                Column(Modifier.padding(12.dp)) {
+                    if (results.inputs.accounts.none { it.cashFraction > 0 }) {
+                        Hint("No cash yet. Add a savings, checking, money market, or CD account on the Accounts screen, " +
+                                 "or CASH holdings in a brokerage account on the Mac.")
+                    }
+                    if (s.fundingEnabled) {
+                        ValueRow("Operating", money(s.operatingCash))
+                        ValueRow("Reserve", money(s.reserveCash))
+                        ValueRow("Cash accounts combined", money(s.operatingCash + s.reserveCash))
+                        if (s.operatingTarget > 0) ValueRow("Operating target (bills until the next funding)", money(s.operatingTarget))
+                    }
+                    ValueRow(if (s.fundingEnabled) "All cash" else "Cash", money(s.currentCash), emphasized = true)
+                    if (s.heldInInvestments > 0) ValueRow("  of which CASH funds in investment accounts", money(s.heldInInvestments))
+                    if (s.certificateHaircut > 0) ValueRow("  CD early-withdrawal penalty deducted", money(s.certificateHaircut))
+                    if (s.notYetAccessible > 0) ValueRow("Cash in retirement accounts (usable after 59½)", money(s.notYetAccessible))
+                    if (s.earmarked > 0) {
+                        ValueRow("Set aside for goals", money(s.earmarked))
+                        ValueRow("Available", money(s.availableCash))
+                    }
+                    if (s.reserveTarget > 0) {
+                        ValueRow("Reserve target", money(s.reserveTarget))
+                        val funded = if (s.fundingEnabled) minOf(s.reserveHeld / s.reserveTarget, 1.0) else s.fundedFraction
+                        if (funded != null) {
+                            LinearProgressIndicator(progress = { funded.toFloat() }, modifier = Modifier.fillMaxWidth().padding(top = 8.dp))
+                            Text("${if (s.fundingEnabled) "Reserve " else ""}${kotlin.math.round(funded * 100).toInt()}% funded",
+                                 style = MaterialTheme.typography.bodySmall, modifier = Modifier.padding(top = 4.dp))
+                        }
+                    }
+                    s.runwayMonths?.let { ValueRow("Covers", "${decimal(it, if (it % 1.0 == 0.0) 0 else 1)} months of spending") }
+                }
+            }
+
+            if (analysis.alerts.isNotEmpty()) {
+                SectionTitle("Alerts")
+                for (alert in analysis.alerts) AlertCard(alert)
+            }
+
+            CashExplainer(initiallyOpen = !plan.policy.enabled)
+
+            if (plan.policy.enabled) {
+                SectionTitle("Quarterly funding")
+                val rows = CashFundingSchedule.rows(results.inputs, results.projection).take(FUNDING_QUARTERS_SHOWN)
+                if (rows.isEmpty()) {
+                    Hint("Add a savings, checking, money market, or CD account to fund cash quarterly.")
+                } else {
+                    Card(Modifier.fillMaxWidth()) {
+                        Column(Modifier.padding(horizontal = 12.dp, vertical = 4.dp)) {
+                            rows.forEachIndexed { i, row ->
+                                if (i > 0) HorizontalDivider()
+                                FundingRow(row)
+                            }
+                        }
+                    }
+                    Hint("Sales follow your withdrawal strategy and include the tax they trigger. The first quarter also " +
+                             "covers any gap in today's balances; each fourth quarter funds the next year's first. This " +
+                             "quarter's sales and transfers are on the Tasks tab.")
+                }
+            }
+
+            if (analysis.certificates.isNotEmpty()) {
+                SectionTitle("Certificates of deposit")
+                for (note in analysis.certificates) {
+                    Text(note.name, style = MaterialTheme.typography.bodyLarge, modifier = Modifier.padding(top = 4.dp))
+                    Hint(certificateText(note))
+                }
+            }
+
+            if (analysis.goals.isNotEmpty()) {
+                SectionTitle("Savings goals")
+                for (p in analysis.goals) {
+                    Row(Modifier.fillMaxWidth().padding(top = 8.dp)) {
+                        Text(p.goal.name, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+                        Text("${money(p.goal.savedAmount)} of ${money(p.goal.targetAmount)}", style = MaterialTheme.typography.bodyMedium)
+                    }
+                    GoalStatusLine(p)
+                }
+            }
+            Spacer(Modifier.height(32.dp))
+        }
+    }
+}
+
+/** Quarters of the schedule shown, as on the Mac. */
+private const val FUNDING_QUARTERS_SHOWN = 8
+
+@Composable
+private fun FundingRow(row: CashFundingRow) {
+    Column(Modifier.fillMaxWidth().padding(vertical = 8.dp)) {
+        Row {
+            Text(row.label, Modifier.weight(1f), style = MaterialTheme.typography.bodyLarge)
+            Text(if (row.sales > 0.5) "Sell ${money(row.sales)}" else "No sales",
+                 style = MaterialTheme.typography.bodyLarge,
+                 fontWeight = if (row.sales > 0.5) androidx.compose.ui.text.font.FontWeight.SemiBold else null)
+        }
+        val parts = listOfNotNull(
+            "Spending ${money(row.spending)}",
+            "income to cash ${money(row.incomeToCash)}",
+            if (row.reserveGap > 0.5) "reserve gap ${money(row.reserveGap)}" else null,
+            if (row.estimatedTax > 0.5) "est. tax ${money(row.estimatedTax)}" else null,
+        )
+        Hint(parts.joinToString(" · "))
+    }
+}
+
+private fun certificateText(note: CertificateNote): String {
+    val maturity = note.maturityDate?.let { " · matures ${it.entryText}" } ?: " · no maturity date set"
+    return if (note.hasMatured) "Worth ${money(note.balance)}$maturity"
+    else "Worth ${money(note.valueIfCashedToday)} if cashed today (${money(note.balance)} less the early-withdrawal penalty)$maturity"
+}
+
+@Composable
+private fun AlertCard(alert: CashAlert) {
+    val (icon, tint, label) = when (alert.severity) {
+        InsightSeverity.High -> Triple(Icons.Filled.Warning, MaterialTheme.colorScheme.error, "Important")
+        InsightSeverity.Medium -> Triple(Icons.Filled.Warning, MaterialTheme.colorScheme.tertiary, "Warning")
+        InsightSeverity.Low -> Triple(Icons.Filled.Info, MaterialTheme.colorScheme.primary, "Note")
+    }
+    Card(Modifier.fillMaxWidth().padding(vertical = 4.dp),
+         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)) {
+        Row(Modifier.padding(12.dp)) {
+            Icon(icon, contentDescription = label, tint = tint, modifier = Modifier.padding(end = 10.dp))
+            Column {
+                Text(alert.title, style = MaterialTheme.typography.titleSmall)
+                Text(alert.message, style = MaterialTheme.typography.bodyMedium)
+            }
+        }
+    }
+}
+
+@Composable
+private fun CashExplainer(initiallyOpen: Boolean) {
+    var open by remember { mutableStateOf(initiallyOpen) }
+    TextButton(onClick = { open = !open }, modifier = Modifier.padding(top = 8.dp)) {
+        Text(if (open) "Hide how cash funding works" else "How cash funding works")
+    }
+    if (open) {
+        for ((title, text) in explainers) {
+            Text(title, style = MaterialTheme.typography.titleSmall, modifier = Modifier.padding(top = 6.dp))
+            Hint(text)
+        }
+    }
+}
+
+private val explainers = listOf(
+    "Cash pays the bills." to "Operating accounts (usually checking) pay spending, premiums, and tax. Reserve accounts " +
+        "(savings, money market, CDs) are a floor kept for bad times. Set each account's role under Edit.",
+    "Once a quarter, cash is refilled." to "Other investments are sold, in your withdrawal strategy's order and including " +
+        "the tax the sales trigger, so operating holds the next quarter's bills and the reserve is back at its target. " +
+        "Income that lands in cash, such as Social Security or a pension, reduces what's sold. A reserve far below its " +
+        "target can be rebuilt over several quarters.",
+    "The projection works the same way." to "Cash is no longer drawn like an investment: it earns interest quarter by " +
+        "quarter (taxed as income), and the reserve is spent only when there's nothing left to sell. Income above the " +
+        "bills is reinvested. With cash management off, cash accounts are drawn with the rest of the portfolio, as before.",
+    "You act on it each quarter." to "Tasks lists the quarter's sales and transfers. The quarterly review on the Mac " +
+        "compares actual cash with the targets, reconciles what was done, and proposes the next funding from your actual balances.",
+)

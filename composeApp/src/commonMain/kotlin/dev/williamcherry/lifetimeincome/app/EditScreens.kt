@@ -97,7 +97,7 @@ fun PlanTab(session: PlanSession, nav: Navigator) {
                         "${events.size} event${if (events.size == 1) "" else "s"} · next ${nextEventText(events)}") {
                 nav.push(Screen.LifeEvents)
             }
-            PlanRow("Cash management", cashSummary(doc.cashPlan)) { nav.push(Screen.Cash) }
+            PlanRow("Cash management", cashSummary(doc.cashPlan)) { nav.push(Screen.CashStatus) }
             Spacer(Modifier.height(16.dp))
             Text(
                 "Scenarios, reviews and the spending tracker are edited in the Mac app. " +

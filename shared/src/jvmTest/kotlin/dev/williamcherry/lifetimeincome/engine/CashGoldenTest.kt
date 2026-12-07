@@ -10,10 +10,31 @@ import kotlin.test.Test
 class CashGoldenTest {
     data class Scenario(val name: String, val inputs: ProjectionInputs, val returnShocks: List<Double>? = null) {
         fun projection() = returnShocks?.let { ProjectionEngine.run(inputs, it) } ?: ProjectionEngine.run(inputs)
+
+        /** The cash plan behind [inputs]: its policy and roles, maturity dates and cash fund yields, and [goals]. */
+        val plan: CashPlan
+            get() = CashPlan(
+                policy = inputs.cash, goals = goals,
+                accountDetails = inputs.accounts.mapNotNull { a ->
+                    val role = inputs.cashDesignations[a.id]
+                    if (role == null && a.maturityDate == null && a.cashYield == null) null
+                    else CashAccountDetail(a.id, a.maturityDate, role, a.cashYield)
+                },
+            )
     }
 
     companion object {
         fun date(y: Int, m: Int, d: Int) = CalendarDate(y, m, d)
+
+        /** The day the read-out is taken. */
+        val analysisDay = date(2026, 5, 15)
+
+        /** Goals that are behind, funded and overdue on [analysisDay]. */
+        val goals = listOf(
+            CashGoal("roof", "Roof", 9_000.0, date(2027, 1, 1), savedAmount = 2_000.0, monthlyContribution = 200.0),
+            CashGoal("trip", "Trip", 5_000.0, date(2026, 9, 1), savedAmount = 5_000.0),
+            CashGoal("car", "Car", 20_000.0, date(2026, 3, 1), savedAmount = 4_000.0),
+        )
 
         /** Swift's `String.capitalized`: each word's first letter upper case, the rest lower. */
         fun capitalized(s: String) = s.split(" ").joinToString(" ") { w -> w.lowercase().replaceFirstChar { it.uppercase() } }
@@ -137,6 +158,7 @@ class CashGoldenTest {
                                               CashFundingSchedule.rows(s.inputs, projection)))
                 put("tasks", Fixtures.tree(ListSerializer(QuarterCashFunding.serializer().nullable),
                                            (1..4).map { q -> QuarterCashFunding.build(s.inputs, projection, q, if (q == 1) null else 0.0) }))
+                put("analysis", Fixtures.tree(CashAnalysis.serializer(), CashAnalysis.build(s.inputs, projection, s.plan, analysisDay)))
             }
             val diff = JsonDiff(tolerance = 1e-9)
             diff.compare(Fixtures.tree(Fixtures.text("cash/${s.name}.json")), actual)

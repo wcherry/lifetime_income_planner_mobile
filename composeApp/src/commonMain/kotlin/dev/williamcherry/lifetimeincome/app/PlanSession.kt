@@ -3,6 +3,7 @@ package dev.williamcherry.lifetimeincome.app
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
+import dev.williamcherry.lifetimeincome.engine.CashAnalysis
 import dev.williamcherry.lifetimeincome.engine.CalendarDate
 import dev.williamcherry.lifetimeincome.engine.MonteCarlo
 import dev.williamcherry.lifetimeincome.engine.MonteCarloResult
@@ -25,6 +26,8 @@ data class Results(
     val inputs: ProjectionInputs,
     val projection: ProjectionResponse,
     val tasks: List<PlanTask>,
+    /** The Cash screen's read-out, for the saved cash plan. */
+    val cash: CashAnalysis,
 )
 
 /** A plan file waiting for its PIN. */
@@ -157,7 +160,8 @@ class PlanSession(private val scope: CoroutineScope) {
             results = withContext(Dispatchers.Default) {
                 val inputs = doc.projectionInputs(today.year) ?: return@withContext null
                 val projection = ProjectionEngine.run(inputs)
-                Results(inputs, projection, doc.tasks(today, inputs, projection))
+                Results(inputs, projection, doc.tasks(today, inputs, projection),
+                        CashAnalysis.build(inputs, projection, doc.cashPlan, today))
             }
         }
     }

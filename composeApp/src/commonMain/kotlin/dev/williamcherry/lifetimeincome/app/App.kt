@@ -96,6 +96,7 @@ sealed interface Screen {
     data object LifeEvents : Screen
     data class LifeEventEditor(val id: String?) : Screen
     data object Cash : Screen
+    data object CashStatus : Screen
     data class YearDetail(val year: Int) : Screen
 }
 
@@ -304,6 +305,7 @@ private fun ScreenContent(screen: Screen, session: PlanSession, nav: Navigator) 
         Screen.LifeEvents -> LifeEventsList(session, nav)
         is Screen.LifeEventEditor -> LifeEventEditor(session, nav, screen.id)
         Screen.Cash -> CashEditor(session, nav)
+        Screen.CashStatus -> CashStatus(session, nav)
         is Screen.YearDetail -> YearDetail(session, nav, screen.year)
     }
 }

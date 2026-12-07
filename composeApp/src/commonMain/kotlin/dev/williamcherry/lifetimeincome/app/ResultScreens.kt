@@ -34,6 +34,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import dev.williamcherry.lifetimeincome.engine.CashAnalysis
+import dev.williamcherry.lifetimeincome.engine.InsightSeverity
 import dev.williamcherry.lifetimeincome.engine.MonteCarlo
 import dev.williamcherry.lifetimeincome.engine.PlanTask
 import dev.williamcherry.lifetimeincome.engine.YearProjection
@@ -95,8 +97,33 @@ fun OverviewTab(session: PlanSession, nav: Navigator, onShowTasks: () -> Unit) {
                 Modifier.padding(16.dp),
             )
         }
+        val cash = results.cash.summary
+        if (session.document?.hasCashPlan == true || cash.currentCash > 0) {
+            SectionTitle("Cash")
+            Card(Modifier.fillMaxWidth().clickable { nav.push(Screen.CashStatus) }) {
+                Column(Modifier.padding(16.dp)) {
+                    Text(cashOverviewText(results.cash))
+                    val alerts = results.cash.alerts.count { it.severity != InsightSeverity.Low }
+                    if (alerts > 0) {
+                        Text("$alerts alert${if (alerts == 1) "" else "s"}", color = MaterialTheme.colorScheme.error,
+                             style = MaterialTheme.typography.bodySmall)
+                    }
+                }
+            }
+        }
         Spacer(Modifier.height(24.dp))
     }
+}
+
+/** One line for the Overview: cash on hand and how full the reserve is. */
+private fun cashOverviewText(analysis: CashAnalysis): String {
+    val s = analysis.summary
+    val funded = when {
+        s.reserveTarget <= 0 -> null
+        s.fundingEnabled -> minOf(s.reserveHeld / s.reserveTarget, 1.0)
+        else -> s.fundedFraction
+    }
+    return money(s.currentCash) + " on hand" + (funded?.let { " · reserve ${kotlin.math.round(it * 100).toInt()}% funded" } ?: "")
 }
 
 @Composable
