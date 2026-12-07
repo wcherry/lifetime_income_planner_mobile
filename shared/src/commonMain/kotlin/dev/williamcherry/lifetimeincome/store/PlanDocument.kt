@@ -119,6 +119,9 @@ class PlanDocument private constructor(val root: JsonObject) {
 
     val cashPlan: CashPlan get() = blob("cash", CashPlanSerializer) ?: CashPlan.Empty
 
+    /** Whether the plan has cash settings saved at all. */
+    val hasCashPlan: Boolean get() = obj("cash") != null
+
     val spendingPolicy: SpendingPolicy get() = blob("spendingPolicy", SpendingPolicy.serializer()) ?: SpendingPolicy.Fixed
 
     /** The user's edited reference tables, or the built-in ones. */
@@ -152,12 +155,27 @@ class PlanDocument private constructor(val root: JsonObject) {
             return out
         }
 
+    /** The accounts with the cash their holdings hold, which decides whether an account has a cash fund. */
+    val accountsWithCashHoldings: List<Account>
+        get() {
+            val holdings = cashHoldingsByAccount
+            return accounts.map { a -> holdings[a.id]?.let { a.copy(cashHoldings = it) } ?: a }
+        }
+
+    /** The value-weighted yield of an account's CASH holdings, percent; null without any. */
+    fun cashFundYield(accountId: String): Double? {
+        val funds = list("holdings").filter { it.string("accountUid") == accountId && it.string("fundType") == "cash" }
+        val values = funds.map { (it.double("shares") ?: 0.0) * (it.double("price") ?: 0.0) }
+        val total = values.sum()
+        if (total <= 0) return null
+        return funds.zip(values).sumOf { (h, v) -> v * (h.double("dividendYield") ?: 0.0) } / total
+    }
+
     /** The engine's inputs, as the Mac app's `Household.projectionInputs`; null without a profile. */
     fun projectionInputs(currentYear: Int): ProjectionInputs? {
         val profile = profile ?: return null
         val cash = cashPlan
-        val holdings = cashHoldingsByAccount
-        val accounts = accounts.map { a -> holdings[a.id]?.let { a.copy(cashHoldings = it) } ?: a }.applying(cash.accountDetails)
+        val accounts = accountsWithCashHoldings.applying(cash.accountDetails)
         val saved = savedAssumptions
         return ProjectionInputs(
             currentYear = currentYear, profile = profile, accounts = accounts, income = income, spending = spending,
@@ -236,8 +254,10 @@ class PlanDocument private constructor(val root: JsonObject) {
     fun withSpending(spending: List<SpendingItem>) = withList("spending", spending, { it.id }, Records::spending, Records::spendingFields)
     fun withLifeEvents(events: List<LifeEvent>) = withList("lifeEvents", events, { it.id }, Records::lifeEvent, Records::lifeEventFields)
 
-    fun withCashPlan(plan: CashPlan): PlanDocument {
+    /** Save the cash plan; null removes it (the Mac's Turn Off: no reserve, goals or maturity dates). */
+    fun withCashPlan(plan: CashPlan?): PlanDocument {
         val existing = obj("cash")
+        if (plan == null) return if (existing == null) this else with("cash", null)
         if (existing != null && cashPlan == plan) return this
         return with("cash", JsonObject(mapOf("data" to encodeData(plan, CashPlanSerializer), "updatedAt" to JsonPrimitive(now()))))
     }

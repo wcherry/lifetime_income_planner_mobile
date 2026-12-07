@@ -2,7 +2,9 @@ package dev.williamcherry.lifetimeincome.app
 
 import dev.williamcherry.lifetimeincome.engine.AccountCategory
 import dev.williamcherry.lifetimeincome.engine.AccountType
+import dev.williamcherry.lifetimeincome.engine.CashDesignation
 import dev.williamcherry.lifetimeincome.engine.CashFlowDirection
+import dev.williamcherry.lifetimeincome.engine.CashFundingTiming
 import dev.williamcherry.lifetimeincome.engine.EventRecurrence
 import dev.williamcherry.lifetimeincome.engine.FilingStatus
 import dev.williamcherry.lifetimeincome.engine.IncomeFrequency
@@ -138,6 +140,18 @@ val CashFlowDirection.label get() = when (this) {
     CashFlowDirection.Inflow -> "Money in"
     CashFlowDirection.Outflow -> "Money out"
 }
+
+val CashDesignation.label get() = when (this) {
+    CashDesignation.Operating -> "Operating (pays the bills)"
+    CashDesignation.Reserve -> "Reserve (the floor)"
+}
+
+val CashFundingTiming.label get() = when (this) {
+    CashFundingTiming.FullQuarter -> "Always fund the next quarter and top up the reserve"
+    CashFundingTiming.SkipReserveAfterDownMarket -> "After a down market, fund the next quarter only and leave the reserve gap"
+}
+
+fun reserveRebuildLabel(quarters: Int) = if (quarters == 1) "At the next funding" else "Over $quarters quarters"
 
 val EventRecurrence.label get() = when (this) {
     EventRecurrence.OneTime -> "One-time"

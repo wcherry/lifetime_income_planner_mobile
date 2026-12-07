@@ -1,7 +1,14 @@
 package dev.williamcherry.lifetimeincome.store
 
 import dev.williamcherry.lifetimeincome.engine.CalendarDate
+import dev.williamcherry.lifetimeincome.engine.CashDesignation
 import dev.williamcherry.lifetimeincome.engine.CashFlowDirection
+import dev.williamcherry.lifetimeincome.engine.CashFundingTiming
+import dev.williamcherry.lifetimeincome.engine.CashGoal
+import dev.williamcherry.lifetimeincome.engine.GoalProgress
+import dev.williamcherry.lifetimeincome.engine.GoalStatus
+import dev.williamcherry.lifetimeincome.engine.holdsCashFund
+import dev.williamcherry.lifetimeincome.engine.issues
 import dev.williamcherry.lifetimeincome.engine.EventRecurrence
 import dev.williamcherry.lifetimeincome.engine.IncomeFrequency
 import dev.williamcherry.lifetimeincome.engine.IncomeSource
@@ -146,6 +153,58 @@ class PlanFileTest {
         assertTrue(year.lifeEvents.any { it.name == "Gift to Sam" && it.amount == -20_000.0 })
     }
 
+    @Test fun editsTheCashPlan() {
+        val (doc, _) = open("mac_plain.lipplan")
+        assertSame(doc, doc.withCashPlan(doc.cashPlan))
+        val cash = doc.cashPlan
+        val brokerage = doc.accountsWithCashHoldings.first { it.id == "a1" }
+        assertTrue(brokerage.holdsCashFund)
+        assertNull(cash.designation(brokerage))
+
+        // Fund the brokerage's cash as the reserve, pay the annuity into it, and add a goal.
+        val car = CashGoal(name = "Car", targetAmount = 30_000.0, targetDate = CalendarDate(2029, 6, 1), savedAmount = 5_000.0)
+        val plan = cash.copy(policy = cash.policy.copy(reserveMonths = 9.0, fundingTiming = CashFundingTiming.SkipReserveAfterDownMarket),
+                             goals = cash.goals + car)
+            .updatingDetail("a1") { it.copy(designation = CashDesignation.Reserve, cashRate = 4.25) }
+            .settingDeposit("i2", "a1")
+        val edited = doc.withCashPlan(plan)
+        assertEquals(listOf("cash"), macArchive.keys.filter { macArchive[it] != edited.root[it] })
+        assertEquals(plan, edited.cashPlan)
+        assertEquals(CashDesignation.Reserve, edited.cashPlan.designation(brokerage))
+        assertEquals(mapOf("i2" to "a1"), edited.cashPlan.depositTargets)
+        val inputs = assertNotNull(edited.projectionInputs(2026))
+        assertEquals(9.0, inputs.cash.reserveMonths)
+        assertEquals(4.25, inputs.accounts.first { it.id == "a1" }.cashYield)
+        ProjectionEngine.run(inputs)
+
+        // Turning it off removes the record; a plan without one is left alone.
+        val off = edited.withCashPlan(null)
+        assertFalse(off.hasCashPlan)
+        assertFalse(off.cashPlan.policy.isActive)
+        assertSame(off, off.withCashPlan(null))
+        assertNull(doc.cashFundYield("a1"))
+    }
+
+    @Test fun cashGoalProgressAndChecks() {
+        val today = CalendarDate(2026, 1, 15)
+        val roof = CashGoal(name = "Roof", targetAmount = 12_000.0, targetDate = CalendarDate(2027, 1, 15), savedAmount = 6_000.0)
+        assertEquals(GoalStatus.Behind, GoalProgress.of(roof, today).status)
+        assertEquals(500.0, GoalProgress.of(roof, today).requiredMonthly)
+        val onTrack = GoalProgress.of(roof.copy(monthlyContribution = 500.0), today)
+        assertEquals(GoalStatus.OnTrack, onTrack.status)
+        assertEquals(CalendarDate(2027, 1, 15), onTrack.projectedFundedDate)
+        assertEquals(GoalStatus.Funded, GoalProgress.of(roof.copy(savedAmount = 12_000.0), today).status)
+        assertEquals(GoalStatus.Overdue, GoalProgress.of(roof.copy(targetDate = today), today).status)
+        assertEquals(10, GoalProgress.monthsBetween(today, CalendarDate(2026, 12, 14)))
+
+        val (doc, _) = open("mac_plain.lipplan")
+        assertTrue(doc.cashPlan.issues.isEmpty())
+        val bad = doc.cashPlan.copy(policy = doc.cashPlan.policy.copy(reserveMonths = 200.0),
+                                    goals = listOf(roof.copy(name = " ", targetAmount = 0.0)))
+        assertEquals(listOf("Reserve months must be between 0 and 120.", "Goal name is required.",
+                            "A goal needs a target above zero."), bad.issues)
+    }
+
     @Test fun removingAnAccountTakesItsHoldings() {
         val (doc, _) = open("mac_plain.lipplan")
         val withHoldings = doc.accounts.first { a -> doc.root["holdings"].toString().contains(a.id) }
@@ -173,6 +232,13 @@ class PlanFileTest {
                 name = "Phone gift", eventType = LifeEventType.Gift, eventDate = CalendarDate(2030, 3, 1),
                 direction = CashFlowDirection.Outflow, amount = 20_000.0, recurrence = EventRecurrence.Annual,
                 endDate = CalendarDate(2032, 12, 31), notes = "From the phone"))
+            .withCashPlan(doc.cashPlan.let { c ->
+                c.copy(policy = c.policy.copy(reserveMonths = 9.0, reserveRebuildQuarters = 4),
+                       goals = c.goals + CashGoal(id = "phone-goal", name = "Phone car", targetAmount = 30_000.0,
+                                                  targetDate = CalendarDate(2029, 6, 1), monthlyContribution = 400.0))
+                    .updatingDetail("a1") { it.copy(designation = CashDesignation.Reserve, cashRate = 4.25) }
+                    .settingDeposit("i2", "a1")
+            })
         File(dir, "phone_edited.lipplan").writeBytes(PlanFile.encode(edited.encode(), null))
     }
 }
