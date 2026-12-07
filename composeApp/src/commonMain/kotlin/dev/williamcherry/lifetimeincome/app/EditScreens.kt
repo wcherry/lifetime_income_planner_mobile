@@ -97,9 +97,10 @@ fun PlanTab(session: PlanSession, nav: Navigator) {
                         "${events.size} event${if (events.size == 1) "" else "s"} · next ${nextEventText(events)}") {
                 nav.push(Screen.LifeEvents)
             }
+            PlanRow("Cash management", cashSummary(doc.cashPlan)) { nav.push(Screen.Cash) }
             Spacer(Modifier.height(16.dp))
             Text(
-                "Cash management, scenarios, reviews and the spending tracker are edited in the Mac app. " +
+                "Scenarios, reviews and the spending tracker are edited in the Mac app. " +
                     "They're kept in the plan file and still shape the projection here.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -121,7 +122,7 @@ private fun PlanRow(title: String, detail: String, onClick: () -> Unit) {
 
 /** An editor's frame: Cancel goes back, Done saves when [canSave]. */
 @Composable
-private fun EditorScreen(
+internal fun EditorScreen(
     title: String, nav: Navigator, canSave: Boolean, onSave: () -> Unit,
     onDelete: (() -> Unit)? = null, content: @Composable () -> Unit,
 ) {
