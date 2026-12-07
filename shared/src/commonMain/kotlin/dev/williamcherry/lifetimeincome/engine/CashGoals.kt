@@ -1,9 +1,19 @@
 package dev.williamcherry.lifetimeincome.engine
 
+import kotlinx.serialization.SerialName
+import kotlinx.serialization.Serializable
+
 // Savings goal progress (Cash/CashAnalysis.swift) and the cash plan's checks (PlannerStore/Validation.swift).
 
-enum class GoalStatus { Funded, OnTrack, Behind, Overdue }
+@Serializable
+enum class GoalStatus {
+    @SerialName("funded") Funded,
+    @SerialName("on_track") OnTrack,
+    @SerialName("behind") Behind,
+    @SerialName("overdue") Overdue,
+}
 
+@Serializable
 data class GoalProgress(
     val goal: CashGoal,
     val fraction: Double,

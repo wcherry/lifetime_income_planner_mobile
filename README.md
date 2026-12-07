@@ -9,8 +9,9 @@ saves, and saves them back.
   phone reads and writes the portable plan format (format bytes 3 and 4: raw DEFLATE, with or
   without a PIN). Plans saved by Mac versions before it existed (LZFSE) must be re-saved on
   the Mac once.
-- **Views.** Overview, projection chart and year table with year details, Monte Carlo, and
-  this quarter's tasks (checking one off is saved with the plan).
+- **Views.** Overview, projection chart and year table with year details, Monte Carlo, this
+  quarter's tasks (checking one off is saved with the plan), and cash: cash on hand against the
+  reserve, alerts, the quarterly funding schedule, CDs and savings goals.
 - **Editing.** Profile, assumptions, accounts, income, spending, the spending strategy, life
   events, and cash management (the reserve and quarterly funding, account roles, CD maturity
   dates, where income is deposited, and savings goals). Everything else in the plan (scenarios,
